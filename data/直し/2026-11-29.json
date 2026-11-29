@@ -1,0 +1,85 @@
+{
+ "メモ": "2026-11-29 朝の窓のブロックから（急ぎ3件・急ぎでない7件・ゲームでない語3件）。\n\n①【急ぎ・条件3】『シノビNEXUS -閃乱カグラ-』… `Shinovi Nexus: Senran Kagura`（igdb_recent に在る）に日本語名『シノビNEXUS』『シノネク』『シノビネクサス』・表示名。4Gamer G095477 で 2026-11-29 サービス開始、ファミ通 2026-10 で正式名・略称・スマホとPC（朝の窓が確認）。機種 []（Steam・Amazonで売っていない）、発売日 2026-11-29。\n  ★『閃乱カグラ』単体は入れない（過去作が8行ある）。びりQさんの 11-22「シノビNEXUSのリリース日が決まったので過去作やってみる【シノネク】」1本はこちらに入るが、1本なので置く\n②【急ぎ・条件3】『ニャーファクトリー』→ `MeowFactory`。表示名も。Steam app 4088520・2026-11-27（4Gamer）。機種 pc、発売日 2026-11-27\n③【急ぎ・条件1】`Dragon Quest` を止めた（alias_blocklist）。カタログの `Dragon Warrior`（DQ1）の別名にシリーズ名が入っていて、ドラクエ3リメイク・DQ6・FC版DQ4が DQ1 に入っていた。Alone／Corridor／One Life と同じ形。DQ1 は『ドラクエ1』『ドラゴンクエスト1』で今までどおり入る\n④『Q REMASTERED』… 手でキー（Steam app 2246110・2023-05-01・liica, Inc.）。機種 pc\n⑤『トリッカル』… 新しいキー『トリッカル・もちもちほっペ大作戦』（ファミ通 2025-05-28・2025-09-12。スマホ向け・Epid Games・グローバル版 2025-10-09）。題の『トリッカル』『Trickcal』を別名に（ハングルの『트릭컬 리바이브』は辞書の字の見張りに掛かるので入れない。題にはたいてい『トリッカル』も並んでいる）。機種 []。★表記はファミ通のとおり「ほっペ」（カタカナのペ）。ひらがなの「ほっぺ」も別名に。カタログの `Trickcal Patima`（pop 0・発売年なし）とは別に置く\n⑥『パワフルプロ野球2026-2027』… キー `実況パワフルプロ野球2026` は変えずに（過去の記録がこの名前で残っているため）**表示名を正式名に**直し、『パワフルプロ野球2026-2027』『パワフルプロ野球2026』を別名に。正式名は GAME Watch 2026-06-11（朝の窓が確認）\n⑦ モンハンの個別作品: 『MHP2G』→ 手でキー `Monster Hunter Freedom Unite`（表示名 モンスターハンターポータブル 2nd G）／『MH3G』→ 手でキー `Monster Hunter 3 Ultimate`（表示名 モンスターハンター3（トライ）G）／『モンハン3rd』→ `Monster Hunter Portable 3rd`／『モンハントライ』→ `Monster Hunter Tri`\n⑧『PS版』の下の個別作品: 『ソウルキャリバー6』→ `SoulCalibur VI`／『ドラゴンクエストモンスターズ2』『ドラクエモンスターズ2』『DQM2』→ カタログの2本組の行／『スーパーロボット大戦F完結編』『スパロボF完』→ 手でキー。\n  ★残り（ラングリッサー1&2・信長の野望覇王伝・イルルカ）は1本ずつで、どの版か決めきれないので今日は置く。だから **`PS版` はまだ見落としから消さない**\n⑨ 見落としから消す語: 作為村（ZOOM人狼の企画）／カラオケ／おはよう／HER TREES（2作のどちらか決まらない。4回目の報告なので理由を書いて止める）\n⑩ 何もしない: 『一致するまで終われまテン』（オンライン会議ツールで遊ぶ「ラウンジ」の中のゲームらしいが、まとめサイトでしか確かめられていない。一次ソースが見つかるまで置く）／『GITADORA』（2ch・未確認）",
+ "別名": {
+  "Shinovi Nexus: Senran Kagura": [
+   "シノビNEXUS",
+   "シノネク",
+   "シノビネクサス"
+  ],
+  "MeowFactory": [
+   "ニャーファクトリー"
+  ],
+  "Q REMASTERED": [],
+  "トリッカル・もちもちほっペ大作戦": [
+   "トリッカル・もちもちほっぺ大作戦",
+   "トリッカル",
+   "Trickcal"
+  ],
+  "実況パワフルプロ野球2026": [
+   "パワフルプロ野球2026-2027",
+   "パワフルプロ野球2026"
+  ],
+  "Monster Hunter Freedom Unite": [
+   "MHP2G",
+   "モンハンP2G",
+   "モンスターハンターポータブル2ndG"
+  ],
+  "Monster Hunter 3 Ultimate": [
+   "MH3G",
+   "モンハン3G",
+   "モンスターハンター3G"
+  ],
+  "Monster Hunter Portable 3rd": [
+   "モンハン3rd",
+   "MHP3rd"
+  ],
+  "Monster Hunter Tri": [
+   "モンハントライ"
+  ],
+  "SoulCalibur VI": [
+   "ソウルキャリバー6"
+  ],
+  "Dragon Warrior Monsters 2: Tara's Adventure & Cobi's Journey": [
+   "ドラゴンクエストモンスターズ2",
+   "ドラクエモンスターズ2",
+   "DQM2"
+  ],
+  "スーパーロボット大戦F完結編": [
+   "スパロボF完",
+   "スパロボF完結編"
+  ]
+ },
+ "表示名": {
+  "Shinovi Nexus: Senran Kagura": "シノビNEXUS -閃乱カグラ-",
+  "MeowFactory": "ニャーファクトリー",
+  "実況パワフルプロ野球2026": "パワフルプロ野球2026-2027",
+  "Monster Hunter Freedom Unite": "モンスターハンターポータブル 2nd G",
+  "Monster Hunter 3 Ultimate": "モンスターハンター3（トライ）G",
+  "Monster Hunter Portable 3rd": "モンスターハンターポータブル 3rd",
+  "Monster Hunter Tri": "モンスターハンター3（トライ）",
+  "Dragon Warrior Monsters 2: Tara's Adventure & Cobi's Journey": "ドラゴンクエストモンスターズ2"
+ },
+ "機種": {
+  "Shinovi Nexus: Senran Kagura": [],
+  "MeowFactory": [
+   "pc"
+  ],
+  "Q REMASTERED": [
+   "pc"
+  ],
+  "トリッカル・もちもちほっペ大作戦": []
+ },
+ "発売日": {
+  "Shinovi Nexus: Senran Kagura": "2026-11-29",
+  "MeowFactory": "2026-11-27"
+ },
+ "別名を止める": [
+  "Dragon Quest"
+ ],
+ "見落としから消す語": [
+  "作為村",
+  "カラオケ",
+  "おはよう",
+  "HER TREES"
+ ]
+}

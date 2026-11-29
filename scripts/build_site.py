@@ -779,8 +779,20 @@ def enrich_column(column, rows):
             column["hero_by"] = st[0].get("c", "")
         # Xに貼る画像用。小さいものを3枚並べる。1枚を大きく使うより、
         # 借りている度合いが下がる。出どころは1枚ずつ添える。
-        column["pics"] = [{"th": s.get("th", ""), "by": s.get("c", "")}
-                          for s in st[:3] if s.get("th")]
+        # ★**1チャンネル1枚**（2026-11-28）。同じチャンネルが同じサムネイルで
+        #   2本出していると（びりQさんのアズールプロミリア）、3枚のうち2枚が
+        #   同じ絵になっていた。再生数の多い順のまま、2本目以降は飛ばす。
+        #   3チャンネルに満たない日は、2枚・1枚のまま出す（同じ絵で埋めない）。
+        pics, seen_ch = [], set()
+        for s in st:
+            ch = s.get("ci") or s.get("c")
+            if not s.get("th") or ch in seen_ch:
+                continue
+            seen_ch.add(ch)
+            pics.append({"th": s.get("th", ""), "by": s.get("c", "")})
+            if len(pics) == 3:
+                break
+        column["pics"] = pics
         if cr.get("steam"):
             column["steam"] = cr["steam"]
     if not column.get("hero"):
