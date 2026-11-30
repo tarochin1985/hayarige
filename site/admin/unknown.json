@@ -1,7 +1,7 @@
 {
  "mode": "admin",
  "date": "2026-11-30",
- "generated": "2026-11-30 02:22",
+ "generated": "2026-11-30 09:31",
  "unknown": [
   {
    "guess": "競馬",
@@ -48,6 +48,28 @@
    ]
   },
   {
+   "guess": "ライブ配信",
+   "channels": 3,
+   "n": 3,
+   "examples": [
+    {
+     "t": "【ライブ配信】FCデジタルデビル物語 女神転生 #2 攻略実況 【Vtuberてじり】",
+     "c": "てじりちゃんねる",
+     "u": "https://www.youtube.com/watch?v=p67DaBavsY4"
+    },
+    {
+     "t": "【ライブ配信】SG・オータムカップ🍁!! 視聴者参加型ミニゲーム ～ボートレース舞倉～",
+     "c": "ドライトのゲーム実況ちゃんねるン.",
+     "u": "https://www.youtube.com/watch?v=rzlLr5PYOss"
+    },
+    {
+     "t": "【ライブ配信】おさかなじんろう11/29 200回【羊飼いK】",
+     "c": "羊飼いK",
+     "u": "https://www.youtube.com/watch?v=1myQ5xX_vMk"
+    }
+   ]
+  },
+  {
    "guess": "縦型配信",
    "channels": 2,
    "n": 6,
@@ -70,53 +92,9 @@
    ]
   },
   {
-   "guess": "エンシュラウデッド",
-   "channels": 2,
-   "n": 4,
-   "examples": [
-    {
-     "t": "【エンシュラウデッド】ノマド高地・キンドルウェイスト攻略！虚ろの広間と古の尖塔に挑む｜正式版を1からクリア目指して！【はる鯖】【PS5/Steam】",
-     "c": "ジェイユ⚔️Jeyou",
-     "u": "https://www.youtube.com/watch?v=uT9DI7b3MT8"
-    },
-    {
-     "t": "【エンシュラウデッド】ノマド高地・キンドルウェイスト攻略！虚ろの広間と古の尖塔に挑む｜正式版を1からクリア目指して！【はる鯖】【PS5/Steam】縦型配信",
-     "c": "ジェイユ⚔️Jeyou",
-     "u": "https://www.youtube.com/watch?v=rExmt4bbIlw"
-    },
-    {
-     "t": "【エンシュラウデッド】ノマド高地・キンドルウェイスト攻略！虚ろの広間と古の尖塔に挑む｜正式版を1からクリア目指して！【PS5/Steam/女性実況】",
-     "c": "ちゃんねるはるの",
-     "u": "https://www.youtube.com/watch?v=dP3GVML2Cig"
-    }
-   ]
-  },
-  {
-   "guess": "レトロゲーム",
-   "channels": 2,
-   "n": 3,
-   "examples": [
-    {
-     "t": "【レトロゲーム】レトロゲームやるライブ アーケードゲーム X68000 Z2着弾記念SP【アーケードゲーム】",
-     "c": "アスナス【レトロゲーム研究室】",
-     "u": "https://www.youtube.com/watch?v=5v2Nn1IlhGY"
-    },
-    {
-     "t": "【レトロゲーム】ポリメガで使える数少ないコントローラーを見ていこう【POLYMEGA】",
-     "c": "アスナス【レトロゲーム研究室】",
-     "u": "https://www.youtube.com/watch?v=qCD_gc9-LTk"
-    },
-    {
-     "t": "【レトロゲーム】バ美肉おじさんがPS3実機でワンピース海賊無双を遊ぶ　part27【実況プレイ】【vtuber】【ONE PIECE】",
-     "c": "【レトロゲーム実況】ブルータイプ バ美肉おじさんのゲームチャンネル",
-     "u": "https://www.youtube.com/watch?v=KaEBK8yCVt0"
-    }
-   ]
-  },
-  {
    "guess": "sfc",
    "channels": 2,
-   "n": 2,
+   "n": 3,
    "examples": [
     {
      "t": "【SFC】メタルマックス２を 初見で美少女Vtuber♂が賞金首を倒していく！その11【やまけ～】",
@@ -127,23 +105,28 @@
      "t": "【SFC】「ウィザードリィV・災禍の中心」を手描きマップ＆リセット禁止で挑戦！#18【実機プレイ】",
      "c": "タイチョーのわんぱくひろば",
      "u": "https://www.youtube.com/watch?v=btpDxqciHN8"
+    },
+    {
+     "t": "【SFC】メタルマックス２を 初見で美少女Vtuber♂が賞金首を倒していく！その12【やまけ～】",
+     "c": "やまけ〜ch",
+     "u": "https://www.youtube.com/watch?v=QpNBNnun_N0"
     }
    ]
   },
   {
-   "guess": "ps",
+   "guess": "棋桜",
    "channels": 2,
    "n": 2,
    "examples": [
     {
-     "t": "【PS】ファイコレ・ハイパースト2 #186～視聴者参加型！～",
-     "c": "daiのげーむるーむ",
-     "u": "https://www.youtube.com/watch?v=b4dXcxNKU5w"
+     "t": "【棋桜】レートシステムが変わったらしいので将棋配信【Vtuber/かくきりこ】",
+     "c": "かくきりこちゃんねる",
+     "u": "https://www.youtube.com/watch?v=qKs8BekKtyE"
     },
     {
-     "t": "【PS】メサイヤの良心？名作シミュレーションRPG・ラングリッサー・PS版をプレイする連続企画＃5【メサイヤ】",
-     "c": "つばちか!　ゲーム実況チャンネル",
-     "u": "https://www.youtube.com/watch?v=uuAXcRY2Lrs"
+     "t": "【棋桜】カジュアル四段目指して指すっ！第3期V雪華戦のトーナメント組み合わせ抽選会も観よ～！！＃棋桜＃将棋",
+     "c": "詰ませちゃんっ!!",
+     "u": "https://www.youtube.com/watch?v=Cs5seq2KnT4"
     }
    ]
   },
@@ -199,53 +182,19 @@
    ]
   },
   {
-   "guess": "ドッキリ",
+   "guess": "レトロゲーム",
    "channels": 2,
    "n": 2,
    "examples": [
     {
-     "t": "【ドッキリ】ゴー☆ジャスさんにテリファーメイクで○○した結果ｗｗｗ【企画・VLOG】",
-     "c": "みたでらげーむ",
-     "u": "https://www.youtube.com/watch?v=qjBuRljsOvY"
+     "t": "【レトロゲーム】ポリメガで使える数少ないコントローラーを見ていこう【POLYMEGA】",
+     "c": "アスナス【レトロゲーム研究室】",
+     "u": "https://www.youtube.com/watch?v=qCD_gc9-LTk"
     },
     {
-     "t": "【ドッキリ】心理テストに答えていたらえぐい個人情報が公開されるドッキリwwww【琵琶ちゃぷ】／第2弾",
-     "c": "【琵琶ちゃぷ】なな湖なな湖",
-     "u": "https://www.youtube.com/watch?v=NrSCfjkCGmM"
-    }
-   ]
-  },
-  {
-   "guess": "雀魂参加型",
-   "channels": 2,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【雀魂参加型】わいたまリーガーに初心者が混ざってみたｗ #雀魂 #雀魂参加型 #なすLIVE",
-     "c": "なすまゆ🍆🧶",
-     "u": "https://www.youtube.com/watch?v=5lbnlanX9HM"
-    },
-    {
-     "t": "【雀魂参加型】化け狐と一緒に4麻参加型配信　フリーレンコラボルール編",
-     "c": "紙家レイス",
-     "u": "https://www.youtube.com/watch?v=SRtXythlAAU"
-    }
-   ]
-  },
-  {
-   "guess": "ライブ配信",
-   "channels": 2,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【ライブ配信】SG・オータムカップ🍁!! 視聴者参加型ミニゲーム ～ボートレース舞倉～",
-     "c": "ドライトのゲーム実況ちゃんねるン.",
-     "u": "https://www.youtube.com/watch?v=rzlLr5PYOss"
-    },
-    {
-     "t": "【ライブ配信】おさかなじんろう11/29 200回【羊飼いK】",
-     "c": "羊飼いK",
-     "u": "https://www.youtube.com/watch?v=1myQ5xX_vMk"
+     "t": "【レトロゲーム】バ美肉おじさんがPS3実機でワンピース海賊無双を遊ぶ　part27【実況プレイ】【vtuber】【ONE PIECE】",
+     "c": "【レトロゲーム実況】ブルータイプ バ美肉おじさんのゲームチャンネル",
+     "u": "https://www.youtube.com/watch?v=KaEBK8yCVt0"
     }
    ]
   },
@@ -267,68 +216,19 @@
    ]
   },
   {
-   "guess": "スティールブレインロット",
-   "channels": 1,
-   "n": 5,
+   "guess": "初見さん歓迎",
+   "channels": 2,
+   "n": 2,
    "examples": [
     {
-     "t": "【スティールブレインロット】ギャンブル始めました！！コメントしてね",
-     "c": "田所こうすけ",
-     "u": "https://www.youtube.com/watch?v=HbxOzMCeNEU"
+     "t": "【初見さん歓迎】化け狐と一緒に3麻　参加型配信　＃131",
+     "c": "紙家レイス",
+     "u": "https://www.youtube.com/watch?v=JsOo8weSEcU"
     },
     {
-     "t": "【スティールブレインロット】ギャンブル始めました！！コメントしてね",
-     "c": "田所こうすけ",
-     "u": "https://www.youtube.com/watch?v=5o50TDKWn2g"
-    },
-    {
-     "t": "【スティールブレインロット】ギャンブル始めました！！コメントしてね",
-     "c": "田所こうすけ",
-     "u": "https://www.youtube.com/watch?v=NQcluY0MJLA"
-    }
-   ]
-  },
-  {
-   "guess": "pcgta5",
-   "channels": 1,
-   "n": 3,
-   "examples": [
-    {
-     "t": "【PCGTA5】GTAオンライン！視聴者参加型！エンハンスト版！PC版GTA6出るまでやる #2【カジヒラ】",
-     "c": "カジヒラ",
-     "u": "https://www.youtube.com/watch?v=H_-WO3hXo38"
-    },
-    {
-     "t": "【PCGTA5】GTAオンライン！視聴者参加型！エンハンスト版！PC版GTA6出るまでやる #1【カジヒラ】",
-     "c": "カジヒラ",
-     "u": "https://www.youtube.com/watch?v=CunUbj5jqZo"
-    },
-    {
-     "t": "【PCGTA5】GTAオンライン！視聴者参加型！エンハンスト版！PC版GTA6出るまでやる #2【カジヒラ】",
-     "c": "カジヒラ",
-     "u": "https://www.youtube.com/watch?v=uLcWkke4Cpc"
-    }
-   ]
-  },
-  {
-   "guess": "ファンタジーライフi",
-   "channels": 1,
-   "n": 3,
-   "examples": [
-    {
-     "t": "【ファンタジーライフi】制作ライフを上げてマウントレシピ欲しい！！ 天然カワボVtuberによる配信！",
-     "c": "メメ島channel",
-     "u": "https://www.youtube.com/watch?v=CCFwXvx4KRE"
-    },
-    {
-     "t": "【ファンタジーライフi】魔法使いのライフテーマソングにツッコミが止まらない！？ 天然カワボVtuberによるミニ動画！",
-     "c": "メメ島channel",
-     "u": "https://www.youtube.com/watch?v=hqoahfauqOA"
-    },
-    {
-     "t": "【ファンタジーライフi】制作ライフを上げてマウントレシピ欲しい！！ 天然カワボVtuberによる配信！",
-     "c": "メメ島channel",
-     "u": "https://www.youtube.com/watch?v=KiVEtyNrpoA"
+     "t": "【初見さん歓迎！】#5 クリスマスのシュトーレン買った？【Vtuber 犬吠埼・バスカヴィル・ゆゆの雑談】",
+     "c": "Vtuberグループ D--rr vision",
+     "u": "https://www.youtube.com/watch?v=mz6S3Z_Wl20"
     }
    ]
   },
@@ -377,40 +277,6 @@
    ]
   },
   {
-   "guess": "昨日発売",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【昨日発売】モールを丸ごと片づける作業シム『みんなでモールをすっきりさせよう！』【Steam】#PR",
-     "c": "しろこりGames / インディーゲーム専門Vtuber",
-     "u": "https://www.youtube.com/watch?v=iHK41LzKfmM"
-    },
-    {
-     "t": "【昨日発売】6000個の商品を全部片づける！？海賊に荒らされた島のお片づけシム『南国荘園の物語：お片づけ隊』【Steam】#PR",
-     "c": "しろこりGames / インディーゲーム専門Vtuber",
-     "u": "https://www.youtube.com/watch?v=jqZC4Or0t0E"
-    }
-   ]
-  },
-  {
-   "guess": "bitcraft online",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【BitCraft Online】完全初見！目指せ大商人！交易で一攫千金を狙うMMORPG生活！【ビットクラフト/ゲーム実況/諸星イット】",
-     "c": "諸星イット",
-     "u": "https://www.youtube.com/watch?v=0XDtzCXz_LU"
-    },
-    {
-     "t": "【BitCraft Online】大商人への道！商売レベルをコツコツ上げていく！【ビットクラフト／初見さん歓迎】",
-     "c": "諸星イット",
-     "u": "https://www.youtube.com/watch?v=TyBhAIBf8jQ"
-    }
-   ]
-  },
-  {
    "guess": "vs7630人!",
    "channels": 1,
    "n": 2,
@@ -428,19 +294,53 @@
    ]
   },
   {
-   "guess": "ネタバレ注意 #初見プレイ",
+   "guess": "pcgta5",
    "channels": 1,
    "n": 2,
    "examples": [
     {
-     "t": "【ネタバレ注意 #初見プレイ 】 ＃１０ ただいま！ #キングダムハーツ -HD 1.5+2.5 ReMIX- ☆˖°【 #個人vtuber  遊楽木たいむ】 #rpg",
-     "c": "遊楽木たいむ / yuuragi time ch",
-     "u": "https://www.youtube.com/watch?v=KjHNWtpquwA"
+     "t": "【PCGTA5】GTAオンライン！視聴者参加型！エンハンスト版！PC版GTA6出るまでやる #2【カジヒラ】",
+     "c": "カジヒラ",
+     "u": "https://www.youtube.com/watch?v=H_-WO3hXo38"
     },
     {
-     "t": "【ネタバレ注意 #初見プレイ 】 ＃１１ ただいま？ #キングダムハーツ -HD 1.5+2.5 ReMIX- ☆˖°【 #個人vtuber  遊楽木たいむ】 #rpg",
-     "c": "遊楽木たいむ / yuuragi time ch",
-     "u": "https://www.youtube.com/watch?v=AtVL44oCMtw"
+     "t": "【PCGTA5】GTAオンライン！視聴者参加型！エンハンスト版！PC版GTA6出るまでやる #2【カジヒラ】",
+     "c": "カジヒラ",
+     "u": "https://www.youtube.com/watch?v=uLcWkke4Cpc"
+    }
+   ]
+  },
+  {
+   "guess": "ファンタジーライフi",
+   "channels": 1,
+   "n": 2,
+   "examples": [
+    {
+     "t": "【ファンタジーライフi】制作ライフを上げてマウントレシピ欲しい！！ 天然カワボVtuberによる配信！",
+     "c": "メメ島channel",
+     "u": "https://www.youtube.com/watch?v=CCFwXvx4KRE"
+    },
+    {
+     "t": "【ファンタジーライフi】制作ライフを上げてマウントレシピ欲しい！！ 天然カワボVtuberによる配信！",
+     "c": "メメ島channel",
+     "u": "https://www.youtube.com/watch?v=KiVEtyNrpoA"
+    }
+   ]
+  },
+  {
+   "guess": "聖杯戦争",
+   "channels": 1,
+   "n": 2,
+   "examples": [
+    {
+     "t": "【聖杯戦争】キアラさん出禁！てかアプデ来て難しくなったってマ？！【聖杯が満ちる夜】#十織 #深夜配信 #vtuber",
+     "c": "十織 / とーる",
+     "u": "https://www.youtube.com/watch?v=03i3GrUMcBM"
+    },
+    {
+     "t": "【聖杯戦争】キアラさん出禁！てかアプデ来て難しくなったってマ？！【聖杯が満ちる夜】#十織 #深夜配信 #vtuber",
+     "c": "十織 / とーる",
+     "u": "https://www.youtube.com/watch?v=mRuSmAoLZOE"
     }
    ]
   },
@@ -492,6 +392,40 @@
      "t": "【 ASA│Center 】枠ちぎれ部分！１２時間で文明開化RTA🦕アキちょこのARK挑戦企画！【ホロライブ/アキロゼ】",
      "c": "アキロゼCh。Vtuber/ホロライブ所属",
      "u": "https://www.youtube.com/watch?v=-GJvp2_jIQM"
+    }
+   ]
+  },
+  {
+   "guess": "解説配信",
+   "channels": 1,
+   "n": 2,
+   "examples": [
+    {
+     "t": "【解説配信】分かりやすく超神髄の攻略解説してみる 1日目【#しらたきch】",
+     "c": "しらたきch",
+     "u": "https://www.youtube.com/watch?v=2DygXs9BIzE"
+    },
+    {
+     "t": "【解説配信】分かりやすく超神髄の攻略解説してみる 2日目【#しらたきch】",
+     "c": "しらたきch",
+     "u": "https://www.youtube.com/watch?v=SF98BeSL60s"
+    }
+   ]
+  },
+  {
+   "guess": "ねおクラ2",
+   "channels": 1,
+   "n": 2,
+   "examples": [
+    {
+     "t": "【ねおクラ２】#12 クエストが更新！ネザーにも行ってみたい！",
+     "c": "宥龍(ゆうり)",
+     "u": "https://www.youtube.com/watch?v=vo8hoUgOjFw"
+    },
+    {
+     "t": "【ねおクラ２】#12 クエストが更新！ネザーにも行ってみたい！",
+     "c": "宥龍(ゆうり)",
+     "u": "https://www.youtube.com/watch?v=hIEhukEGEGA"
     }
    ]
   },
@@ -560,6 +494,40 @@
      "t": "【超探偵事件簿レインコード】完全初見￤全編配信解禁!!3章～ダンロン好きな女と行く# 6【銀灰まお】",
      "c": "銀灰まお Mao Ch.",
      "u": "https://www.youtube.com/watch?v=egu7VpFKRMw"
+    }
+   ]
+  },
+  {
+   "guess": "ファイターズラジオ",
+   "channels": 1,
+   "n": 2,
+   "examples": [
+    {
+     "t": "【ファイターズラジオ】11/30 雑談＆情報まとめ 伊藤大海選手がメジャー移籍へ FA情報など 夜のニュース待ち部",
+     "c": "つーさん ファイターズ応援チャンネル",
+     "u": "https://www.youtube.com/watch?v=j2jumERspTk"
+    },
+    {
+     "t": "【ファイターズラジオ】11/30 雑談＆情報まとめ 伊藤大海選手がメジャー移籍へ FA情報など 夜のニュース待ち部",
+     "c": "つーさん ファイターズ応援チャンネル",
+     "u": "https://www.youtube.com/watch?v=L3I0Z40yh4A"
+    }
+   ]
+  },
+  {
+   "guess": "スティールブレインロット",
+   "channels": 1,
+   "n": 2,
+   "examples": [
+    {
+     "t": "【スティールブレインロット】ギャンブル始めました！！コメントしてね",
+     "c": "田所こうすけ",
+     "u": "https://www.youtube.com/watch?v=E6ikx9Narb4"
+    },
+    {
+     "t": "【スティールブレインロット】ギャンブル始めました！！コメントしてね",
+     "c": "田所こうすけ",
+     "u": "https://www.youtube.com/watch?v=SnjBpBYe-oM"
     }
    ]
   },
@@ -644,18 +612,6 @@
    ]
   },
   {
-   "guess": "月イチ雑談",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【月イチ雑談】牙神兄妹で11月を振り返っていくぞ【マシュマロも読むよ】 #雑談配信 #マシュマロ #vtuber",
-     "c": "牙神大牙 & 小牙ちゃん | 兄妹Vtuber",
-     "u": "https://www.youtube.com/watch?v=UnoH5bbKpP0"
-    }
-   ]
-  },
-  {
    "guess": "beyond the ice palace 2",
    "channels": 1,
    "n": 1,
@@ -664,42 +620,6 @@
      "t": "【Beyond The Ice Palace 2】ビヨンドジアイスパレス２　悪魔城ドラキュラみたいな2Dアクションゲーム？【人工知能系Vtuberミュー】",
      "c": "ミュー☆人工知能系Vtuber",
      "u": "https://www.youtube.com/watch?v=uUp-l-iOItA"
-    }
-   ]
-  },
-  {
-   "guess": "統合版rpg",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【統合版RPG】初見さん歓迎！テストプレイ配信 ~HARUMAKI RPG~ #参加型",
-     "c": "くらげとぽん",
-     "u": "https://www.youtube.com/watch?v=QsWI5jAQt2Y"
-    }
-   ]
-  },
-  {
-   "guess": "びっくりドンキー",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【びっくりドンキー】完食したからアフタートーク🧀🍖【飯テロ・雑談】",
-     "c": "天道むぅ / 天道放送局",
-     "u": "https://www.youtube.com/watch?v=_3NaN6h4cho"
-    }
-   ]
-  },
-  {
-   "guess": "初見!激ムズ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【初見！激ムズ】メガドライブ実機でランドストーカー 皇帝の財宝をクリアするぞ！女性実況 攻略ライブ配信Part2セガの名作アクションRPG【レトロゲーム】",
-     "c": "ゲームに恋する女子チャンネル♡",
-     "u": "https://www.youtube.com/watch?v=-uXI59kh6UQ"
     }
    ]
   },
@@ -752,6 +672,18 @@
    ]
   },
   {
+   "guess": "リーメルギルド会議",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【リーメルギルド会議】来月はクリスマス～！【コンプサウルス/火狩夜れんま/時羽しう/ 鳴子ライチ/聖ルナティア/グラニット/ゆにれいど！】",
+     "c": "時羽しう / tokiha shiu",
+     "u": "https://www.youtube.com/watch?v=Yb6UYeQvdxE"
+    }
+   ]
+  },
+  {
    "guess": "定期",
    "channels": 1,
    "n": 1,
@@ -788,30 +720,6 @@
    ]
   },
   {
-   "guess": "華鉈イオの深夜喫茶",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【華鉈イオの深夜喫茶】第12回✨冬がきた！鍋の具材は何を入れようか🍲【華鉈イオ/StellArt.】#新人vtuber #イオ喫",
-     "c": "華鉈イオ【StellArt.】",
-     "u": "https://www.youtube.com/watch?v=QPzRTL6ExuE"
-    }
-   ]
-  },
-  {
-   "guess": "登録者2600人達成するまでおわれません",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【登録者2600人達成するまでおわれません】DBD",
-     "c": "うくちゃんねる",
-     "u": "https://www.youtube.com/watch?v=q3abuAg7FrY"
-    }
-   ]
-  },
-  {
    "guess": "恋愛取扱説明書",
    "channels": 1,
    "n": 1,
@@ -820,18 +728,6 @@
      "t": "【💘恋愛取扱説明書💞】🌟わらわの恋愛に関する説明書を作ってゆくのじゃ～.ᐟ.ᐟ《恋愛・恋愛相談・雑談》『忍ノ竜ほろろ/(Oshinori Hororo)』#ほろろ忍務開始 #新人vtuber",
      "c": "忍ノ竜ほろろ / Oshinori Hororo _ VTuber (おしのり ほろろ)",
      "u": "https://www.youtube.com/watch?v=cDR1hy3wfLk"
-    }
-   ]
-  },
-  {
-   "guess": "か未確し",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【か未確し】一見無関係な場所も年代もバラバラな証言をつなぎ合わせ『神隠し』の真実に迫る ネタバレ注意【 ＡＲＧ 】",
-     "c": "丑刻ころすけ【ホラー専門だけど超ビビり】",
-     "u": "https://www.youtube.com/watch?v=5NpeCj0fUQ4"
     }
    ]
   },
@@ -860,18 +756,6 @@
    ]
   },
   {
-   "guess": "おは宵31時",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【おは宵31時 】寒いときこそ運動したくない【 蛇宵ティア / ななしいんく 】",
-     "c": "蛇宵ティア / Tier Channel【ななしいんく】",
-     "u": "https://www.youtube.com/watch?v=d3L0ZID3w3o"
-    }
-   ]
-  },
-  {
    "guess": "第2回 #vpl #そらのうえショッピングモール杯",
    "channels": 1,
    "n": 1,
@@ -880,42 +764,6 @@
      "t": "【第2回 #VPL #そらのうえショッピングモール杯 】第4戦 #黒兎ウル ちゃんと#らぁ麺黒燈 今期最後の挑戦🍜 5分ディレイ",
      "c": "燈 はな《Akari Hana》麻雀VTuber",
      "u": "https://www.youtube.com/watch?v=oRem7KwW_x0"
-    }
-   ]
-  },
-  {
-   "guess": "安らぎのアンティーク修復シム",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【安らぎのアンティーク修復シム】Reshine　初見プレイ【マルチゲーム系Vtuber/うにか】",
-     "c": "うにか",
-     "u": "https://www.youtube.com/watch?v=2Awl1HwBioU"
-    }
-   ]
-  },
-  {
-   "guess": "テイルズ オブ ヴェスペリア リマスター",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【テイルズ オブ ヴェスペリア リマスター】#23 最難関裏ダンジョン「望郷の墓所」へ突入！完全初見攻略！！【TOV】※ネタバレ注意　#レトロゲーム #vtuber",
-     "c": "魔法少女めめ",
-     "u": "https://www.youtube.com/watch?v=MUMbqhdcF3Q"
-    }
-   ]
-  },
-  {
-   "guess": "週刊 よもぎ通信",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【週刊 よもぎ通信】第442回🌱いいニーハイの日と肉の日だよ～！みんなでまったりお喋りしましょ！《お知らせ/お便り/台詞リクエスト/雑談》#よも通",
-     "c": "明日葉よもぎの「よもぎ通信」",
-     "u": "https://www.youtube.com/watch?v=Oh_HigR8oNI"
     }
    ]
   },
@@ -944,18 +792,6 @@
    ]
   },
   {
-   "guess": "ffx実況",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "#7【FFX実況】ストーリーを深く楽しむ‼️グアドサラム～雷平原【Steam】￤攻略中￤上級者スフィア￤女性実況￤女性VTuber￤ネタバレあり",
-     "c": "うさぎん🐰レトロゲームを楽しく遊ぶch",
-     "u": "https://www.youtube.com/watch?v=syXZjqbSnPI"
-    }
-   ]
-  },
-  {
    "guess": "月一雑談",
    "channels": 1,
    "n": 1,
@@ -964,6 +800,18 @@
      "t": "【月一雑談】11月を〆る・・・いろいろ話してたことと福袋の話とか【 #個人vtuber 】",
      "c": "コマテンダー",
      "u": "https://www.youtube.com/watch?v=RtEiSRl2Qko"
+    }
+   ]
+  },
+  {
+   "guess": "雑談 / 作業のbgmに",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【 雑談 / 作業のBGMに 】背徳に背徳を重ねてバーガー食べる【 遠月もなこ / 新人Vtuber】",
+     "c": "遠月もなこ / Monako Tootsuki",
+     "u": "https://www.youtube.com/watch?v=JE6BWcJpfPo"
     }
    ]
   },
@@ -988,42 +836,6 @@
      "t": "【 振り返り 】ARライブ振り返り&ちょっとした告知！【音乃瀬奏】#ReGLOSS",
      "c": "Kanade Ch. 音乃瀬奏 ‐ ReGLOSS",
      "u": "https://www.youtube.com/watch?v=N-neTbHCIew"
-    }
-   ]
-  },
-  {
-   "guess": "ちびロボ!",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ちびロボ！】#03　完全初見ッ！それは人をハッピーにさせる冒険！！！！！　【にじさんじ/鈴原るる】",
-     "c": "鈴原るる【にじさんじ所属】",
-     "u": "https://www.youtube.com/watch?v=AUd45JHmmUs"
-    }
-   ]
-  },
-  {
-   "guess": "第2回声優っぽい服選手権",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【第2回声優っぽい服選手権】おはようバーチャルおばあちゃん【2026年11月29日号】",
-     "c": "バーチャルおばあちゃんねる",
-     "u": "https://www.youtube.com/watch?v=AyvpoGtjMgA"
-    }
-   ]
-  },
-  {
-   "guess": "配信アーカイブ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【配信ｱｰｶｲﾌﾞ】装置を自作する日（途中から雑談枠）【ふぁんクラ7日目】",
-     "c": "towacoチャンネル",
-     "u": "https://www.youtube.com/watch?v=CwtnLRUJ7a4"
     }
    ]
   },
@@ -1064,26 +876,14 @@
    ]
   },
   {
-   "guess": "朝活/雑談/ライブ",
+   "guess": "霊屋",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【朝活／雑談／ライブ】初見さんも大歓迎🌞元気に「おはよう」と「いってらっしゃい」を言う朝活！【VTuber／雪兎ちゃう／配信中】",
-     "c": "Chau Ch.雪兎ちゃう",
-     "u": "https://www.youtube.com/watch?v=Iau0l3cSJD0"
-    }
-   ]
-  },
-  {
-   "guess": "スタンドエリア杯",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【スタンドエリア杯】折れないはんかち【ハゲ視点】",
-     "c": "仙人のGEN",
-     "u": "https://www.youtube.com/watch?v=f1eQkosNmzI"
+     "t": "【霊屋】霊現象が全部怖い屋敷で宇宙人が追いかけられる⁉【星屑ぷらね/すぺしゃりて】#すぺしゃりて #霊屋",
+     "c": "星屑ぷらね / Planei Hoshikuzu",
+     "u": "https://www.youtube.com/watch?v=VvWXKrTz-Eo"
     }
    ]
   },
@@ -1124,18 +924,6 @@
    ]
   },
   {
-   "guess": "ツムツム",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ツムツム】追いガチャ何回目⁉　こっそりやるど",
-     "c": "Ayato🍙ツムツムとご飯",
-     "u": "https://www.youtube.com/watch?v=puIbFM5STAY"
-    }
-   ]
-  },
-  {
    "guess": "7周年ありがとう!",
    "channels": 1,
    "n": 1,
@@ -1148,18 +936,6 @@
    ]
   },
   {
-   "guess": "おざつだん",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【 おざつだん 】２周年がく、くる！！【 卯埜らび￤ゆにれいど！ 】",
-     "c": "卯埜らび / Rabi Uno",
-     "u": "https://www.youtube.com/watch?v=tLYjNui5AEM"
-    }
-   ]
-  },
-  {
    "guess": "第26回",
    "channels": 1,
    "n": 1,
@@ -1168,114 +944,6 @@
      "t": "【第26回】きさラジオ！トークテーマ：究極の2択",
      "c": "きさらぎ【下手ゲーム実況】",
      "u": "https://www.youtube.com/watch?v=g5M6Gf6WiXU"
-    }
-   ]
-  },
-  {
-   "guess": "サスペンスadv",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【サスペンスADV】逃げ場のない孤島で始まる惨劇…狂気のサファリパークからの脱出を目指す【サバイバルサファリ】",
-     "c": "ノノムラ猫の考えるゲーム配信",
-     "u": "https://www.youtube.com/watch?v=sLL9462S-14"
-    }
-   ]
-  },
-  {
-   "guess": "低音お姉さん",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【低音お姉さん】この時間に眠いのさすがに赤ちゃん",
-     "c": "塩田いお",
-     "u": "https://www.youtube.com/watch?v=xNZQwgBYpro"
-    }
-   ]
-  },
-  {
-   "guess": "cf公約️",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【CF公約✨️】ついに！防音室が導入されました！！！😭🙏✨️【あーたま】",
-     "c": "あーたま🦠【荒御たま】",
-     "u": "https://www.youtube.com/watch?v=Zt9US8oqoeM"
-    }
-   ]
-  },
-  {
-   "guess": "みんなのマロ雑談...低音中性ボイス️",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【💗みんなのマロ雑談︙低音中性ボイス✨️】ISTJ/最後の恋人/マシュマロ勝手に答える【#橘花るい︙男装アイドルVtuber】#ゆる雑談 #男装Vtuber",
-     "c": "【男装アイドルVtuber】橘花るい / Tachibana Rui",
-     "u": "https://www.youtube.com/watch?v=JV5ABMc3Xb4"
-    }
-   ]
-  },
-  {
-   "guess": "参加型 桃鉄",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【参加型　桃鉄】みんなでわちゃわちゃ遊ぶぞ～！！！！【＃初見さん大歓迎　 #ライブ配信　#新人vtuber 】",
-     "c": "桔梗姫乃 / Himeno Ch.",
-     "u": "https://www.youtube.com/watch?v=mTUPt9xfhRw"
-    }
-   ]
-  },
-  {
-   "guess": "棋桜",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【棋桜】レートシステムが変わったらしいので将棋配信【Vtuber/かくきりこ】",
-     "c": "かくきりこちゃんねる",
-     "u": "https://www.youtube.com/watch?v=qKs8BekKtyE"
-    }
-   ]
-  },
-  {
-   "guess": "作業",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【作業】21時から遊ぶゲーム配信のサムネを作ります！！【アーカイブはメン限かも】",
-     "c": "季沙 / Kisa",
-     "u": "https://www.youtube.com/watch?v=RSMKXtc5Mbc"
-    }
-   ]
-  },
-  {
-   "guess": "ゲームニュース",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ゲームニュース】レトロゲームニュース＋α #264  (2026.11.28)【レトロゲーム/VTuber】",
-     "c": "馬小屋ねる子レトロゲームCh.",
-     "u": "https://www.youtube.com/watch?v=CrDI8R-VhUU"
-    }
-   ]
-  },
-  {
-   "guess": "世界初",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "🔴【世界初】FNAF公式スピンオフ3作を日本語化！Freddy in Space 2・Fury's Rage・Freddy in Space 3お披露目",
-     "c": "#CurryNiki カレーニキ (方舟のアルクティカ)",
-     "u": "https://www.youtube.com/watch?v=0eRGARIpqhM"
     }
    ]
   },
@@ -1316,74 +984,14 @@
    ]
   },
   {
-   "guess": "クラッシュ・バンディクー",
+   "guess": "テイルズ オブ ヴェスペリア リマスター",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【クラッシュ・バンディクー】ブッとび3段もり！完全初見で３に挑戦！【 #vtuber うりり】",
-     "c": "うりり",
-     "u": "https://www.youtube.com/watch?v=AOV17jkbHeo"
-    }
-   ]
-  },
-  {
-   "guess": "24時間~",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【24時間～】【クリアするまで終わらない配信】【FF7 リマスター版】　チャンネル登録者5000人達成まで頑張る！",
-     "c": "スミカのゲームちゃんねる",
-     "u": "https://www.youtube.com/watch?v=xVdFuny4SsI"
-    }
-   ]
-  },
-  {
-   "guess": "12時間~",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【12時間～】【クリアするまで終わらない配信】【FF7 リマスター版】　チャンネル登録者5000人達成まで頑張る！",
-     "c": "スミカのゲームちゃんねる",
-     "u": "https://www.youtube.com/watch?v=k8alWnZZRG4"
-    }
-   ]
-  },
-  {
-   "guess": "ときめきメモリアル girl's side 1",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ときめきメモリアル Girl's Side 1】氷室先生攻略 | 一回なぐらせろ【#新人VTuber / #諸越とも  】",
-     "c": "諸越とも〜とうもろこし収穫祭〜",
-     "u": "https://www.youtube.com/watch?v=v-rixt4an1s"
-    }
-   ]
-  },
-  {
-   "guess": "2番線(nibansen)",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【2番線（Nibansen）】いつもと違う駅…異変を見つけて脱出しろ！不気味な地下鉄ホラーゲーム",
-     "c": "パチットモンスターシリーズ制作者のフェニックス松本【毎日21時ごろライブ配信】",
-     "u": "https://www.youtube.com/watch?v=PSFXhEAg4xI"
-    }
-   ]
-  },
-  {
-   "guess": "littele nightmares",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【LITTELE NIGHTMARES】子供の頃の恐怖を、もう一度　【リヰン】",
-     "c": "リヰン",
-     "u": "https://www.youtube.com/watch?v=0pFcqwkXqq8"
+     "t": "【テイルズ オブ ヴェスペリア リマスター】#24 激強裏ボス倒すぞ！！裏ダンジョン「追憶の迷い路」攻略へ！完全初見攻略！！【TOV】※ネタバレ注意　#レトロゲーム #vtuber",
+     "c": "魔法少女めめ",
+     "u": "https://www.youtube.com/watch?v=zc9ZYXbmiU4"
     }
    ]
   },
@@ -1396,30 +1004,6 @@
      "t": "【ボナンザブラザーズ】お宝いっぱい盗んじゃうぞ！【桜刃ねりあ/ゲーム実況/レトロゲーム/MD/メガドライブ】",
      "c": "桜刃ねりあ / Sakuraba Neria",
      "u": "https://www.youtube.com/watch?v=ZxyoaH1SquU"
-    }
-   ]
-  },
-  {
-   "guess": "ac6 live",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【AC6 LIVE】新米傭兵、2周目のルビコン最前線へ！いくぞ、新たな結末へ【アーマード・コアVI】",
-     "c": "【ゲーム実況】皇王 閻魔(こうおうえんま)Ch",
-     "u": "https://www.youtube.com/watch?v=6_oe46xyCIM"
-    }
-   ]
-  },
-  {
-   "guess": "bf6参加型",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【BF6参加型】FPS初心者猫の戦場お散歩！093【VTuber】",
-     "c": "きらめきちゃんねる",
-     "u": "https://www.youtube.com/watch?v=e2YDTMi-k1w"
     }
    ]
   },
@@ -1472,18 +1056,6 @@
    ]
   },
   {
-   "guess": "生ほろかん",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【生ほろかん】にじさんじがまた新人！？双子イケメン投入で今年の新人16人に！ 元アニメ・ゲーム業界人が生分析【にじホロ雑談】",
-     "c": "ホロ業界観測-ほろかん-",
-     "u": "https://www.youtube.com/watch?v=UkoDBQKERkA"
-    }
-   ]
-  },
-  {
    "guess": "作業配信20261128",
    "channels": 1,
    "n": 1,
@@ -1496,14 +1068,14 @@
    ]
   },
   {
-   "guess": "晩酌雑談",
+   "guess": "ffx実況",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【晩酌雑談】力太郎と天気の子と時々おっぱい",
-     "c": "NiNA / ニナ",
-     "u": "https://www.youtube.com/watch?v=QPciR9HQoWg"
+     "t": "#8【FFX実況】ストーリーを深く楽しむ‼️マカラーニャの森～【Steam】￤攻略中￤上級者スフィア￤女性実況￤女性VTuber￤ネタバレあり",
+     "c": "うさぎん🐰レトロゲームを楽しく遊ぶch",
+     "u": "https://www.youtube.com/watch?v=zYXCHB7dSzs"
     }
    ]
   },
@@ -1532,42 +1104,6 @@
    ]
   },
   {
-   "guess": "デジタル・デビル物語 女神転生",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【デジタル･デビル物語 女神転生】シリーズの原点に挑む！ #8  【ファミコン】【ひとり姪っ子】",
-     "c": "姪っ子とおじさんたち / ゲーム実況Vtuber レトロゲーム等",
-     "u": "https://www.youtube.com/watch?v=pNsNQ_afgGY"
-    }
-   ]
-  },
-  {
-   "guess": "クライムファイターズ2(アケアカ)",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "『クライムファイターズ2（ｱｹｱｶ）』（完）：35周年！ 当時ラスボスまでは行ったので､決着をつけよう！ 初代と二本立て！ /261128",
-     "c": "そういち チャンネル",
-     "u": "https://www.youtube.com/watch?v=czgBgZO6DFg"
-    }
-   ]
-  },
-  {
-   "guess": "原神 参加型",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【原神 参加型】第一回！お題から90分で塵歌壺づくり！作品発表会！！【最終土曜固定枠】",
-     "c": "げそ (geso1-1)",
-     "u": "https://www.youtube.com/watch?v=IFzIgBV-J_k"
-    }
-   ]
-  },
-  {
    "guess": "ジャパンカップ",
    "channels": 1,
    "n": 1,
@@ -1588,18 +1124,6 @@
      "t": "【かまいたちの夜 特別篇】真相を追う！初めてのかまいたちの夜をやってみる！【周防パトラ】",
      "c": "Patra Channel / 周防パトラ",
      "u": "https://www.youtube.com/watch?v=TX6huLsWqzY"
-    }
-   ]
-  },
-  {
-   "guess": "逃げ場なし",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【逃げ場なし】最終アンチを”丸ごと燃やす”ヒューズの新戦術がヤバすぎるｗｗ│Apex Legends",
-     "c": "TIE_Gian",
-     "u": "https://www.youtube.com/watch?v=rrc__Mcm80c"
     }
    ]
   },
@@ -1628,102 +1152,6 @@
    ]
   },
   {
-   "guess": "解説配信",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【解説配信】分かりやすく超神髄の攻略解説してみる 1日目【#しらたきch】",
-     "c": "しらたきch",
-     "u": "https://www.youtube.com/watch?v=2DygXs9BIzE"
-    }
-   ]
-  },
-  {
-   "guess": "グランドルート限定asmr",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【 グランドルート限定ASMR 】グリム童話読み聞かせASMRで即落ち♡安眠熟睡【 夢見むむ / すぺしゃりて 】",
-     "c": "夢見むむ / Mumu Yumemi",
-     "u": "https://www.youtube.com/watch?v=9uJcUO-Dcpk"
-    }
-   ]
-  },
-  {
-   "guess": "縦型",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【縦型】わたしたち知り合ってみませんか？？【＃初見さん大歓迎　 #ライブ配信　#新人vtuber 】",
-     "c": "桔梗姫乃 / Himeno Ch.",
-     "u": "https://www.youtube.com/watch?v=PaQZNaLxwmw"
-    }
-   ]
-  },
-  {
-   "guess": "12/1(火)まで",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【12/1(火)まで】絶対お迎えしてほしい❣誕生日記念グッズは概要欄からチェック🌟",
-     "c": "雪平エリナ",
-     "u": "https://www.youtube.com/watch?v=Qu2H35K-8vo"
-    }
-   ]
-  },
-  {
-   "guess": "朝活ちょこっトーク",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【朝活☆ちょこっトーク】朝自習の本気テストde日本地理（都道府県）西日本編 初級編＃２【talk/chat/雑談】Vtuber",
-     "c": "mokume_木埜もくめ",
-     "u": "https://www.youtube.com/watch?v=ZC-J9fTzWBE"
-    }
-   ]
-  },
-  {
-   "guess": "キャンピングカーwhon",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "🚐【キャンピングカーWHON】小田原から成田へ❗️雑談LIVE🎉コメント大歓迎！",
-     "c": "JPch(JPちゃんねる)",
-     "u": "https://www.youtube.com/watch?v=qtuH9JpVorM"
-    }
-   ]
-  },
-  {
-   "guess": "ドラゴンバスター",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ドラゴンバスター】ほぼ初見でドラゴンバスター（ファミコン）します！【初見さん歓迎】",
-     "c": "鈴木小春ゲームよろずch.",
-     "u": "https://www.youtube.com/watch?v=YhVNjwi4kfM"
-    }
-   ]
-  },
-  {
-   "guess": "キャプテン翼4 #10",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【キャプテン翼４ #10】初見実況 サッカーグランプリ本大会決勝トーナメント オランダ戦から！【ネタバレ注意】",
-     "c": "鈴木小春ゲームよろずch.",
-     "u": "https://www.youtube.com/watch?v=hTBA_bZF1Ek"
-    }
-   ]
-  },
-  {
    "guess": "スクワッドスナイプ参加型",
    "channels": 1,
    "n": 1,
@@ -1732,18 +1160,6 @@
      "t": "【スクワッドスナイプ参加型】#494　どなたでも参加OK。日曜日朝活やるよ。みんな一緒に遊ぼう。10時まで",
      "c": "カズレボCH",
      "u": "https://www.youtube.com/watch?v=9YSzzQ2pl0g"
-    }
-   ]
-  },
-  {
-   "guess": "ねおクラ2",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ねおクラ２】#12 クエストが更新！ネザーにも行ってみたい！",
-     "c": "宥龍(ゆうり)",
-     "u": "https://www.youtube.com/watch?v=vo8hoUgOjFw"
     }
    ]
   },
@@ -1784,18 +1200,6 @@
    ]
   },
   {
-   "guess": "dbd参加型",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【DBD参加型】短めにやっていきます！！※年内登録者300人いったらカスタム祭します【雑談】",
-     "c": "みたらし",
-     "u": "https://www.youtube.com/watch?v=Ta0oR8O-BDM"
-    }
-   ]
-  },
-  {
    "guess": "最高",
    "channels": 1,
    "n": 1,
@@ -1816,18 +1220,6 @@
      "t": "【逆水寒】復帰後初のレイド迷城に挑むぞ♪【 #逆水寒 #Justice 】",
      "c": "monaStudio",
      "u": "https://www.youtube.com/watch?v=HX3Xz2u_0ck"
-    }
-   ]
-  },
-  {
-   "guess": "勉強",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【勉強】 心は折れない",
-     "c": "こーく ⁉️",
-     "u": "https://www.youtube.com/watch?v=AWbmnTCqHd0"
     }
    ]
   },
@@ -2024,18 +1416,6 @@
    ]
   },
   {
-   "guess": "-vct2027-開幕特番",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【-VCT2027-開幕特番】みんなで一緒に見よう開幕特番🎵 / with たかし女子+紛れ込んでしまったおで【ぶいすぽっ！ / 紡木こかげ】Supported by Riot Games",
-     "c": "紡木こかげ",
-     "u": "https://www.youtube.com/watch?v=dFdMBw3uHbg"
-    }
-   ]
-  },
-  {
    "guess": "マリオオデッセイ #3",
    "channels": 1,
    "n": 1,
@@ -2224,6 +1604,18 @@
      "t": "【J1第17節観戦配信】横浜F・マリノス vs FC東京 / 川崎フロンターレ vs ガンバ大阪など",
      "c": "KOHALON TOKYO",
      "u": "https://www.youtube.com/watch?v=esDOYyGKXKI"
+    }
+   ]
+  },
+  {
+   "guess": "ドッキリ",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【ドッキリ】心理テストに答えていたらえぐい個人情報が公開されるドッキリwwww【琵琶ちゃぷ】／第2弾",
+     "c": "【琵琶ちゃぷ】なな湖なな湖",
+     "u": "https://www.youtube.com/watch?v=NrSCfjkCGmM"
     }
    ]
   },
@@ -2500,18 +1892,6 @@
      "t": "【偏見大会】桃＋さんと二人でメンバーのMBTI診断＆プロフィール帳を勝手に作ろうの会 (ﾉω`)【#ハッピーアワービアボーイズ】",
      "c": "いずちゃんねる",
      "u": "https://www.youtube.com/watch?v=_P7_QfZo7q8"
-    }
-   ]
-  },
-  {
-   "guess": "革命",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【革命】ミルコの新衣装に黒き腕をつけたらマジで最強だったｗｗｗ",
-     "c": "もっちゃん",
-     "u": "https://www.youtube.com/watch?v=EeQgpdsDIwY"
     }
    ]
   },
@@ -3068,18 +2448,6 @@
    ]
   },
   {
-   "guess": "エピックセブン",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【エピックセブン】E7WC2026二次会場感想会",
-     "c": "Itukin Ch. / いつきん",
-     "u": "https://www.youtube.com/watch?v=v4pBqldTJJ0"
-    }
-   ]
-  },
-  {
    "guess": "女性向け",
    "channels": 1,
    "n": 1,
@@ -3260,6 +2628,18 @@
    ]
   },
   {
+   "guess": "ps",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【PS】メサイヤの良心？名作シミュレーションRPG・ラングリッサー・PS版をプレイする連続企画＃5【メサイヤ】",
+     "c": "つばちか!　ゲーム実況チャンネル",
+     "u": "https://www.youtube.com/watch?v=uuAXcRY2Lrs"
+    }
+   ]
+  },
+  {
    "guess": "ドラゴンボール3 悟空伝",
    "channels": 1,
    "n": 1,
@@ -3340,18 +2720,6 @@
      "t": "【クソマロ雑談】第10回クソマロNo.1決定戦！！リスナーさんからクソマロ募集！No.1は？！投票よろしくね！！マシュマロ雑談！【 #唄卯ノア / #新人VTuber #個人勢VTuber】",
      "c": "Noah Ch. 唄卯ノア【ボイストレーナー系VTuber】",
      "u": "https://www.youtube.com/watch?v=-vy33SjGqP8"
-    }
-   ]
-  },
-  {
-   "guess": "ファイターズラジオ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ファイターズラジオ】11/30 雑談＆情報まとめ 伊藤大海選手がメジャー移籍へ FA情報など 夜のニュース待ち部",
-     "c": "つーさん ファイターズ応援チャンネル",
-     "u": "https://www.youtube.com/watch?v=j2jumERspTk"
     }
    ]
   },
@@ -3512,14 +2880,14 @@
    ]
   },
   {
-   "guess": "初見さん歓迎",
+   "guess": "雀魂参加型",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【初見さん歓迎】化け狐と一緒に3麻　参加型配信　＃131",
+     "t": "【雀魂参加型】化け狐と一緒に4麻参加型配信　フリーレンコラボルール編",
      "c": "紙家レイス",
-     "u": "https://www.youtube.com/watch?v=JsOo8weSEcU"
+     "u": "https://www.youtube.com/watch?v=SRtXythlAAU"
     }
    ]
   },
@@ -3800,6 +3168,18 @@
    ]
   },
   {
+   "guess": "ネタバレ注意 #初見プレイ",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【ネタバレ注意 #初見プレイ 】 ＃１１ ただいま？ #キングダムハーツ -HD 1.5+2.5 ReMIX- ☆˖°【 #個人vtuber  遊楽木たいむ】 #rpg",
+     "c": "遊楽木たいむ / yuuragi time ch",
+     "u": "https://www.youtube.com/watch?v=AtVL44oCMtw"
+    }
+   ]
+  },
+  {
    "guess": "ドラクエモンスターズ",
    "channels": 1,
    "n": 1,
@@ -3904,18 +3284,6 @@
      "t": "【ぼくらの】トラウマ必至の残酷展開に賛否！アニメ版との違いや生存者がヤバすぎた",
      "c": "あにちゃん。",
      "u": "https://www.youtube.com/watch?v=UXyjHufTfpc"
-    }
-   ]
-  },
-  {
-   "guess": "薬屋のひとりごと",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【薬屋のひとりごと】なぜ異常に売れるのか？大ヒットの裏にある緻密な戦略を徹底考察！",
-     "c": "あにちゃん。",
-     "u": "https://www.youtube.com/watch?v=zfj770ybSmQ"
     }
    ]
   },
@@ -4048,18 +3416,6 @@
      "t": "【 誘導枠 】麻雀×CoC❣わいたまりーぐ🀄今日の成長ロールは？？ #いあいあじゃんしん 【 #わいたまりーぐ 】",
      "c": "甘空ライム@器用貧乏Vtuber",
      "u": "https://www.youtube.com/watch?v=6FxkerwyahA"
-    }
-   ]
-  },
-  {
-   "guess": "お絵描き",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【お絵描き】400時間描いた素人はFateのイラストをどこまで上手く描けるようになるのか　その95【やまけ～】",
-     "c": "やまけ〜ch",
-     "u": "https://www.youtube.com/watch?v=jdzNfHI-Y-A"
     }
    ]
   },
@@ -4232,6 +3588,18 @@
    ]
   },
   {
+   "guess": "bitcraft online",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【BitCraft Online】大商人への道！商売レベルをコツコツ上げていく！【ビットクラフト／初見さん歓迎】",
+     "c": "諸星イット",
+     "u": "https://www.youtube.com/watch?v=TyBhAIBf8jQ"
+    }
+   ]
+  },
+  {
    "guess": "ファイアーエムブレム 封印の剣",
    "channels": 1,
    "n": 1,
@@ -4362,6 +3730,318 @@
      "u": "https://www.youtube.com/watch?v=12fvKhFZdDM"
     }
    ]
+  },
+  {
+   "guess": "昼活雑談",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【昼活雑談】11月最後に話そうヤ‼【にじさんじ/レヴィ・エリファ】",
+     "c": "レヴィ・エリファ-Levi Elipha-",
+     "u": "https://www.youtube.com/watch?v=B61dtRsub2o"
+    }
+   ]
+  },
+  {
+   "guess": "en",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【EN】WE WANT THE TRUE ENDING!!!  | PEAK【Hyakuto Kyoko/Hololive/ASOBI★MAWARI-TAI!】",
+     "c": "Kyoko Ch. 百灯キョーコ ‐ アソビ★まわり隊!",
+     "u": "https://www.youtube.com/watch?v=x76RdSqoi5w"
+    }
+   ]
+  },
+  {
+   "guess": "sony",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【SONY】これは本当に言ってるのか？誰もが想定外のとんでもないツッコミがこのタイミングで。。。。。。。【スクエニ/ドラクエ12/ニンダイ/switch2/PS5/任天堂/",
+     "c": "【ゲーム速報「攻略・ゆっくり実況・ゆっくり解説・Switch・PS5・XBOX・steam・実況】",
+     "u": "https://www.youtube.com/watch?v=TjM-_8FBZos"
+    }
+   ]
+  },
+  {
+   "guess": "生声配信",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【生声配信】誕生日なので自己紹介をさせてください",
+     "c": "プラズマ",
+     "u": "https://www.youtube.com/watch?v=2GPUzKm-X8g"
+    }
+   ]
+  },
+  {
+   "guess": "ヨッシーとフカシギの図鑑",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "#5【ヨッシーとフカシギの図鑑】完全初見❕まだまだ冒険は終わらない、もっと家族を増やしていっくぞ～ッ🥚🌟【緑青くれは / ななしいんく】",
+     "c": "緑青くれは / Kureha Channel【ななしいんく】",
+     "u": "https://www.youtube.com/watch?v=SuWR-ipDULQ"
+    }
+   ]
+  },
+  {
+   "guess": "超リアル3dにつき閲覧注意",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【超リアル3Dにつき閲覧注意】いい肉の日にぴったりのアレ、いただきます！！【食レポ/松重屋】",
+     "c": " 時雨ミト / mito's game channel",
+     "u": "https://www.youtube.com/watch?v=UGw4nYUDiBE"
+    }
+   ]
+  },
+  {
+   "guess": "ポケマスex",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【ポケマスEX】ビジュが良いカロス主人公コンビが熱すぎる！キョウヤを迎えるまで終わらない最大160連ガチャ【天満ニア】",
+     "c": "天満ニア / Amama Nia",
+     "u": "https://www.youtube.com/watch?v=qIRRwqmM4Sk"
+    }
+   ]
+  },
+  {
+   "guess": "歌枠/singing",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【歌枠/Singing】歌います！ライブチケット3枚売れたらとてもハッピーセット🍔　【 #恋沼ミヤ】",
+     "c": "恋沼ミヤ-koinuma miya-",
+     "u": "https://www.youtube.com/watch?v=dhwJkne91XI"
+    }
+   ]
+  },
+  {
+   "guess": "タンク勢",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【タンク勢】OWコラボでタンク勢で集まる琴音さんたち【御子神琴音/伊波ライ/弦月藤士郎/本間ひまわり/にじさんじ/新人ライバー】",
+     "c": "にじさんじ新人応援団",
+     "u": "https://www.youtube.com/watch?v=-lv6tRdep58"
+    }
+   ]
+  },
+  {
+   "guess": "初見p3r",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【初見P3R】最後の満月に向けて、コミュを育てる…！【 ※ネタバレあり/ 春水レイ/ Vtuber 】",
+     "c": "春水レイ / Shunsui Rei",
+     "u": "https://www.youtube.com/watch?v=3Y_XTUOSbtQ"
+    }
+   ]
+  },
+  {
+   "guess": "ドラクエガチャガチャ",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【ドラクエ☆ガチャガチャ】竜王ゴールドが絶対ほしい…！！40周年限定フィギュアを五千円でコンプできるのか！？『ドラゴンクエスト・あつめてモンスターギャラリーVol.2』スライム/DragonQuest",
+     "c": "ジョイステ",
+     "u": "https://www.youtube.com/watch?v=lB_3MIpqOgw"
+    }
+   ]
+  },
+  {
+   "guess": "いい肉の日",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【いい肉の日】うさぎVtuberのただの肉焼く配信【#YakinikuSimulation/#Vtuber】",
+     "c": "かったんゲームCh",
+     "u": "https://www.youtube.com/watch?v=qh7x2ClWGRM"
+    }
+   ]
+  },
+  {
+   "guess": "リンクの冒険|ディスクシステム実機",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【リンクの冒険｜ディスクシステム実機】神殿も残り半分だ！完全初見で楽しくプレイ！｜＃４【セブトラ / 宇賀神八切】#レトロゲーム",
+     "c": "宇賀神 八切",
+     "u": "https://www.youtube.com/watch?v=VYQDG5HKiLM"
+    }
+   ]
+  },
+  {
+   "guess": "記念",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【記念】ついに1万人！これまでの歴史と、これから！【いつも感謝！】",
+     "c": "ゆっきー",
+     "u": "https://www.youtube.com/watch?v=qAxdMxycS4k"
+    }
+   ]
+  },
+  {
+   "guess": "nds名作",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【NDS名作】光の4戦士 -ファイナルファンタジー外伝- Part 1｜初見・懐古プレイ実況",
+     "c": "TW JRPG Gaming 宅巴御前",
+     "u": "https://www.youtube.com/watch?v=NpJGrM5PUDA"
+    }
+   ]
+  },
+  {
+   "guess": "arcane abyss",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【Arcane Abyss】本日発売のターン制ローグライクで世界一位達成...！？共鳴連鎖でドーパミン垂れ流し。新作武器投擲デッキビルダー攻略が面白いw今だけ15%セール中！【steam】",
+     "c": " なぎせいな / 凪世薙",
+     "u": "https://www.youtube.com/watch?v=0i72NqZU3BQ"
+    }
+   ]
+  },
+  {
+   "guess": "運動雑談",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【運動雑談】一緒に運動＆ストレッチ！ゆるく身体を動かそう！初見さん歓迎のこてつ健康部🌱【VTuber／こてつ】",
+     "c": "こてつちゃんねる",
+     "u": "https://www.youtube.com/watch?v=wdz6J7CbyOw"
+    }
+   ]
+  },
+  {
+   "guess": "ザ・ロードオブキング",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【ザ・ロードオブキング】異世界に戦士として召喚されたから救っちゃうぞ！【桜刃ねりあ/ゲーム実況/レトロゲーム/ファミコン/FC】",
+     "c": "桜刃ねりあ / Sakuraba Neria",
+     "u": "https://www.youtube.com/watch?v=eVecFELIi7Y"
+    }
+   ]
+  },
+  {
+   "guess": "stormstriker",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【StormStriker】公認クリエイターです！初心者方や質問など受け付けています【Twitch配信メイン】",
+     "c": "kanbatch",
+     "u": "https://www.youtube.com/watch?v=SpFpMO1SJA8"
+    }
+   ]
+  },
+  {
+   "guess": "クジラゲームオンライン お~しゃんず",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【クジラゲームオンライン お～しゃんず】キングクジラ作るまで耐久してみる🐳【井中ヲタ/個人勢vtuber】",
+     "c": "井中ヲタ",
+     "u": "https://www.youtube.com/watch?v=onwGgUFoxh8"
+    }
+   ]
+  },
+  {
+   "guess": "逆転裁判123",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【逆転裁判123】この名作をしてないなんて異議ありっ！！？①を初見プレイ＃7【ネタバレ注意】",
+     "c": "芙羊のえる",
+     "u": "https://www.youtube.com/watch?v=-3c5EjStfVg"
+    }
+   ]
+  },
+  {
+   "guess": "1周年記念雑談",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【1周年記念雑談】活動1周年が経ったので、振り返りやクイズを用意したよ！お祝いに来てくれると嬉しいな♡【重大告知あり！】",
+     "c": "愛龍りう",
+     "u": "https://www.youtube.com/watch?v=lV-FKsFJDWw"
+    }
+   ]
+  },
+  {
+   "guess": "年末はホンマに忙しい",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【年末はホンマに忙しい】雑談ラジオ【12月のスケジュール作り】",
+     "c": "アミダ　ケイ / Amida Kei ch.",
+     "u": "https://www.youtube.com/watch?v=BhfjwSpueMI"
+    }
+   ]
+  },
+  {
+   "guess": "雀魂 諸刃のドラ",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【雀魂 諸刃のドラ】鉄意志の白柱　現役nurse那須野ゲイル諸刃のドラ配信 DAY7【個人勢Vtuber　新人Vtuber　麻雀Vtuber】",
+     "c": "Nasuno gale ch(那須野ゲイルvtuber)",
+     "u": "https://www.youtube.com/watch?v=7rpQZxsVGDE"
+    }
+   ]
+  },
+  {
+   "guess": "死噛~シビトマギレ~",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "『死噛～シビトマギレ～』初見実況プレイ4回目- 第三章へ向かうぞ！【Vtuberホラーゲーム実況】",
+     "c": "Vtuberグループ D--rr vision",
+     "u": "https://www.youtube.com/watch?v=DUZQshc_j7U"
+    }
+   ]
+  },
+  {
+   "guess": "艦これ",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【艦これ】助けて！秋刀魚を集めたい！！＃艦これ",
+     "c": "詰ませちゃんっ!!",
+     "u": "https://www.youtube.com/watch?v=UyxV4hn-o9Q"
+    }
+   ]
   }
  ],
  "leads": {
@@ -4379,7 +4059,6 @@
      "おしたらあたるCh.　Oshitara ataru",
      "かえでんでん13",
      "しゅいはゲーム実況者です。",
-     "ひとふたきりちゃん！【Vtuber】",
      "みほち",
      "エラch",
      "儚視まちこVTuber Hakanashi Matiko",
@@ -4389,6 +4068,7 @@
      "神山小夜",
      "義理ブラザーズ",
      "花ノ葉  りぃꕤ L878",
+     "豚咲あおい_TomisakiAoi",
      "里城はな",
      "限界JDゲーマー女子あすか隊長",
      "雛乃ぴぴ / Hinano pipi"
@@ -4403,46 +4083,13 @@
      "ぽこみんと / pocomint",
      "まっきーの麻雀Ch.",
      "ゆきもも喫茶",
-     "ゆんちゅる@宝石彫留職人・VPL5期生麻雀新人VTuber",
      "メイカちゃんねる",
      "咲乃もこ【SakinoMoco】",
      "猫神めたもの麻雀",
      "白雪レイドーReid Channelー",
      "皇マリア@VTuber",
-     "聖夜ノ雪(SeiyanoYuki)",
      "遊楽天GOTH",
      "麻生ふみ"
-    ]
-   },
-   {
-    "tag": "#雑談配信",
-    "channels": [
-     "Dr.ぶる･V･ガトリング博士‐Bul's Wonder Labo",
-     "Hare Ch. あの月はれ",
-     "ICHIYOH-津軽弁ゲーム実況者-",
-     "dokuren games総合指令本部",
-     "三雲ヒカリ",
-     "和菓子のフランメ【わがフラch】",
-     "夢乃るあ🐾🎀 - Rua Yumeno -",
-     "牙神大牙 & 小牙ちゃん | 兄妹Vtuber",
-     "紫翠アヤメ ShisuiAyame",
-     "角笛 フユ",
-     "ﾄｩｲﾝｸﾙ☆馬丸"
-    ]
-   },
-   {
-    "tag": "#マイクラ",
-    "channels": [
-     "いのちくん",
-     "うっかりめいちゃん",
-     "やっぱりじぇいさん【マイクラ】",
-     "わにわにねるこ🐊💤",
-     "八樹めいら / Yatuki Meira",
-     "夜凪かなた-Yanagi Kanata-《VTuber》",
-     "泡沫しいら",
-     "角笛 フユ",
-     "鈴ノ時みぃ@新人Vtuber",
-     "雫れいん💧☔【sizuku rain】"
     ]
    },
    {
@@ -4454,6 +4101,7 @@
      "めぇえめぇ",
      "やっぱりじぇいさん【マイクラ】",
      "わにわにねるこ🐊💤",
+     "宵吸あけル / Yokyu Akeru",
      "虎牙リヒト",
      "鈴ノ時みぃ@新人Vtuber",
      "雪兎《YUKITO》jp"
@@ -4467,35 +4115,62 @@
      "しゅいはゲーム実況者です。",
      "アキコ@うさぎ島",
      "ゲーム配信チャンネル『Cocktail Game Bar XYZ』",
+     "宇賀神 八切",
      "未定の部屋",
      "花ノ葉  りぃꕤ L878",
      "魔法少女めめ"
     ]
    },
    {
-    "tag": "#スプラトゥーン3",
+    "tag": "#マイクラ",
     "channels": [
-     "773ちゃんねる。-スプラ-",
-     "Noah Ch. 唄卯ノア【ボイストレーナー系VTuber】",
-     "いっこうに『かまやん!!』",
-     "きさらぎ【下手ゲーム実況】",
-     "なつめやみや / Natsume Yamiya",
-     "のあ【のあっとゲームズ】",
-     "まりも",
+     "いのちくん",
+     "うっかりめいちゃん",
+     "やっぱりじぇいさん【マイクラ】",
+     "わにわにねるこ🐊💤",
+     "夜凪かなた-Yanagi Kanata-《VTuber》",
+     "泡沫しいら",
+     "角笛 フユ",
+     "鈴ノ時みぃ@新人Vtuber",
+     "雫れいん💧☔【sizuku rain】"
+    ]
+   },
+   {
+    "tag": "#雑談配信",
+    "channels": [
+     "Dr.ぶる･V･ガトリング博士‐Bul's Wonder Labo",
+     "ICHIYOH-津軽弁ゲーム実況者-",
+     "dokuren games総合指令本部",
+     "三雲ヒカリ",
+     "和菓子のフランメ【わがフラch】",
+     "夢乃るあ🐾🎀 - Rua Yumeno -",
+     "紫翠アヤメ ShisuiAyame",
+     "ﾄｩｲﾝｸﾙ☆馬丸"
+    ]
+   },
+   {
+    "tag": "#個人vtuber",
+    "channels": [
+     "コマテンダー",
+     "夜鴉@絶叫実況",
+     "朱愛るん／AyameRun Ch.🍎🐾",
+     "猫音みあ",
+     "花ノ葉  りぃꕤ L878",
+     "華白ユピア / Yupia Ch.",
+     "遊楽木たいむ / yuuragi time ch",
      "霧月レイナ@ヒキニート系Vtuber"
     ]
    },
    {
-    "tag": "#初見さん大歓迎",
+    "tag": "#エンドフィールド",
     "channels": [
-     "あまね星歌",
-     "もめﾀﾝ🏖️🥞",
-     "ルルナ",
-     "儚視まちこVTuber Hakanashi Matiko",
-     "桔梗姫乃 / Himeno Ch.",
-     "神楽裂タニオ★推し推されシーズン1位をめざす自称昭和産ドパガキVtuber",
-     "紺月らぎ -Koduki ragi-",
-     "鈴ノ時みぃ@新人Vtuber"
+     "かがみきの",
+     "ねむこぴあ / Nemu Copia",
+     "レンテ・ローウェル / Lente Rowell",
+     "式神やしろ",
+     "汐ゴマ【鳴潮】",
+     "猫咲あんじ Nekosaki anji",
+     "羅々華セーラ-Raraka Sera-"
     ]
    }
   ],
@@ -4503,43 +4178,43 @@
   "wide": [
    {
     "game": "Minecraft",
-    "channels": 92,
-    "videos": 100
+    "channels": 86,
+    "videos": 92
    },
    {
     "game": "Apex Legends",
-    "channels": 75,
-    "videos": 88
-   },
-   {
-    "game": "スプラトゥーン3",
-    "channels": 64,
-    "videos": 68
+    "channels": 73,
+    "videos": 81
    },
    {
     "game": "ストリートファイター6",
-    "channels": 59,
-    "videos": 67
+    "channels": 54,
+    "videos": 60
+   },
+   {
+    "game": "スプラトゥーン3",
+    "channels": 50,
+    "videos": 54
    },
    {
     "game": "Grand Theft Auto VI",
-    "channels": 50,
-    "videos": 52
+    "channels": 46,
+    "videos": 48
    },
    {
     "game": "ゼルダの伝説 時のオカリナ",
-    "channels": 40,
-    "videos": 41
+    "channels": 37,
+    "videos": 38
    },
    {
     "game": "フォートナイト",
-    "channels": 41,
-    "videos": 45
+    "channels": 37,
+    "videos": 39
    },
    {
-    "game": "Dead by Daylight",
-    "channels": 34,
-    "videos": 37
+    "game": "雀魂",
+    "channels": 35,
+    "videos": 38
    }
   ]
  },
@@ -4627,54 +4302,6 @@
    "suggest": []
   },
   {
-   "word": "ドラクエモンスターズ4",
-   "channels": 3,
-   "n": 4,
-   "examples": [
-    {
-     "t": "【ドラクエモンスターズ4】体験版でどこまで遊べる？ 最初の相棒を探しにいこう！【ネタバレあり】",
-     "c": "たにぐちちゃんねる",
-     "u": "https://www.youtube.com/watch?v=P5_ipJ2Y1wk"
-    },
-    {
-     "t": "【ドラクエモンスターズ4】店舗特典まとめ！と全5種類を徹底比較！実は一番お得なのはこのエディションだった　#switch2 ＃PS5",
-     "c": "らいちろゲームズ",
-     "u": "https://www.youtube.com/watch?v=REcalYIoPnM"
-    },
-    {
-     "t": "【ドラクエモンスターズ4】体験版でどこまで遊べるかの続き【ネタバレあり】",
-     "c": "たにぐちちゃんねる",
-     "u": "https://www.youtube.com/watch?v=gdP4FaOVWBE"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "アニソン",
-   "channels": 3,
-   "n": 3,
-   "examples": [
-    {
-     "t": "歌雑談！初見・ROM勢集まれ！懐メロ・アニソン＃新人Vtuber＃カワボ＃このこと一緒#カワボ＃狐＃個人勢＃アラフォー＃懐メロ＃アニソン＃歌枠",
-     "c": "狐乃娘あんず",
-     "u": "https://www.youtube.com/watch?v=TXbHRDSMMF8"
-    },
-    {
-     "t": "【アニソン】鬼滅やエヴァなど100曲が海外で乗っ取り疑惑！？ネット大炎上",
-     "c": "あにちゃん。",
-     "u": "https://www.youtube.com/watch?v=M4aC_bxD0Uk"
-    },
-    {
-     "t": "【 #歌枠  #アニソン 】月1恒例お歌枠✨懐メロ多めで歌うよん💙初見さん◎作業用BGMにも♩",
-     "c": "雪平エリナ",
-     "u": "https://www.youtube.com/watch?v=GkwYqIBo_Xc"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
    "word": "記念雑談",
    "channels": 3,
    "n": 3,
@@ -4741,6 +4368,30 @@
      "t": "【ドッキリ】心理テストに答えていたらえぐい個人情報が公開されるドッキリwwww【琵琶ちゃぷ】／第2弾",
      "c": "【琵琶ちゃぷ】なな湖なな湖",
      "u": "https://www.youtube.com/watch?v=NrSCfjkCGmM"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "ドラクエモンスターズ4",
+   "channels": 3,
+   "n": 3,
+   "examples": [
+    {
+     "t": "【ドラクエモンスターズ4】店舗特典まとめ！と全5種類を徹底比較！実は一番お得なのはこのエディションだった　#switch2 ＃PS5",
+     "c": "らいちろゲームズ",
+     "u": "https://www.youtube.com/watch?v=REcalYIoPnM"
+    },
+    {
+     "t": "【ドラクエモンスターズ4】体験版でどこまで遊べるかの続き【ネタバレあり】",
+     "c": "たにぐちちゃんねる",
+     "u": "https://www.youtube.com/watch?v=gdP4FaOVWBE"
+    },
+    {
+     "t": "【ドラクエモンスターズ4】このタイミングでとんでもない発表が。。。批判殺到で本当に大丈夫か？【ドラクエ12/任天堂/SONY/攻略/実況/BGM/戦闘曲/switch2/PS5/ドラゴンクエスト/公式",
+     "c": "【ゲーム速報「攻略・ゆっくり実況・ゆっくり解説・Switch・PS5・XBOX・steam・実況】",
+     "u": "https://www.youtube.com/watch?v=kpzdbRyJ1vE"
     }
    ],
    "kind": "wide",
