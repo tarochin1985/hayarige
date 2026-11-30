@@ -483,6 +483,57 @@ TAG_MIN_EVIDENCE = 3     # うち、ゲーム名を書いてくれた動画が�
 TAG_AGREE = 0.8          # そのうち何割が同じゲームを指していれば採用するか
 
 
+_TAG_HIST = {}
+_TAG_TITLES = None
+_TAG_EXTRACT = {}
+
+
+def _tag_history(tags, idx):
+    """タグごとに、手元の30日ぶん（data/daily）でゲーム名が判定できた動画の内訳。
+
+    ★なぜ要るか（2026-11-30）。事務所名・ユニット名・個人名のタグ
+    （#hololive #FLOWGLOW #輪堂千速）でも引き継ぎが効いてしまった。
+    ホロ年末CUP（マリオカート）の日は、#hololive を付けてゲーム名を書いた
+    配信の8割以上がマリカになる。**その日だけ見ると企画タグと見分けがつかない。**
+    その結果、競馬・部屋の片づけ・ドライブ・ホロライブの歴史の解説の4本が
+    『マリオカート8 デラックス』として数えられていた。
+
+    見分け方を「タグの字（CUP・杯・祭…）」にしなかったのは、企画名の付け方が
+    毎回ちがうから（#にじONELIFE、#天下無双ARK）。代わりに**30日ぶんで見る。**
+      ・企画タグ … 30日ぶん見ても同じ1つのゲーム（企画の期間しか使われない）
+      ・事務所名・個人名のタグ … 30日ぶん見るといろいろなゲームに付いている
+    だから「30日ぶんでも同じゲームが8割以上」のときだけ引き継ぐ。
+    30日ぶんに1本も判定できた動画が無いタグ（今日初めて出た企画）は、今までどおり
+    その日の条件だけで決める。
+
+    手元のファイル全部を1回読んで、プロセスの中で覚えておく（過去の日のページを
+    作り直すときも何度も呼ばれるため）。
+    """
+    global _TAG_TITLES
+    if _TAG_TITLES is None:
+        # 1回目だけ、全部のファイルからタグ → 題名の索引を作る（正規表現だけなので速い）
+        _TAG_TITLES = defaultdict(dict)
+        for f in sorted((DATA / "daily").glob("*.json")):
+            for v in (read_json(f, {}) or {}).get("videos", []):
+                vid, title = v.get("id"), v.get("title") or ""
+                if not vid or "#" not in title and "＃" not in title:
+                    continue
+                for m in HASHTAG.finditer(title):
+                    _TAG_TITLES[M.compact(m.group(1))][vid] = title
+    for t in tags:
+        if t in _TAG_HIST:
+            continue
+        c = Counter()
+        for vid, title in (_TAG_TITLES.get(t) or {}).items():
+            if vid not in _TAG_EXTRACT:
+                _TAG_EXTRACT[vid] = M.extract(title, idx, fallback=True)
+            g, how = _TAG_EXTRACT[vid]
+            if how == "dict":
+                c[g] += 1
+        _TAG_HIST[t] = c
+    return {t: _TAG_HIST.get(t) for t in tags}
+
+
 def tag_games(videos, idx):
     """企画タグから、ゲーム名を書いていない配信のゲームを割り出す。
 
@@ -525,6 +576,7 @@ def tag_games(videos, idx):
                 e["miss"].append(v["id"])
 
     out, notes = {}, []
+    cand = {}
     for t, e in tags.items():
         if len(e["ch"]) < TAG_MIN_CHANNELS or not e["miss"] or not e["hit"]:
             continue
@@ -532,6 +584,15 @@ def tag_games(videos, idx):
         if n < TAG_MIN_EVIDENCE or len(e["hit_ch"][game]) < 2:
             continue
         if n / sum(e["hit"].values()) < TAG_AGREE:
+            continue
+        cand[t] = (game, n)
+    hist = _tag_history(set(cand), idx)
+    for t, (game, n) in cand.items():
+        e = tags[t]
+        # ★30日ぶんでも同じゲームか（2026-11-30）。下の _tag_history を読むこと
+        h = hist.get(t) or Counter()
+        if h and (h.most_common(1)[0][0] != game
+                  or h[game] / sum(h.values()) < TAG_AGREE):
             continue
         for vid in e["miss"]:
             out.setdefault(vid, game)
