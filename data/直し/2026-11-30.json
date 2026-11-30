@@ -1,0 +1,57 @@
+{
+ "メモ": "2026-11-30 朝の窓のブロックから（急ぎ2件・急ぎでない5件・ゲームでない語6件）。\n\n①【急ぎ・条件1】`Amazon` を止めた（alias_blocklist）。カタログの `Amazon: Guardians of Eden`（1992年）が1語で引けて、ブラックフライデーの買い物動画10本が急上昇カードに出ていた。Alone／Corridor／Dragon Quest と同じ形。\n  止めたら「Black Friday」の1本がカタログの `Black`（2006年のFPS）に移ったので、`Black` も止めた\n②【急ぎ】『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』… `Dragon Quest Monsters: The Withered World` に日本語名・表示名。4Gamer で正式名・2026-12-03発売・PS5/Switch/Switch2/Xbox/PC（朝の窓が確認。ファミ通では Steam版は12-04）。機種 pc・console、発売日 2026-12-03。\n  ★カタログで 2006年の `Dragon Quest Monsters: Joker` も 'DQM4' を持っていて、そちらが勝っていた。**カタログの 'DQM4' を止めて（alias_blocklist）、手で足す別名として『DQM4』を新しいほうに付けた**（手の別名は止める語の影響を受けない）。発売日に配信が一気に来ても Joker に入らない\n③『白銀の城』『シルバーパレス』『SilverPalace』→ `Silver Palace`。表示名『白銀の城』。AUTOMATON・Game*Spark 2026-10-31 で 2026-12-14 全世界同時リリース（朝の窓が確認）。発売日 2026-12-14\n④『アイスボーン』ほか → `Monster Hunter: World` の別名。アイスボーンは単独では遊べない拡張（本編が要る）なので、別の作品にせず本編に入れる。DLC・拡張は本編に入れる今までの線と同じ\n⑤ 企画名: 『ホロ年末CUP2026』→ `マリオカート8 デラックス`（題にマリカ8DXと書いた配信がある）／『そらのうえショッピングモール杯』→ `雀魂`（VPLの麻雀大会）。にじONELIFE→DayZ と同じ形\n⑥ 見落としから消す語: アニソン／記念雑談／ドッキリ／ジャパンカップ（競馬）／POLYMEGA（ゲーム機）／一致するまで終われまテン（★対象外と決めたのではなく、一次ソースが見つからず保留。見つかったら消して数える）\n⑦ 何もしない: GITADORA（2ch・どの作品として足すか未確認）",
+ "別名": {
+  "Dragon Quest Monsters: The Withered World": [
+   "ドラゴンクエストモンスターズ4",
+   "ドラクエモンスターズ4",
+   "DQM4",
+   "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ"
+  ],
+  "Silver Palace": [
+   "白銀の城",
+   "シルバーパレス",
+   "SilverPalace"
+  ],
+  "Monster Hunter: World": [
+   "アイスボーン",
+   "モンハンワールド",
+   "モンスターハンターワールド",
+   "モンスターハンター アイスボーン",
+   "ワールドアイスボーン",
+   "MHW:IB"
+  ],
+  "マリオカート8 デラックス": [
+   "ホロ年末CUP2026"
+  ],
+  "雀魂": [
+   "そらのうえショッピングモール杯"
+  ]
+ },
+ "表示名": {
+  "Dragon Quest Monsters: The Withered World": "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ",
+  "Silver Palace": "白銀の城"
+ },
+ "機種": {
+  "Dragon Quest Monsters: The Withered World": [
+   "pc",
+   "console"
+  ]
+ },
+ "発売日": {
+  "Dragon Quest Monsters: The Withered World": "2026-12-03",
+  "Silver Palace": "2026-12-14"
+ },
+ "別名を止める": [
+  "Amazon",
+  "DQM4",
+  "Black"
+ ],
+ "見落としから消す語": [
+  "アニソン",
+  "記念雑談",
+  "ドッキリ",
+  "ジャパンカップ",
+  "POLYMEGA",
+  "一致するまで終われまテン"
+ ]
+}
