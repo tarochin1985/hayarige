@@ -824,6 +824,19 @@ FIT_SIMPLE = """
     var lh=parseFloat(getComputedStyle(el).lineHeight)||1;
     return Math.round(el.getBoundingClientRect().height/lh);
   }
+  // ★1字だけ次の行に落ちる「泣き別れ」を見る（2026-12-03）。
+  //   『YouTuberガチャ』が「YouTuberガチ／ャ」に折れた。2行に収まってはいるので、
+  //   行数だけ見ていると縮まなかった。最後の行が、いちばん長い行の3割に満たなければ
+  //   泣き別れとみなして、もう1段縮める（1行に収まるか、きれいな2行になるまで）。
+  function orphan(el){
+    var r=document.createRange(); r.selectNodeContents(el);
+    var by={}, rs=r.getClientRects();
+    for(var i=0;i<rs.length;i++){ var k=Math.round(rs[i].top); by[k]=(by[k]||0)+rs[i].width; }
+    var keys=Object.keys(by).map(Number).sort(function(a,b){return a-b;});
+    if(keys.length<2) return false;
+    var w=keys.map(function(k){return by[k];}), mx=Math.max.apply(null,w);
+    return w[w.length-1] < mx*0.3;
+  }
   function shrink(el, sizes, ok){
     if(!el) return;
     for(var i=0;i<sizes.length && !ok(el);i++)
@@ -833,7 +846,7 @@ FIT_SIMPLE = """
     var lead=document.querySelector('.lead'), g=lead&&lead.querySelector('.game');
     var two=function(el){ return lines(el)<=2; };
     shrink(g,[124,112,100,90,80,72,64,56,50,46],function(el){
-      return two(el) && lead.scrollHeight<=lead.clientHeight+1; });
+      return two(el) && !orphan(el) && lead.scrollHeight<=lead.clientHeight+1; });
     shrink(document.querySelector('.lead .hl span'),[32,30,28,26],two);
     shrink(document.querySelector('.r1 .nm'),[36,33,30,27,24,22],two);
     window.__fit=true;
