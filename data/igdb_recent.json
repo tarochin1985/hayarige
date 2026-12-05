@@ -7162,6 +7162,7 @@
   "g": [
    "Platform",
    "Sport",
+   "Adventure",
    "Indie",
    "Arcade"
   ]
@@ -13820,19 +13821,6 @@
   "g": [
    "Simulator",
    "Indie"
-  ]
- },
- {
-  "name": "Cozy Game Restoration",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-04",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator"
   ]
  },
  {
@@ -31693,22 +31681,6 @@
   ]
  },
  {
-  "name": "Hull Rupture",
-  "alias": [
-   "HullRupture.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-04",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy",
-   "Indie"
-  ]
- },
- {
   "name": "Human Planet",
   "alias": [],
   "pop": 0,
@@ -34986,6 +34958,19 @@
   ],
   "g": [
    "Adventure"
+  ]
+ },
+ {
+  "name": "Kawaii Kaiju: Beam!",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-28",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie"
   ]
  },
  {
@@ -54108,6 +54093,19 @@
   ]
  },
  {
+  "name": "Robert Ludlum's The Bourne Conspiracy: Revived",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-09",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Shooter"
+  ]
+ },
+ {
   "name": "RoboFarm",
   "alias": [],
   "pop": 0,
@@ -71503,7 +71501,9 @@
  },
  {
   "name": "Unexpected Number Neighbour",
-  "alias": [],
+  "alias": [
+   "UnexpectedNumberNeighbor.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-11-17",
@@ -71511,6 +71511,9 @@
    "pc"
   ],
   "g": [
+   "Simulator",
+   "Adventure",
+   "Indie",
    "Visual Novel"
   ]
  },
