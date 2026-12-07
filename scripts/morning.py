@@ -308,16 +308,32 @@ def section_tweet(out, data, leads, today):
             cands.append((f"新作ウォッチ（{k}）", r["game"], f"{r.get('channels')}ch・発売日{r.get('発売日')}"))
     for r in (leads.get("leads") or {}).get("newcomers") or []:
         cands.append(("新顔", r.get("game"), f"{r.get('channels')}ch"))
+    # もう紹介したもの（data/紹介ツイート.json）。表記の揺れ（Scrapscrap／SCRAPSCRAP）は M.compact でならす
+    # 2026-12-07: 紹介済みの2本を候補に出してしまった（朝の窓の報告）ので、印を付けて最後に回す
+    done = {}
+    for d, names in (load("data/紹介ツイート.json", {}) or {}).items():
+        if d[:1].isdigit():
+            for n in names:
+                done[M.compact(n)] = d
+    rows, later = [], []
     for src, g, num in cands:
         if not g or g in seen or g == main:
             continue
         seen.add(g)
+        mark = done.get(M.compact(g))
         m = sm.get(g) if isinstance(sm.get(g), dict) else None
         appid = (m or {}).get("appid") or (ids.get(g) if isinstance(ids.get(g), int) else None)
         xs = (m or {}).get("公式X") or []
         x = "／".join(f"@{a.get('id') or a.get('handle') or a}（{a.get('どこから', '')}）" if isinstance(a, dict) else str(a) for a in xs) or "無し"
         link = (f"画像 https://hayarige.com/admin/media.html#app{appid}" if appid else "Steam無し")
-        out.append(f"- {g}［{src}・{num}］ 公式X: {x}／{link}／{voices(g, leads)}")
+        if mark:
+            later.append(f"- ★紹介済み（{mark[5:]}）{g}［{src}・{num}］")
+            continue
+        rows.append(f"- {g}［{src}・{num}］ 公式X: {x}／{link}／{voices(g, leads)}")
+    out += rows
+    if later:
+        out.append("もう紹介したもの（data/紹介ツイート.json。候補にしない）:")
+        out += later
 
 
 # ---------------------------------------------------------------- 4. コラムの材料
