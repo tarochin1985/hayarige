@@ -1,0 +1,19 @@
+{
+ "メモ": "2026-12-08 朝の窓のブロックから（急ぎ5件）。\n\n①【条件3】『レイマン レジェンド リトールド』→ `Rayman Legends Retold`。Ubisoft 公式（ja-jp）の正式な日本語タイトル・2026-12-03 発売（朝の窓が確認）\n②【条件3】『強制残業』… 手でキー `Mandatory Overtime`。ファミ通で正式名『Mandatory Overtime | 強制残業』・Steam app 5557210・2026-12-04 発売・開発 TADAIMA WORKS／販売 RAYBIS GAMES（朝の窓が確認）。表示名は『強制残業』（題の多くがこの書き方）。★『Overtime』に入っていた3本は全部この作品（題に Mandatory Overtime）。カタログの `Overtime` などには触らない\n③【条件1】『ZERO Sievert 2』… 手でキー。1作目 `Zero Sievert` に吸われていた（急上昇6位の3本すべて）。Steam app 4210060・開発 Underdog・早期アクセス予定で発売日は未定・体験版 app 5519060 配信中（朝の窓が確認）。発売日は入れない\n④【条件1】『Monster Hunter: World』にモンハンワイルズが混ざっている … `data/長いほうを採る.json` に「Monster Hunter: World → モンスターハンターワイルズ」（題に `MHW` と `モンハンワイルズ` が両方あるとき、ワイルズを採る）。`MHW` 単体の当たり方は変えない（MHW:IB の配信は正しい）\n⑤【条件1】表示名『Drunken Goddess Reflux』→『PUKEY GODDESS SHOT TRICK』。Steam の題（app 4150720）と、配信の題がすべてこの名前（AUTOMATON で確認＝朝の窓）。ページの住所は変えない（game_slugs.json に新しい表示名の鍵で同じ住所 drunken-goddess-reflux を書き足した）",
+ "別名": {
+  "Rayman Legends Retold": ["レイマン レジェンド リトールド"],
+  "Mandatory Overtime": ["強制残業", "Mandatory Overtime | 強制残業"],
+  "ZERO Sievert 2": []
+ },
+ "表示名": {
+  "Mandatory Overtime": "強制残業",
+  "Drunken Goddess Reflux": "PUKEY GODDESS SHOT TRICK"
+ },
+ "機種": {
+  "Mandatory Overtime": ["pc"],
+  "ZERO Sievert 2": ["pc"]
+ },
+ "発売日": {
+  "Mandatory Overtime": "2026-12-04"
+ }
+}

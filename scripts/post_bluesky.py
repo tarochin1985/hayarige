@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""その日のコラムを Bluesky に自動で投稿する。
+"""その日のコラムと、週まとめ・月まとめを Bluesky に自動で投稿する。
 
     python3 scripts/post_bluesky.py --dry-run   # 送る中身を見るだけ（鍵が無くても動く）
     python3 scripts/post_bluesky.py             # 本当に投稿する
@@ -37,6 +37,16 @@ GitHubの Settings → Secrets and variables → Actions に2つ登録する。
 コラムの日付を使うのがきもで、「今日の日付」ではない。今日のコラムが
 まだ無い日は、サイトは前の日のコラムを出し続ける。今日の日付で数えると、
 **同じコラムを日付だけ変えて何度も投稿してしまう。**
+
+週まとめ・月まとめ（2026-12-07 たろちんさん「週まとめ・月まとめもBlueskyに自動投稿するようにしよう」）
+------------------------------------------------------------------------------
+毎日のコラムのあとに、**いちばん新しい週まとめ・月まとめを1本ずつ**見る。
+  文   … make_week_card.py の tweet_text（Xに貼る週まとめ・月まとめの投稿文と同じ）
+  画像 … site/card_w.png・card_m.png（投稿用。サムネイル入り）が**そのまとめのもの**ならそれ。
+         違えば site/w/<key>/card.png（アーカイブ。サムネイル無し）。どちらも無ければ文だけ
+  鍵   … 「w/2026-11-30」「m/2026-11」。data/bluesky_posted.json の「まとめ」に残す
+**期間の終わりから MATOME_DAYS 日を過ぎたものは投稿しない**（仕組みを入れた日に、
+昔のまとめを全部投稿しないため。上がるのが遅れた週でも間に合うように7日）。
 """
 import argparse
 import json
@@ -57,6 +67,7 @@ HOST = "https://bsky.social"
 BLOB_MAX = 1000000          # 画像の上限（1,000,000バイト）。Blueskyの仕様
 POST_MAX = 300              # 本文の上限（書記素で300）
 DONE = DATA / "bluesky_posted.json"
+MATOME_DAYS = 7             # 週まとめ・月まとめは、期間の終わりからこの日数までだけ投稿する
 JST = timezone(timedelta(hours=9))
 
 # タグの切れ目になる文字。全角の括弧やかぎかっこで終わらないと
@@ -157,55 +168,8 @@ def load_image():
     return raw, mimetypes.guess_type(p.name)[0] or "image/png"
 
 
-def main():
-    ap = argparse.ArgumentParser(description="その日のコラムをBlueskyに投稿する")
-    ap.add_argument("--dry-run", action="store_true",
-                    help="投稿せず、送る中身だけ見せる")
-    ap.add_argument("--force", action="store_true",
-                    help="投稿済みでももう一度投稿する（ふだんは使わない）")
-    a = ap.parse_args()
-
-    data = read_json(SITE / "data.json", None)
-    if not isinstance(data, dict):
-        log("site/data.json がありません。先に build_site.py を回してください")
-        return 1
-    col = data.get("column") or {}
-    key = str(col.get("date") or "")
-    if not key:
-        log("コラムがまだありません。投稿しません")
-        return 0
-
-    done = read_json(DONE, {}) or {}
-    if key in (done.get("投稿済み") or {}) and not a.force:
-        log(f"{key} のコラムは投稿済みです（{done['投稿済み'][key]}）。何もしません")
-        return 0
-
-    text_path = SITE / "tweet.txt"
-    if not text_path.is_file():
-        log("site/tweet.txt がありません。先に make_card.py を回してください")
-        return 1
-    text = strip_x_mentions(text_path.read_text(encoding="utf-8").strip())
-    if len(text) > POST_MAX:
-        log(f"⚠️ 本文が長すぎます（{len(text)}字／上限 {POST_MAX}）。投稿しません")
-        return 1
-
-    fac = facets(text)
-    raw, ctype = load_image()
-    alt = alt_text(data)
-
-    log(f"コラムの日付: {key}")
-    log("---- 本文 ----")
-    log(text)
-    log("--------------")
-    log(f"押せる印: {len(fac)} 個 "
-        + "／ ".join(f["features"][0]["$type"].split("#")[-1] for f in fac))
-    log(f"画像: {'あり（' + format(len(raw), ',') + 'バイト）' if raw else 'なし'}")
-    log(f"画像の説明: {alt[:60]}…")
-
-    if a.dry_run:
-        log("--dry-run なので、ここまでで終わります（投稿していません）")
-        return 0
-
+def login():
+    """鍵が無ければ (None, None, None)。"""
     handle = (os.environ.get("BLUESKY_HANDLE") or "").strip()
     pw = os.environ.get("BLUESKY_APP_PASSWORD") or ""
     if not handle:
@@ -214,28 +178,30 @@ def main():
     if not handle or not pw:
         log("BLUESKY_HANDLE と BLUESKY_APP_PASSWORD が入っていません。投稿しません。"
             "（GitHubの Settings → Secrets and variables → Actions で登録します）")
-        return 0
-
+        return None, None, None
     ses = api("com.atproto.server.createSession",
               {"identifier": handle, "password": pw})
-    token, did = ses["accessJwt"], ses["did"]
     log(f"Blueskyにログインしました（{handle}）")
+    return handle, ses["accessJwt"], ses["did"]
 
+
+def send(sess, text, raw, ctype, alt):
+    """1本投稿して、その投稿のURLを返す。"""
+    handle, token, did = sess
     embed = None
     if raw:
         blob = api("com.atproto.repo.uploadBlob", token=token, blob=raw, ctype=ctype)
         embed = {"$type": "app.bsky.embed.images",
                  "images": [{"alt": alt, "image": blob["blob"],
                              "aspectRatio": {"width": 1600, "height": 900}}]}
-
     record = {"$type": "app.bsky.feed.post", "text": text,
               "createdAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
               "langs": ["ja"]}
+    fac = facets(text)
     if fac:
         record["facets"] = fac
     if embed:
         record["embed"] = embed
-
     res = api("com.atproto.repo.createRecord",
               {"repo": did, "collection": "app.bsky.feed.post", "record": record},
               token=token)
@@ -243,17 +209,155 @@ def main():
     rkey = uri.rsplit("/", 1)[-1]
     link = f"https://bsky.app/profile/{handle}/post/{rkey}" if rkey else uri
     log(f"投稿しました: {link}")
+    return link
 
-    done.setdefault("_説明", "Blueskyに投稿済みのコラムの日付。"
-                             "同じコラムを2回投稿しないために使います。"
+
+def matome_todo(done, today=None):
+    """まだ投稿していない、いちばん新しい週まとめ・月まとめ。[(鍵, 種類, Path, 期間の終わり), …]"""
+    import make_week_card as W
+    today = today or datetime.now(JST).date()
+    latest = {}
+    for _kind, slug, f in W.all_columns():
+        try:
+            end = W.period(f.stem)[1].date()
+        except ValueError:
+            continue
+        if slug not in latest or end > latest[slug][2]:
+            latest[slug] = (f, slug, end)
+    out = []
+    posted = done.get("まとめ") or {}
+    for slug, (f, _s, end) in sorted(latest.items()):
+        key = f"{slug}/{f.stem}"
+        if key in posted:
+            continue
+        late = (today - end).days
+        if late > MATOME_DAYS:
+            log(f"{key} は期間の終わりから{late}日たっているので、Blueskyには投稿しません")
+            continue
+        out.append((key, slug, f, end))
+    return out
+
+
+def matome_post(key, slug, f):
+    """週まとめ・月まとめ1本ぶんの (本文, 画像, 種類, 画像の説明)。本文が作れなければ None。"""
+    import make_week_card as W
+    col = read_json(f, None)
+    if not isinstance(col, dict):
+        return None
+    text = W.tweet_text(col, f.stem)
+    if not text:
+        log(f"{key}: title が無いので投稿しません")
+        return None
+    if len(text) > POST_MAX:
+        log(f"⚠️ {key}: 本文が長すぎます（{len(text)}字／上限 {POST_MAX}）。投稿しません")
+        return None
+    ledger = read_json(DATA / "matome_card.json", {}) or {}
+    p = SITE / f"card_{slug}.png"
+    if not (p.is_file() and (ledger.get(slug) or {}).get("key") == f.stem):
+        p = SITE / slug / f.stem / "card.png"
+    raw, ctype = None, None
+    if p.is_file():
+        raw = p.read_bytes()
+        ctype = "image/png"
+        if len(raw) > BLOB_MAX:
+            log(f"⚠️ {key}: 画像が大きすぎます（{len(raw):,}バイト）。文だけ投稿します")
+            raw, ctype = None, None
+    else:
+        log(f"{key}: 画像がありません。文だけ投稿します")
+    label = "月まとめ" if slug == "m" else "週まとめ"
+    alt = f"ハヤリゲーの{label}（{f.stem}）の画像。{str(col.get('title') or '').lstrip('★')}"[:1000]
+    return text, raw, ctype, alt, p if raw else None
+
+
+def main():
+    ap = argparse.ArgumentParser(description="その日のコラムをBlueskyに投稿する")
+    ap.add_argument("--dry-run", action="store_true",
+                    help="投稿せず、送る中身だけ見せる")
+    ap.add_argument("--force", action="store_true",
+                    help="投稿済みでももう一度投稿する（ふだんは使わない）")
+    a = ap.parse_args()
+
+    done = read_json(DONE, {}) or {}
+    done.setdefault("_説明", "Blueskyに投稿済みのコラムの日付（投稿済み）と、週まとめ・月まとめの鍵（まとめ）。"
+                             "同じものを2回投稿しないために使います。"
                              "消すと、次の更新でもう一度投稿されます。")
-    done.setdefault("投稿済み", {})[key] = link
-    # 古いものは残しておいても意味がないので、直近60件だけ持つ
-    keep = dict(sorted(done["投稿済み"].items())[-60:])
-    done["投稿済み"] = keep
-    write_json(DONE, done)
-    return 0
+    sess = None
+    code = 0
 
+    # ---- 毎日のコラム（2026-12-07 より前と同じ動き）
+    data = read_json(SITE / "data.json", None)
+    col = (data or {}).get("column") or {} if isinstance(data, dict) else {}
+    key = str(col.get("date") or "")
+    text = None
+    if not isinstance(data, dict):
+        log("site/data.json がありません。先に build_site.py を回してください")
+        code = 1
+    elif not key:
+        log("コラムがまだありません。投稿しません")
+    elif key in (done.get("投稿済み") or {}) and not a.force:
+        log(f"{key} のコラムは投稿済みです（{done['投稿済み'][key]}）。何もしません")
+    elif not (SITE / "tweet.txt").is_file():
+        log("site/tweet.txt がありません。先に make_card.py を回してください")
+        code = 1
+    else:
+        text = strip_x_mentions((SITE / "tweet.txt").read_text(encoding="utf-8").strip())
+        if len(text) > POST_MAX:
+            log(f"⚠️ 本文が長すぎます（{len(text)}字／上限 {POST_MAX}）。投稿しません")
+            text, code = None, 1
+    if text:
+        fac = facets(text)
+        raw, ctype = load_image()
+        alt = alt_text(data)
+        log(f"コラムの日付: {key}")
+        log("---- 本文 ----")
+        log(text)
+        log("--------------")
+        log(f"押せる印: {len(fac)} 個 "
+            + "／ ".join(f["features"][0]["$type"].split("#")[-1] for f in fac))
+        log(f"画像: {'あり（' + format(len(raw), ',') + 'バイト）' if raw else 'なし'}")
+        log(f"画像の説明: {alt[:60]}…")
+        if a.dry_run:
+            log("--dry-run なので、投稿していません")
+        else:
+            sess = login()
+            if sess[0] is None:
+                return 0
+            done.setdefault("投稿済み", {})[key] = send(sess, text, raw, ctype, alt)
+            # 古いものは残しておいても意味がないので、直近60件だけ持つ
+            done["投稿済み"] = dict(sorted(done["投稿済み"].items())[-60:])
+            write_json(DONE, done)
+
+    # ---- 週まとめ・月まとめ（2026-12-07〜）
+    # ここが失敗しても、毎日のコラムの投稿と記録には響かない（上で書き終えている）
+    try:
+        todo = matome_todo(done)
+    except Exception as e:  # noqa: BLE001
+        log(f"⚠️ 週まとめ・月まとめを見られませんでした: {e}")
+        todo = []
+    for mkey, slug, f, _end in todo:
+        try:
+            got = matome_post(mkey, slug, f)
+        except Exception as e:  # noqa: BLE001
+            log(f"⚠️ {mkey}: 投稿文を作れませんでした: {e}")
+            continue
+        if not got:
+            continue
+        mtext, raw, ctype, alt, img = got
+        log(f"---- {mkey} ----")
+        log(mtext)
+        log("--------------")
+        log(f"画像: {img.relative_to(SITE.parent) if img else 'なし'}")
+        if a.dry_run:
+            log("--dry-run なので、投稿していません")
+            continue
+        if sess is None:
+            sess = login()
+        if sess[0] is None:
+            return code
+        done.setdefault("まとめ", {})[mkey] = send(sess, mtext, raw, ctype, alt)
+        done["まとめ"] = dict(sorted(done["まとめ"].items())[-30:])
+        write_json(DONE, done)
+    return code
 
 if __name__ == "__main__":
     sys.exit(main())
