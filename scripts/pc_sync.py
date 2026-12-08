@@ -26,6 +26,10 @@
     python3 scripts/pc_sync.py pushed pMMDDx
         → GitHub の最新に、その中身が入ったか
 
+    # 5. 窓を終える前（いちばん最後）
+    python3 scripts/pc_sync.py tidy
+        → 写しに残った変更を片づける（「commit して push して」の自動の案内が出なくなる）
+
 なぜ作ったか（2026-12-05 たろちんさん「使用量を減らす」）
 ------------------------------------------------------
 反映のたびに、取る → 比べる → 置く → 書く → 取り直す → 比べる を手で回していた。
@@ -204,6 +208,22 @@ def cmd_pushed(out_name):
         print(("OK " if ok else "NG ") + i["path"])
 
 
+def cmd_tidy():
+    """作業用の写し（clone）に残った変更を片づける（2026-12-08）。
+
+    写しに書きかけのファイルが残ったまま窓が終わろうとすると、作業の場所の側から
+    「commit して push して」という決まった案内が出る。ハヤリゲーは写しから Push しない
+    決まりなので、窓は毎回それを断ることになり、その1往復ぶん使用量がかかっていた。
+    消さずに stash に入れるだけ（git stash list で戻せる）。パソコンと GitHub には何もしない。
+    """
+    st = subprocess.run(["git", "status", "--porcelain"], cwd=ROOT, capture_output=True, text=True).stdout
+    if not st.strip():
+        print("写しに残った変更はありません")
+        return
+    subprocess.run(["git", "stash", "push", "-u", "-q", "-m", "作業の写しの片づけ（pc_sync.py tidy）"], cwd=ROOT)
+    print(f"写しに残った変更 {len(st.splitlines())} 件を片づけました（git stash list で戻せます。パソコンと GitHub には何もしていません）")
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -213,6 +233,7 @@ def main():
     a = sub.add_parser("hanei-clear"); a.add_argument("--out", required=True); a.add_argument("last")
     a = sub.add_parser("verify"); a.add_argument("out")
     a = sub.add_parser("pushed"); a.add_argument("out")
+    sub.add_parser("tidy")
     x = ap.parse_args()
     if x.cmd == "check":
         cmd_check(x.paths)
@@ -226,6 +247,8 @@ def main():
         cmd_verify(x.out)
     elif x.cmd == "pushed":
         cmd_pushed(x.out)
+    elif x.cmd == "tidy":
+        cmd_tidy()
 
 
 if __name__ == "__main__":
