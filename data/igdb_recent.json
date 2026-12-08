@@ -10529,22 +10529,6 @@
   ]
  },
  {
-  "name": "CatVac",
-  "alias": [
-   "Catvac.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-06",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Catacomb",
   "alias": [
    "CATACOMB_windows.exe"
@@ -13234,7 +13218,8 @@
  {
   "name": "Coup de Koala",
   "alias": [
-   "Coup d'Koala"
+   "Coup d'Koala",
+   "Coup de Koala.exe"
   ],
   "pop": 0,
   "y": 2026,
@@ -32171,6 +32156,24 @@
   ]
  },
  {
+  "name": "Ice Pond: An Ice Fishing Adventure",
+  "alias": [
+   "IcePond.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Sport",
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
   "name": "Icee Keyring Arcade",
   "alias": [],
   "pop": 0,
@@ -34427,22 +34430,6 @@
   ],
   "g": [
    "Simulator",
-   "Indie"
-  ]
- },
- {
-  "name": "Just a Piece",
-  "alias": [
-   "Just a Piece.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-06",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
    "Indie"
   ]
  },
@@ -48750,19 +48737,6 @@
   ]
  },
  {
-  "name": "Pixross Remastered",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-06",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle"
-  ]
- },
- {
   "name": "Pizza Syndicate",
   "alias": [],
   "pop": 0,
@@ -58603,6 +58577,20 @@
   ]
  },
  {
+  "name": "Snow Day Warfare",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-02",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Shooter"
+  ]
+ },
+ {
   "name": "Snow Worries!",
   "alias": [
    "SnowWorries.exe"
@@ -60973,6 +60961,9 @@
   "d": "2026-12-01",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Simulator"
   ]
  },
  {
@@ -62836,6 +62827,16 @@
   "g": [
    "Role-playing (RPG)",
    "Indie"
+  ]
+ },
+ {
+  "name": "Symphony of War: The Nephilim Saga - Hold the Line",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-24",
+  "p": [
+   "pc"
   ]
  },
  {
