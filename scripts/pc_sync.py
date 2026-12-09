@@ -47,7 +47,30 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-STAGED = Path("/mnt/user-data/uploads/hayarige--hayarige")
+UPLOADS = Path("/mnt/user-data/uploads")
+
+
+def find_staged():
+    """device_stage_files が置くフォルダ。名前は窓によって違う（2026-12-08 朝の窓の報告）。
+
+    その窓でつないでいるパソコンのフォルダの名前で決まる。1つだけなら「hayarige」、
+    同じ名前のフォルダを2つつないでいると「hayarige--hayarige」になる。
+    決め打ちしていたので、朝の窓では verify がいつも NG になっていた。
+    hayarige で始まり data/ か scripts/ を持つもののうち、いちばん最近さわったものを使う。
+    環境変数 PC_SYNC_STAGED で指定もできる。"""
+    import os
+    if os.environ.get("PC_SYNC_STAGED"):
+        return Path(os.environ["PC_SYNC_STAGED"])
+    cands = [d for d in UPLOADS.glob("hayarige*") if d.is_dir() and ((d / "data").is_dir() or (d / "scripts").is_dir())]
+    if not cands:
+        return UPLOADS / "hayarige"
+
+    def newest(d):
+        return max((f.stat().st_mtime for f in d.rglob("*") if f.is_file()), default=0)
+    return max(cands, key=newest)
+
+
+STAGED = find_staged()
 OUTS = Path("/mnt/user-data/outputs")
 PC = "D:\\GitHub\\hayarige\\hayarige"
 HANEI = "data/反映待ち.md"

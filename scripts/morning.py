@@ -315,11 +315,24 @@ def section_tweet(out, data, leads, today):
         if d[:1].isdigit():
             for n in names:
                 done[M.compact(n)] = d
-    rows, later = [], []
+    # 過去の毎日のコラムの主役（data/columns/YYYY-MM-DD.json の game）。2026-12-09 たろちんさん:
+    # 紹介ツイートは「毎日のコラムで拾い切れなかったゲームを拾う枠」なので、コラムで取り上げたものは
+    # 基本出さない。ただし人気が再燃して急上昇に入った・再度取り上げる理由があるときは候補にしてよい
+    # （急上昇から来たものだけ、印を付けて候補に残す。ほかの理由は窓が判断する）
+    col_done = {}
+    for f in sorted(glob.glob(str(ROOT / "data/columns/20*.json"))):
+        c = load(f[len(str(ROOT)) + 1:], {}) or {}
+        if isinstance(c, dict) and c.get("game"):
+            col_done[M.compact(c["game"])] = Path(f).stem
+    rows, later, col_later = [], [], []
     for src, g, num in cands:
         if not g or g in seen or g == main:
             continue
         seen.add(g)
+        cd = col_done.get(M.compact(g))
+        if cd and src != "急上昇":
+            col_later.append(f"- コラム済み（{cd[5:]}）{g}［{src}・{num}］")
+            continue
         mark = done.get(M.compact(g))
         m = sm.get(g) if isinstance(sm.get(g), dict) else None
         appid = (m or {}).get("appid") or (ids.get(g) if isinstance(ids.get(g), int) else None)
@@ -329,8 +342,12 @@ def section_tweet(out, data, leads, today):
         if mark:
             later.append(f"- ★紹介済み（{mark[5:]}）{g}［{src}・{num}］")
             continue
-        rows.append(f"- {g}［{src}・{num}］ 公式X: {x}／{link}／{voices(g, leads)}")
+        again = f"★コラム済み（{cd[5:]}）だが急上昇に再び入った／" if cd else ""
+        rows.append(f"- {again}{g}［{src}・{num}］ 公式X: {x}／{link}／{voices(g, leads)}")
     out += rows
+    if col_later:
+        out.append("前にコラムで取り上げたもの（候補にしない。再び取り上げる理由があるときだけ窓の判断で）:")
+        out += col_later
     if later:
         out.append("もう紹介したもの（data/紹介ツイート.json。候補にしない）:")
         out += later
