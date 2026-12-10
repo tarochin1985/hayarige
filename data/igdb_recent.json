@@ -1589,6 +1589,7 @@
  {
   "name": "Abyssal Lapidary",
   "alias": [
+   "GCMC.exe",
    "地渊珠宝匠",
    "地淵珠寶匠"
   ],
@@ -4594,6 +4595,7 @@
  {
   "name": "Asana",
   "alias": [
+   "Asana.exe",
    "ASANA Visual Novel"
   ],
   "pop": 0,
@@ -6836,7 +6838,9 @@
  },
  {
   "name": "Beauty Store Tidy Up Together",
-  "alias": [],
+  "alias": [
+   "BeautyTogether.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-11-18",
@@ -13723,7 +13727,9 @@
  },
  {
   "name": "Creepy Scary",
-  "alias": [],
+  "alias": [
+   "Creepy Scary VR"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-05",
@@ -16597,21 +16603,6 @@
    "Platform",
    "Adventure",
    "Indie"
-  ]
- },
- {
-  "name": "Denpa Virus",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie",
-   "Visual Novel"
   ]
  },
  {
@@ -20862,6 +20853,19 @@
    "Role-playing (RPG)",
    "Adventure",
    "Indie"
+  ]
+ },
+ {
+  "name": "Emberfall: The Mountain's Heart",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-09",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Platform"
   ]
  },
  {
@@ -27603,7 +27607,7 @@
    "GTA6",
    "GTAVI"
   ],
-  "pop": 384,
+  "pop": 385,
   "y": 2026,
   "d": "2026-11-19",
   "p": [
@@ -28494,23 +28498,6 @@
   ],
   "g": [
    "Adventure"
-  ]
- },
- {
-  "name": "Growth: Automate & Collect",
-  "alias": [
-   "Growth"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Simulator",
-   "Indie"
   ]
  },
  {
@@ -30690,6 +30677,24 @@
   ]
  },
  {
+  "name": "Hold the Wire: First Watch",
+  "alias": [
+   "First Watch"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-08",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Shooter",
+   "Strategy",
+   "Tactical",
+   "Indie"
+  ]
+ },
+ {
   "name": "Holiday Decorator",
   "alias": [],
   "pop": 0,
@@ -31113,6 +31118,25 @@
    "Strategy",
    "Adventure",
    "Indie"
+  ]
+ },
+ {
+  "name": "Horae",
+  "alias": [
+   "荷莱",
+   "Hélái",
+   "荷莱Horae"
+  ],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-08",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Indie",
+   "Visual Novel"
   ]
  },
  {
@@ -32146,23 +32170,6 @@
   "g": [
    "Role-playing (RPG)",
    "Hack and slash/Beat 'em up"
-  ]
- },
- {
-  "name": "Icy Tower",
-  "alias": [
-   "icytower.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Platform",
-   "Indie",
-   "Arcade"
   ]
  },
  {
@@ -44067,8 +44074,10 @@
   ]
  },
  {
-  "name": "NieR Gestalt Port",
-  "alias": [],
+  "name": "Nier Gestalt Port",
+  "alias": [
+   "NieR Gestalt Port"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-11-23",
@@ -52508,8 +52517,10 @@
   ]
  },
  {
-  "name": "Reanimal: The Expanded World - Chapter 2",
-  "alias": [],
+  "name": "Reanimal: Red Flags",
+  "alias": [
+   "Reanimal: The Expanded World - Chapter 2"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-31",
@@ -60757,6 +60768,7 @@
  {
   "name": "Stage Tour",
   "alias": [
+   "StageTour.exe",
    "STAGE TOUR"
   ],
   "pop": 0,
@@ -65911,23 +65923,6 @@
    "Strategy",
    "Indie",
    "Card & Board Game"
-  ]
- },
- {
-  "name": "The House Dreams Along With Them",
-  "alias": [
-   "TheHouseDreams.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -72782,6 +72777,20 @@
    "Role-playing (RPG)",
    "Adventure",
    "Indie"
+  ]
+ },
+ {
+  "name": "Void Sirens",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-05",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Adventure"
   ]
  },
  {
