@@ -64,7 +64,9 @@
  },
  {
   "name": "10 Million Cubes",
-  "alias": [],
+  "alias": [
+   "10 Million Cubes.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -326,15 +328,18 @@
   ]
  },
  {
-  "name": "10hit",
-  "alias": [],
+  "name": "101 Dogs Hidden in Kuala Lumpur",
+  "alias": [
+   "101_Dogs_Hidden_in_Kuala_Lumpur.exe"
+  ],
   "pop": 0,
   "y": 2026,
-  "d": "2026-12-31",
+  "d": "2026-11-17",
   "p": [
    "pc"
   ],
   "g": [
+   "Point-and-click",
    "Indie"
   ]
  },
@@ -545,7 +550,9 @@
  },
  {
   "name": "4:AM",
-  "alias": [],
+  "alias": [
+   "FourAM.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -796,6 +803,7 @@
  {
   "name": "999 Seconds! Survivors",
   "alias": [
+   "999seconds!survivors.exe",
    "999Seconds!Survivors"
   ],
   "pop": 0,
@@ -806,23 +814,6 @@
   ],
   "g": [
    "Hack and slash/Beat 'em up"
-  ]
- },
- {
-  "name": "9999",
-  "alias": [
-   "9999.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Strategy",
-   "Indie"
   ]
  },
  {
@@ -890,6 +881,22 @@
   "g": [
    "Indie",
    "Visual Novel"
+  ]
+ },
+ {
+  "name": "A Date with Death 2: Remnants",
+  "alias": [
+   "A Date with Death 2: REMNANTS"
+  ],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Indie"
   ]
  },
  {
@@ -1014,6 +1021,21 @@
   "g": [
    "Platform",
    "Hack and slash/Beat 'em up",
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
+  "name": "A Heavy Morning",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-02",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
    "Adventure",
    "Indie"
   ]
@@ -1204,6 +1226,23 @@
   ]
  },
  {
+  "name": "A Trans-Siberian Tea",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Simulator",
+   "Adventure",
+   "Indie",
+   "Visual Novel"
+  ]
+ },
+ {
   "name": "A Wasteland Full of Cats",
   "alias": [
    "awfoc.exe"
@@ -1280,25 +1319,6 @@
   ],
   "g": [
    "Strategy",
-   "Card & Board Game"
-  ]
- },
- {
-  "name": "AI Apocalypse",
-  "alias": [
-   "AI Apocalypse.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Strategy",
-   "Adventure",
-   "Indie",
    "Card & Board Game"
   ]
  },
@@ -1438,20 +1458,6 @@
   ]
  },
  {
-  "name": "About Frontlines",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Turn-based strategy (TBS)",
-   "Indie"
-  ]
- },
- {
   "name": "Above Land: Rhapsody",
   "alias": [],
   "pop": 0,
@@ -1572,21 +1578,6 @@
   ]
  },
  {
-  "name": "Abyssal Elevator: Idle Breaker",
-  "alias": [
-   "Abyssal Elevator - Idle Breaker.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie"
-  ]
- },
- {
   "name": "Abyssal Lapidary",
   "alias": [
    "GCMC.exe",
@@ -1624,20 +1615,18 @@
   ]
  },
  {
-  "name": "Ace Attorney: Dream Catcher",
-  "alias": [
-   "AA: DC"
-  ],
+  "name": "Acornia: Mirror Worlds",
+  "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
+  "y": 2027,
+  "d": "2027-03-04",
   "p": [
-   "pc"
+   "pc",
+   "console"
   ],
   "g": [
-   "Shooter",
-   "Strategy",
-   "Visual Novel"
+   "Simulator",
+   "Adventure"
   ]
  },
  {
@@ -1648,6 +1637,9 @@
   "d": "2026-12-14",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Indie"
   ]
  },
  {
@@ -2013,22 +2005,6 @@
   ]
  },
  {
-  "name": "After the Wane",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Adventure",
-   "Indie",
-   "Visual Novel"
-  ]
- },
- {
   "name": "Aftermath: Bunker Trader",
   "alias": [
    "AFTERMATH Bunker Trader.exe",
@@ -2240,23 +2216,6 @@
   ],
   "g": [
    "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Agromatic",
-  "alias": [
-   "Agromatic.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Strategy",
    "Indie"
   ]
  },
@@ -2998,6 +2957,16 @@
   ]
  },
  {
+  "name": "Ambervein VR: Sandbox Survival",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "console"
+  ]
+ },
+ {
   "name": "Ambience",
   "alias": [
    "AMBIENCE"
@@ -3073,6 +3042,20 @@
   ]
  },
  {
+  "name": "American Truck Simulator: RAM & Dodge Car Pack",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-15",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Indie"
+  ]
+ },
+ {
   "name": "Amida Q",
   "alias": [
    "AmidaQ.exe",
@@ -3087,16 +3070,6 @@
   "g": [
    "Puzzle",
    "Indie"
-  ]
- },
- {
-  "name": "Among Paws",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
   ]
  },
  {
@@ -3130,18 +3103,19 @@
   ]
  },
  {
-  "name": "Amusement Factory",
-  "alias": [
-   "Amusement Factory.exe"
-  ],
+  "name": "An Unreasonable Number of Zombies",
+  "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
+  "y": 2027,
+  "d": "2027-02-08",
   "p": [
    "pc"
   ],
   "g": [
-   "Simulator"
+   "Shooter",
+   "Strategy",
+   "Indie",
+   "Arcade"
   ]
  },
  {
@@ -3221,6 +3195,19 @@
    "Role-playing (RPG)",
    "Strategy",
    "Adventure",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Andread",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-26",
+  "p": [
+   "pc"
+  ],
+  "g": [
    "Indie"
   ]
  },
@@ -3397,22 +3384,6 @@
   ]
  },
  {
-  "name": "Animal Use Protocol",
-  "alias": [
-   "ANIMAL USE PROTOCOL"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Animal Zone",
   "alias": [],
   "pop": 0,
@@ -3507,22 +3478,6 @@
    "Adventure"
   ],
   "keep": 1
- },
- {
-  "name": "Anomalous Veil",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Simulator",
-   "Adventure",
-   "Indie"
-  ]
  },
  {
   "name": "Anomaly Corp.",
@@ -3677,6 +3632,20 @@
   ]
  },
  {
+  "name": "Apagogix",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-02-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Puzzle",
+   "Indie"
+  ]
+ },
+ {
   "name": "Apartment 3502",
   "alias": [
    "Apartment 3502.exe"
@@ -3688,22 +3657,6 @@
    "pc"
   ],
   "g": [
-   "Indie"
-  ]
- },
- {
-  "name": "Apawcalypse: Gang War",
-  "alias": [
-   "Apawcalypse Gang War.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy",
    "Indie"
   ]
  },
@@ -3934,6 +3887,22 @@
   ]
  },
  {
+  "name": "Arcade Archives 2: Front Line",
+  "alias": [
+   "Arcade Archives 2 FRONT LINE"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-09",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Shooter",
+   "Arcade"
+  ]
+ },
+ {
   "name": "Arcade Archives 2: Rainbow Islands",
   "alias": [],
   "pop": 0,
@@ -3992,6 +3961,20 @@
   ],
   "g": [
    "Racing",
+   "Arcade"
+  ]
+ },
+ {
+  "name": "Arcade Archives 2: Space Chaser",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-09",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
    "Arcade"
   ]
  },
@@ -4090,6 +4073,20 @@
    "Tactical",
    "Indie",
    "Card & Board Game"
+  ]
+ },
+ {
+  "name": "Arcane Eats",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-03",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy",
+   "Indie"
   ]
  },
  {
@@ -4219,21 +4216,6 @@
   "g": [
    "Puzzle",
    "Adventure"
-  ]
- },
- {
-  "name": "Ardenfall",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -4671,20 +4653,6 @@
   ]
  },
  {
-  "name": "Ash Hills: Descent",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Ashen Siege",
   "alias": [],
   "pop": 0,
@@ -4768,6 +4736,21 @@
   ],
   "g": [
    "Role-playing (RPG)",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Ashes to Stars: Desktop Idler",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy",
    "Indie"
   ]
  },
@@ -5028,6 +5011,10 @@
   "d": "2026-11-19",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Shooter",
+   "Role-playing (RPG)"
   ]
  },
  {
@@ -5091,25 +5078,6 @@
    "Adventure",
    "Indie",
    "Arcade"
-  ]
- },
- {
-  "name": "Astromeda",
-  "alias": [
-   "ASTROMEDA"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Turn-based strategy (TBS)",
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -5497,6 +5465,16 @@
   ]
  },
  {
+  "name": "Audion",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-19",
+  "p": [
+   "console"
+  ]
+ },
+ {
   "name": "Audiospeed",
   "alias": [
    "AUDIOSPEED.exe"
@@ -5694,39 +5672,6 @@
   ]
  },
  {
-  "name": "Avalon Jewels 3: Collector's Edition",
-  "alias": [
-   "Avalon Jewels 3 CE.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Avemary Rocket: Captain Patchwork",
-  "alias": [
-   "Avemary Rocket -Captain Patchwork-"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Platform",
-   "Adventure"
-  ]
- },
- {
   "name": "Avernoth",
   "alias": [],
   "pop": 0,
@@ -5737,23 +5682,6 @@
   ],
   "g": [
    "Role-playing (RPG)",
-   "Indie"
-  ]
- },
- {
-  "name": "Axis Fall",
-  "alias": [
-   "AXIS FALL"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Strategy",
    "Indie"
   ]
  },
@@ -6281,6 +6209,13 @@
   ]
  },
  {
+  "name": "Ball Battle: Autobattler",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-05"
+ },
+ {
   "name": "Ball Buster Breakout",
   "alias": [],
   "pop": 0,
@@ -6447,6 +6382,21 @@
   ]
  },
  {
+  "name": "Barbe-Yeux",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-05",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Adventure",
+   "Indie",
+   "Visual Novel"
+  ]
+ },
+ {
   "name": "Barbie Rewind",
   "alias": [],
   "pop": 1,
@@ -6479,6 +6429,19 @@
   ]
  },
  {
+  "name": "Barely a Detective",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-01",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Puzzle"
+  ]
+ },
+ {
   "name": "Barista Dream",
   "alias": [],
   "pop": 0,
@@ -6489,22 +6452,6 @@
   ],
   "g": [
    "Simulator",
-   "Indie"
-  ]
- },
- {
-  "name": "Barkour",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Platform",
-   "Adventure",
    "Indie"
   ]
  },
@@ -6570,6 +6517,18 @@
   "g": [
    "Role-playing (RPG)",
    "Indie"
+  ]
+ },
+ {
+  "name": "Base Run",
+  "alias": [
+   "Base Run: Zombie Survival Game"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "g": [
+   "Strategy"
   ]
  },
  {
@@ -6825,7 +6784,9 @@
  },
  {
   "name": "Beautiful Freaks of the Desert",
-  "alias": [],
+  "alias": [
+   "beautiful freaks of the desert.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -6849,23 +6810,6 @@
   ],
   "g": [
    "Simulator",
-   "Indie"
-  ]
- },
- {
-  "name": "Become",
-  "alias": [
-   "BeCum: A Sperm's Journey"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Racing",
-   "Adventure",
    "Indie"
   ]
  },
@@ -7030,6 +6974,23 @@
   ]
  },
  {
+  "name": "Beryl",
+  "alias": [
+   "Krogg-Win64-Shipping.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-26",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Hack and slash/Beat 'em up",
+   "Indie"
+  ]
+ },
+ {
   "name": "Best American Point-and-Click Adventury",
   "alias": [
    "Best American Point-And-Click Adventury"
@@ -7135,6 +7096,20 @@
   ]
  },
  {
+  "name": "Beyond the Curtains",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-11",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Indie"
+  ]
+ },
+ {
   "name": "Beyond the Masque of the Red Death",
   "alias": [
    "Beyond the Masque of the Red Death.exe"
@@ -7230,6 +7205,16 @@
   ]
  },
  {
+  "name": "Big Bad Monkey",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-17",
+  "p": [
+   "console"
+  ]
+ },
+ {
   "name": "Big Bad Wool",
   "alias": [
    "BigBadWool",
@@ -7240,6 +7225,9 @@
   "d": "2026-11-30",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Indie"
   ]
  },
  {
@@ -7638,7 +7626,8 @@
    "Role-playing (RPG)",
    "Hack and slash/Beat 'em up",
    "Indie"
-  ]
+  ],
+  "keep": 1
  },
  {
   "name": "Blighten",
@@ -8074,18 +8063,18 @@
   ]
  },
  {
-  "name": "Bogdan's Cross",
+  "name": "Bocage",
   "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
+  "y": 2027,
+  "d": "2027-03-01",
   "p": [
-   "pc",
-   "console"
+   "pc"
   ],
   "g": [
-   "Role-playing (RPG)",
-   "Adventure"
+   "Puzzle",
+   "Strategy",
+   "Indie"
   ]
  },
  {
@@ -8331,7 +8320,8 @@
   ],
   "g": [
    "Strategy"
-  ]
+  ],
+  "keep": 1
  },
  {
   "name": "Border of Rain",
@@ -8565,6 +8555,21 @@
   ]
  },
  {
+  "name": "Bowerland",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-31",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy",
+   "Indie",
+   "Card & Board Game"
+  ]
+ },
+ {
   "name": "Bowl Big",
   "alias": [],
   "pop": 0,
@@ -8610,7 +8615,9 @@
  },
  {
   "name": "Boxing Tycoon",
-  "alias": [],
+  "alias": [
+   "Boxing Tycoon.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -8620,21 +8627,6 @@
   "g": [
    "Simulator",
    "Sport",
-   "Strategy",
-   "Indie"
-  ]
- },
- {
-  "name": "Boxroom",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
    "Strategy",
    "Indie"
   ]
@@ -8825,19 +8817,17 @@
   ]
  },
  {
-  "name": "Brew & Dash",
+  "name": "Breakremental",
   "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
+  "y": 2027,
+  "d": "2027-03-01",
   "p": [
-   "pc",
-   "console"
+   "pc"
   ],
   "g": [
-   "Racing",
-   "Adventure",
-   "Indie"
+   "Indie",
+   "Arcade"
   ]
  },
  {
@@ -8988,19 +8978,6 @@
   "pop": 0,
   "y": 2026,
   "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie"
-  ]
- },
- {
-  "name": "Bros Survivors",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
   "p": [
    "pc"
   ],
@@ -9334,6 +9311,19 @@
   ]
  },
  {
+  "name": "Bureaucromancer",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy"
+  ]
+ },
+ {
   "name": "Burger Smash",
   "alias": [],
   "pop": 0,
@@ -9530,6 +9520,16 @@
   ]
  },
  {
+  "name": "Byte Bistro",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-05",
+  "p": [
+   "pc"
+  ]
+ },
+ {
   "name": "Byte Breach",
   "alias": [],
   "pop": 0,
@@ -9683,6 +9683,19 @@
   ]
  },
  {
+  "name": "Caliban",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy"
+  ]
+ },
+ {
   "name": "Calibration Sequence",
   "alias": [],
   "pop": 0,
@@ -9737,25 +9750,6 @@
   "g": [
    "Puzzle",
    "Simulator"
-  ]
- },
- {
-  "name": "Calmaria: Wild Growth",
-  "alias": [
-   "Calmaria.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Simulator",
-   "Strategy",
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -9976,17 +9970,18 @@
   ]
  },
  {
-  "name": "Captain Coco: Treasure Island",
-  "alias": [],
+  "name": "Capsule Hotel",
+  "alias": [
+   "Capsule.exe"
+  ],
   "pop": 0,
   "y": 2026,
-  "d": "2026-11-10",
+  "d": "2026-12-10",
   "p": [
-   "pc",
-   "console"
+   "pc"
   ],
   "g": [
-   "Puzzle",
+   "Simulator",
    "Indie"
   ]
  },
@@ -10127,6 +10122,34 @@
   ]
  },
  {
+  "name": "Card Werewolf: Buzzrow Academy",
+  "alias": [
+   "单人卡牌狼人：私立爆狼学园",
+   "Lobisomem: Academia Buzzrow",
+   "Karten-Werwolf: Buzzrow-Akademie",
+   "Карточная Мафия: Академия Баззроу",
+   "Loup-Garou : Académie Buzzrow",
+   "カードデッキ人狼ゲーム～私立バズロウ学園－１人で遊べる心理戦",
+   "Card Deck Jinro Game: Shiritsu Buzzrow Gakuen",
+   "單人卡牌狼人：私立爆狼學園",
+   "バズロウ学園"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-21",
+  "jp": "カードデッキ人狼ゲーム～私立バズロウ学園－１人で遊べる心理戦",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy",
+   "Adventure",
+   "Indie",
+   "Visual Novel",
+   "Card & Board Game"
+  ]
+ },
+ {
   "name": "Cardfight!! Vanguard: Dear Days 2 - Card Unlock Vol.6",
   "alias": [],
   "pop": 0,
@@ -10263,21 +10286,6 @@
   ]
  },
  {
-  "name": "Carom Crashers",
-  "alias": [
-   "Carom Crashers.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie"
-  ]
- },
- {
   "name": "Carpet Combat",
   "alias": [
    "CarpetCombat.exe"
@@ -10381,23 +10389,6 @@
   ]
  },
  {
-  "name": "Carve The Cave Together",
-  "alias": [
-   "CarveTheCave.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Strategy",
-   "Indie"
-  ]
- },
- {
   "name": "Cascabel",
   "alias": [
    "Cascabel: Faroeste Brasileiro",
@@ -10418,7 +10409,9 @@
  },
  {
   "name": "Cash & Stash: A Vaultkeeper Story",
-  "alias": [],
+  "alias": [
+   "CashAndStash.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -10474,6 +10467,23 @@
   ],
   "g": [
    "Simulator",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Cassette Beasts 2002",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Turn-based strategy (TBS)",
+   "Adventure",
    "Indie"
   ]
  },
@@ -10667,6 +10677,22 @@
   ]
  },
  {
+  "name": "Catacombos",
+  "alias": [
+   "CATACOMBOS"
+  ],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie",
+   "Card & Board Game"
+  ]
+ },
+ {
   "name": "Catalyst Core",
   "alias": [],
   "pop": 0,
@@ -10829,21 +10855,6 @@
   "g": [
    "Puzzle",
    "Indie"
-  ]
- },
- {
-  "name": "Cats Love Cakes",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Indie",
-   "Visual Novel"
   ]
  },
  {
@@ -12127,6 +12138,11 @@
   "d": "2027-02-01",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Platform",
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -12174,22 +12190,6 @@
    "Simulator",
    "Strategy",
    "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Clogwork",
-  "alias": [
-   "Clogwork.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
    "Indie"
   ]
  },
@@ -12951,8 +12951,8 @@
   "name": "Cook, Serve, Delicious: Remustard!",
   "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
+  "y": 2027,
+  "d": "2027-01-18",
   "p": [
    "pc"
   ],
@@ -13034,22 +13034,6 @@
   ],
   "g": [
    "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Cornerfall",
-  "alias": [
-   "Cornerfall.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
    "Indie"
   ]
  },
@@ -13293,6 +13277,19 @@
   ]
  },
  {
+  "name": "Coup de Grass",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie"
+  ]
+ },
+ {
   "name": "Coup de Koala",
   "alias": [
    "Coup d'Koala",
@@ -13330,7 +13327,7 @@
   "alias": [],
   "pop": 0,
   "y": 2027,
-  "d": "2027-02-05",
+  "d": "2027-01-08",
   "p": [
    "pc"
   ],
@@ -13591,6 +13588,19 @@
    "Fighting",
    "Adventure",
    "Indie"
+  ]
+ },
+ {
+  "name": "Crafters Heaven",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Adventure"
   ]
  },
  {
@@ -13874,6 +13884,19 @@
   ]
  },
  {
+  "name": "Crisis Line: London",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-09",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Adventure"
+  ]
+ },
+ {
   "name": "CrisisX",
   "alias": [],
   "pop": 0,
@@ -13948,6 +13971,21 @@
   ]
  },
  {
+  "name": "Croak",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Platform",
+   "Indie"
+  ]
+ },
+ {
   "name": "Crokinole",
   "alias": [],
   "pop": 0,
@@ -13975,6 +14013,21 @@
    "Shooter",
    "Puzzle",
    "Adventure"
+  ]
+ },
+ {
+  "name": "Crooked Crumbs",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-21",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -14361,22 +14414,6 @@
   ]
  },
  {
-  "name": "Cubic Color Confusion",
-  "alias": [
-   "CubicColorConfusion.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Indie"
-  ]
- },
- {
   "name": "Cucumber",
   "alias": [
    "Cucumber.exe"
@@ -14453,21 +14490,6 @@
    "Role-playing (RPG)",
    "Simulator",
    "Strategy",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Curilemu",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
    "Adventure",
    "Indie"
   ]
@@ -14613,6 +14635,20 @@
    "Strategy",
    "Adventure",
    "Indie"
+  ]
+ },
+ {
+  "name": "Cute Survivors Zero",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-04",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie",
+   "Arcade"
   ]
  },
  {
@@ -14837,6 +14873,23 @@
    "pc"
   ],
   "g": [
+   "Indie"
+  ]
+ },
+ {
+  "name": "DNA Fight",
+  "alias": [
+   "DnaFight.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-11",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Fighting",
+   "Role-playing (RPG)",
    "Indie"
   ]
  },
@@ -15069,6 +15122,20 @@
   ]
  },
  {
+  "name": "Dance the Dead Awake",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-02-01",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Music"
+  ]
+ },
+ {
   "name": "Dancing Zombie",
   "alias": [
    "DANCING ZOMBIE"
@@ -15154,22 +15221,6 @@
   ]
  },
  {
-  "name": "Dark Mass",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Simulator",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Dark Merge Farm",
   "alias": [],
   "pop": 0,
@@ -15246,7 +15297,9 @@
  },
  {
   "name": "DataCenter Tycoon",
-  "alias": [],
+  "alias": [
+   "AITycoon.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -15432,21 +15485,6 @@
    "Shooter",
    "Indie",
    "Arcade"
-  ]
- },
- {
-  "name": "Dead March: Dark Lord Rising",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Strategy",
-   "Indie"
   ]
  },
  {
@@ -16062,6 +16100,10 @@
   "d": "2026-11-16",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Strategy",
+   "Indie"
   ]
  },
  {
@@ -16358,22 +16400,6 @@
    "Adventure",
    "Indie",
    "Arcade"
-  ]
- },
- {
-  "name": "Delta",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Platform",
-   "Racing",
-   "Sport",
-   "Indie"
   ]
  },
  {
@@ -16702,19 +16728,6 @@
   ]
  },
  {
-  "name": "Descent of Lunaris",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)"
-  ]
- },
- {
   "name": "Desert Cleaner",
   "alias": [
    "DesertCleaner.exe"
@@ -16808,7 +16821,9 @@
  },
  {
   "name": "Desktop Plinko",
-  "alias": [],
+  "alias": [
+   "Desktop Plinko.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -16996,6 +17011,7 @@
  {
   "name": "Dibaro: CryptoHunter Dice Battle Royal",
   "alias": [
+   "DIBARO.exe",
    "DIBARO: CryptoHunter Dice Battle Royal"
   ],
   "pop": 0,
@@ -17168,6 +17184,19 @@
   ]
  },
  {
+  "name": "Die First",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie"
+  ]
+ },
+ {
   "name": "Die Legende von Shinvara",
   "alias": [
    "The Legend of SHINVARA"
@@ -17219,7 +17248,8 @@
  {
   "name": "Dieathlon",
   "alias": [
-   "DIEATHLON"
+   "DIEATHLON",
+   "Dieathlon.exe"
   ],
   "pop": 0,
   "y": 2026,
@@ -17244,6 +17274,19 @@
   ],
   "g": [
    "Simulator",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Dig and Fish",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-12",
+  "p": [
+   "pc"
+  ],
+  "g": [
    "Indie"
   ]
  },
@@ -17360,6 +17403,12 @@
   "d": "2026-11-12",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Simulator",
+   "Strategy",
+   "Card & Board Game"
   ]
  },
  {
@@ -17460,23 +17509,6 @@
   ],
   "g": [
    "Puzzle",
-   "Indie"
-  ]
- },
- {
-  "name": "Diplomacy is Not an Option: Fog of War",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Real Time Strategy (RTS)",
-   "Simulator",
-   "Strategy",
-   "Adventure",
    "Indie"
   ]
  },
@@ -17773,6 +17805,10 @@
   "d": "2026-11-21",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -17821,6 +17857,21 @@
   ]
  },
  {
+  "name": "Dodgeball Disorder",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Sport",
+   "Strategy",
+   "Indie"
+  ]
+ },
+ {
   "name": "Dog Chase: Mail Run",
   "alias": [],
   "pop": 0,
@@ -17865,6 +17916,9 @@
   "d": "2026-11-23",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)"
   ]
  },
  {
@@ -18120,22 +18174,6 @@
   "g": [
    "Simulator",
    "Strategy",
-   "Indie"
-  ]
- },
- {
-  "name": "Don't Wake the Beast",
-  "alias": [
-   "别惊醒野兽"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
    "Indie"
   ]
  },
@@ -18443,24 +18481,6 @@
   ]
  },
  {
-  "name": "Dr. Finklestein's Marvelous Room",
-  "alias": [
-   "Удивительная комната доктора Финклштейна",
-   "La Maravillosa Habitación Del Dr. Finklestein",
-   "핀켈슈타인 박사의 신비의 방"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Draft Eleven",
   "alias": [],
   "pop": 0,
@@ -18586,7 +18606,9 @@
  },
  {
   "name": "Dragon's Brew",
-  "alias": [],
+  "alias": [
+   "Dragons Brew.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -18790,20 +18812,6 @@
   ]
  },
  {
-  "name": "Dread Pilots",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Adventure"
-  ]
- },
- {
   "name": "Dread of the Deep",
   "alias": [
    "DreadOfTheDeep.exe"
@@ -18970,6 +18978,7 @@
   "name": "Dreem Ascension",
   "alias": [
    "DreeM Ascension",
+   "DreeM Ascension.exe",
    "DREEM ASCENSION"
   ],
   "pop": 0,
@@ -19183,21 +19192,6 @@
   ]
  },
  {
-  "name": "Drownlight",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Strategy",
-   "Indie"
-  ]
- },
- {
   "name": "Drug Schedule",
   "alias": [
    "Kingpin Simulator"
@@ -19261,20 +19255,6 @@
   "g": [
    "Simulator",
    "Strategy",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Dual Fire Walled City",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
    "Adventure",
    "Indie"
   ]
@@ -19498,6 +19478,21 @@
   "g": [
    "Puzzle",
    "Adventure",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Dungeon Shop Simulator",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Simulator",
    "Indie"
   ]
  },
@@ -19875,23 +19870,6 @@
   ],
   "g": [
    "Strategy"
-  ]
- },
- {
-  "name": "Dying Patience",
-  "alias": [
-   "DyingPatience.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -20388,20 +20366,6 @@
   ]
  },
  {
-  "name": "Edge of the Blade",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy",
-   "Visual Novel"
-  ]
- },
- {
   "name": "Effective Immediately",
   "alias": [],
   "pop": 0,
@@ -20448,8 +20412,8 @@
   "name": "Eggstra Tidy",
   "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-12-28",
+  "y": 2027,
+  "d": "2027-01-18",
   "p": [
    "pc"
   ],
@@ -20733,21 +20697,6 @@
   ]
  },
  {
-  "name": "Elflock",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Role-playing (RPG)",
-   "Adventure"
-  ]
- },
- {
   "name": "Elixir of Immortality",
   "alias": [
    "AlchemyOClock"
@@ -21007,21 +20956,6 @@
   ],
   "g": [
    "Shooter",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "England in London",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Point-and-click",
    "Adventure",
    "Indie"
   ]
@@ -21395,6 +21329,33 @@
   ]
  },
  {
+  "name": "Eternal Anima",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Role-playing (RPG)"
+  ]
+ },
+ {
+  "name": "Eternal Anima: Limited Edition",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Role-playing (RPG)"
+  ]
+ },
+ {
   "name": "Eternal Palace Sakura",
   "alias": [
    "SakuraTower.exe"
@@ -21617,6 +21578,20 @@
   ],
   "g": [
    "Strategy",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Evergrowing",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
    "Indie"
   ]
  },
@@ -21961,20 +21936,6 @@
   ]
  },
  {
-  "name": "Expedition: Into Darkness",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Indie"
-  ]
- },
- {
   "name": "Expelled from Paradise: The Stellar Angel",
   "alias": [
    "楽園追放 –The Stellar Angel–",
@@ -22022,25 +21983,6 @@
   "g": [
    "Puzzle",
    "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Expiration",
-  "alias": [
-   "EXPIRATION",
-   "Expiration-Win64-Shipping.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Strategy",
-   "Turn-based strategy (TBS)",
    "Indie"
   ]
  },
@@ -22277,6 +22219,20 @@
   ]
  },
  {
+  "name": "FYOF: I Swear I Didn't Download That",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie",
+   "Arcade"
+  ]
+ },
+ {
   "name": "Fable",
   "alias": [
    "Fable 4"
@@ -22399,7 +22355,8 @@
    "Puzzle",
    "Adventure",
    "Indie"
-  ]
+  ],
+  "keep": 1
  },
  {
   "name": "Fake Me",
@@ -22588,21 +22545,6 @@
   ],
   "g": [
    "Puzzle",
-   "Simulator",
-   "Strategy",
-   "Indie"
-  ]
- },
- {
-  "name": "Fantastic Haven",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
    "Simulator",
    "Strategy",
    "Indie"
@@ -23032,6 +22974,22 @@
   ]
  },
  {
+  "name": "Fathoms",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Puzzle",
+   "Simulator",
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
   "name": "Fay Keeper",
   "alias": [],
   "pop": 0,
@@ -23193,20 +23151,6 @@
   "d": "2026-12-31",
   "p": [
    "pc"
-  ]
- },
- {
-  "name": "Feltopia",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -23531,6 +23475,21 @@
   ]
  },
  {
+  "name": "Final Remedy",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-05",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Puzzle",
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
   "name": "Finally a Florist",
   "alias": [],
   "pop": 0,
@@ -23668,6 +23627,16 @@
   "keep": 1
  },
  {
+  "name": "Finger Dash",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-15",
+  "p": [
+   "console"
+  ]
+ },
+ {
   "name": "Finish Your Meatballs!",
   "alias": [],
   "pop": 0,
@@ -23713,7 +23682,9 @@
  },
  {
   "name": "Fire & Brimstone",
-  "alias": [],
+  "alias": [
+   "fire_brimstone.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -23821,20 +23792,6 @@
    "Simulator",
    "Strategy",
    "Indie"
-  ]
- },
- {
-  "name": "First Light",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie",
-   "Arcade"
   ]
  },
  {
@@ -24071,21 +24028,6 @@
   ],
   "g": [
    "Strategy"
-  ]
- },
- {
-  "name": "Fizzburg",
-  "alias": [
-   "Fizzburg.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie"
   ]
  },
  {
@@ -24441,23 +24383,6 @@
   ]
  },
  {
-  "name": "Flopball",
-  "alias": [
-   "Flopball.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Fighting",
-   "Sport",
-   "Indie"
-  ]
- },
- {
   "name": "Floppa Mining",
   "alias": [
    "Floppa Treasure Hunt"
@@ -24500,6 +24425,19 @@
   "d": "2026-12-31",
   "p": [
    "pc"
+  ]
+ },
+ {
+  "name": "Flutterfield",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator"
   ]
  },
  {
@@ -24653,6 +24591,20 @@
   ]
  },
  {
+  "name": "Fools, Maniacs and Liars",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Indie"
+  ]
+ },
+ {
   "name": "Foosball Manager",
   "alias": [],
   "pop": 0,
@@ -24694,60 +24646,6 @@
   "p": [
    "pc"
   ],
-  "g": [
-   "Simulator",
-   "Sport",
-   "Strategy"
-  ]
- },
- {
-  "name": "Football Manager 27",
-  "alias": [
-   "FM27",
-   "Football Manager 2027",
-   "fm.exe"
-  ],
-  "pop": 1,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Simulator",
-   "Sport",
-   "Strategy"
-  ]
- },
- {
-  "name": "Football Manager 27 Console",
-  "alias": [
-   "Football Manager 2027 Console",
-   "FM27 Console"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Simulator",
-   "Sport",
-   "Strategy"
-  ]
- },
- {
-  "name": "Football Manager 27 Mobile",
-  "alias": [
-   "FM27 Mobile",
-   "Football Manager 2027 Mobile"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
   "g": [
    "Simulator",
    "Sport",
@@ -25139,6 +25037,21 @@
   ]
  },
  {
+  "name": "Fox Arcana",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-02",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Hack and slash/Beat 'em up",
+   "Indie"
+  ]
+ },
+ {
   "name": "Foxy Dumplings",
   "alias": [],
   "pop": 0,
@@ -25199,7 +25112,9 @@
  },
  {
   "name": "Fragment Collapse",
-  "alias": [],
+  "alias": [
+   "FragmentCollapse.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-11",
@@ -25208,19 +25123,6 @@
   ],
   "g": [
    "Strategy",
-   "Indie"
-  ]
- },
- {
-  "name": "Fragments",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
    "Indie"
   ]
  },
@@ -25736,6 +25638,16 @@
   ]
  },
  {
+  "name": "Fruitland",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-28",
+  "p": [
+   "console"
+  ]
+ },
+ {
   "name": "Full Moon Guildhouse Simulator",
   "alias": [
    "FMG Sim",
@@ -25868,6 +25780,21 @@
   "g": [
    "Indie",
    "Arcade"
+  ]
+ },
+ {
+  "name": "Future Weapon",
+  "alias": [
+   "Future Weapon 2D"
+  ],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie"
   ]
  },
  {
@@ -26137,6 +26064,21 @@
   ]
  },
  {
+  "name": "Gamma Seven",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-20",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Shooter",
+   "Hack and slash/Beat 'em up",
+   "Indie"
+  ]
+ },
+ {
   "name": "Gana Force",
   "alias": [
    "GanaCobra.exe",
@@ -26312,7 +26254,8 @@
   "name": "Geareo",
   "alias": [
    "Geario",
-   "Gearo"
+   "Gearo",
+   "geareo.exe"
   ],
   "pop": 0,
   "y": 2026,
@@ -26420,22 +26363,6 @@
   "g": [
    "Puzzle",
    "Simulator",
-   "Indie"
-  ]
- },
- {
-  "name": "Geo Bobs",
-  "alias": [
-   "GeoBobs.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
    "Indie"
   ]
  },
@@ -26620,33 +26547,6 @@
   ]
  },
  {
-  "name": "Ghost Sector",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Indie"
-  ]
- },
- {
-  "name": "Ghost Vanguard",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie"
-  ]
- },
- {
   "name": "Ghost Village Girl: The Village in a Cage",
   "alias": [],
   "pop": 0,
@@ -26658,6 +26558,20 @@
   "g": [
    "Adventure",
    "Visual Novel"
+  ]
+ },
+ {
+  "name": "Ghostline Arena",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Shooter",
+   "Arcade"
   ]
  },
  {
@@ -26724,6 +26638,9 @@
   "d": "2026-11-10",
   "p": [
    "console"
+  ],
+  "g": [
+   "Indie"
   ]
  },
  {
@@ -26766,21 +26683,6 @@
   "d": "2026-12-31",
   "p": [
    "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Glaciered",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
   ],
   "g": [
    "Adventure",
@@ -27184,22 +27086,6 @@
   ]
  },
  {
-  "name": "Gobs & Gears",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Simulator",
-   "Strategy",
-   "Indie"
-  ]
- },
- {
   "name": "God Is Not Here",
   "alias": [],
   "pop": 0,
@@ -27276,6 +27162,23 @@
    "Simulator",
    "Adventure",
    "Indie"
+  ]
+ },
+ {
+  "name": "Gofoot",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-11",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Sport",
+   "Strategy",
+   "Turn-based strategy (TBS)",
+   "Tactical"
   ]
  },
  {
@@ -27452,6 +27355,34 @@
   ]
  },
  {
+  "name": "Gooner Theft Auto Sex",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-08",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Shooter",
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Gorilla vs. 100 Humans",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie"
+  ]
+ },
+ {
   "name": "Goshiwon",
   "alias": [],
   "pop": 0,
@@ -27607,7 +27538,7 @@
    "GTA6",
    "GTAVI"
   ],
-  "pop": 385,
+  "pop": 388,
   "y": 2026,
   "d": "2026-11-19",
   "p": [
@@ -27789,6 +27720,20 @@
   ],
   "g": [
    "Strategy",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Grass",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-02-08",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
    "Indie"
   ]
  },
@@ -28037,22 +27982,6 @@
   ]
  },
  {
-  "name": "Grazed: Incremental Arcade",
-  "alias": [
-   "Grazed.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie",
-   "Arcade"
-  ]
- },
- {
   "name": "GreeDrill",
   "alias": [
    "Greed Drill",
@@ -28168,6 +28097,20 @@
   ]
  },
  {
+  "name": "Green Inferno",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Puzzle",
+   "Adventure"
+  ]
+ },
+ {
   "name": "Greenbound",
   "alias": [],
   "pop": 0,
@@ -28241,7 +28184,9 @@
  },
  {
   "name": "GridController",
-  "alias": [],
+  "alias": [
+   "GridController.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-11-28",
@@ -28472,6 +28417,20 @@
   ]
  },
  {
+  "name": "Grow It!",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Indie"
+  ]
+ },
+ {
   "name": "Grow a Girlfriend",
   "alias": [],
   "pop": 0,
@@ -28602,18 +28561,20 @@
   ]
  },
  {
-  "name": "Guildrun",
-  "alias": [],
+  "name": "Gundam Rogue Orbit",
+  "alias": [
+   "GUNDAM ROGUE ORBIT"
+  ],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
+  "y": 2027,
+  "d": "2027-03-05",
   "p": [
-   "pc"
+   "pc",
+   "console"
   ],
   "g": [
-   "Strategy",
-   "Tactical",
-   "Indie"
+   "Shooter",
+   "Adventure"
   ]
  },
  {
@@ -28767,6 +28728,20 @@
   "g": [
    "Simulator",
    "Indie"
+  ]
+ },
+ {
+  "name": "Gökbörü",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie",
+   "Arcade"
   ]
  },
  {
@@ -28968,22 +28943,6 @@
   ]
  },
  {
-  "name": "Half Grip",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Shooter",
-   "Racing",
-   "Simulator",
-   "Indie"
-  ]
- },
- {
   "name": "Half Left",
   "alias": [],
   "pop": 0,
@@ -29087,23 +29046,6 @@
   ]
  },
  {
-  "name": "Hamster Wheel Isekai",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Racing",
-   "Role-playing (RPG)",
-   "Sport",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Hamuraji",
   "alias": [],
   "pop": 0,
@@ -29194,6 +29136,19 @@
   ],
   "g": [
    "Indie"
+  ]
+ },
+ {
+  "name": "Hang Ten Canyon",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Arcade"
   ]
  },
  {
@@ -29775,6 +29730,19 @@
   ]
  },
  {
+  "name": "Hearts Gone Black",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Adventure"
+  ]
+ },
+ {
   "name": "Heartseers Grove",
   "alias": [],
   "pop": 0,
@@ -29871,23 +29839,6 @@
   ],
   "g": [
    "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Helix Ark",
-  "alias": [
-   "HELIX_ARK.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Strategy",
    "Indie"
   ]
  },
@@ -30269,6 +30220,22 @@
   ]
  },
  {
+  "name": "Hex Party",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy",
+   "Indie",
+   "Visual Novel"
+  ]
+ },
+ {
   "name": "Hex Pipe",
   "alias": [],
   "pop": 0,
@@ -30279,6 +30246,21 @@
   ],
   "g": [
    "Puzzle",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Hex Tower Boogie",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy",
    "Indie"
   ]
  },
@@ -30334,6 +30316,20 @@
   ]
  },
  {
+  "name": "Hexstead",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Indie"
+  ]
+ },
+ {
   "name": "Hexwell",
   "alias": [],
   "pop": 0,
@@ -30362,6 +30358,19 @@
    "Simulator",
    "Sport",
    "Strategy"
+  ]
+ },
+ {
+  "name": "Hidden Cats in Spooky Carnival",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-16",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Point-and-click"
   ]
  },
  {
@@ -30743,8 +30752,8 @@
   "name": "Hollow Home",
   "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
+  "y": 2027,
+  "d": "2027-01-27",
   "p": [
    "pc",
    "console"
@@ -30901,6 +30910,19 @@
   ],
   "g": [
    "Visual Novel"
+  ]
+ },
+ {
+  "name": "Hometown Makeover",
+  "alias": [
+   "Hometown Makeover: Match 3"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-27",
+  "g": [
+   "Puzzle",
+   "Simulator"
   ]
  },
  {
@@ -31364,20 +31386,6 @@
   ]
  },
  {
-  "name": "Hotdog Killer",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "House Flipper 2: Pets",
   "alias": [
    "House Flipper 2 - Pets DLC"
@@ -31391,6 +31399,21 @@
   ],
   "g": [
    "Simulator",
+   "Indie"
+  ]
+ },
+ {
+  "name": "House of Debt",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-02",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy",
    "Indie"
   ]
  },
@@ -31815,21 +31838,6 @@
   ]
  },
  {
-  "name": "Hyperlane Highway",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "console"
-  ],
-  "g": [
-   "Shooter",
-   "Indie",
-   "Arcade"
-  ]
- },
- {
   "name": "Hypernet Explorer",
   "alias": [
    "Game.exe"
@@ -32215,6 +32223,16 @@
   ],
   "g": [
    "Simulator"
+  ]
+ },
+ {
+  "name": "Idle Hero Drummer",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-21",
+  "p": [
+   "console"
   ]
  },
  {
@@ -32721,22 +32739,6 @@
   ]
  },
  {
-  "name": "Infinite Alliance",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Infinite Bloom",
   "alias": [
    "Liminal"
@@ -32912,6 +32914,21 @@
   ],
   "g": [
    "Adventure",
+   "Indie"
+  ]
+ },
+ {
+  "name": "InkBrawl",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy",
    "Indie"
   ]
  },
@@ -33601,22 +33618,6 @@
   ]
  },
  {
-  "name": "Island of Winds",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Puzzle",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Isolated Island: After the Flood",
   "alias": [],
   "pop": 0,
@@ -33881,8 +33882,8 @@
   "name": "Janet DeMornay is a Slumlord (and a witch)",
   "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
+  "y": 2027,
+  "d": "2027-01-22",
   "p": [
    "pc",
    "console"
@@ -33994,22 +33995,6 @@
   "g": [
    "Simulator",
    "Sport",
-   "Indie"
-  ]
- },
- {
-  "name": "Jigrift",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Platform",
-   "Puzzle",
-   "Adventure",
    "Indie"
   ]
  },
@@ -34148,6 +34133,23 @@
   ]
  },
  {
+  "name": "Join Us",
+  "alias": [
+   "JOIN US"
+  ],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Simulator",
+   "Adventure"
+  ]
+ },
+ {
   "name": "Joint Venture",
   "alias": [],
   "pop": 0,
@@ -34262,7 +34264,9 @@
  },
  {
   "name": "Jumplife",
-  "alias": [],
+  "alias": [
+   "Jump Life Remake.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -34440,7 +34444,9 @@
  },
  {
   "name": "Just Until Morning",
-  "alias": [],
+  "alias": [
+   "JustUntilMorning.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -34674,6 +34680,20 @@
   ]
  },
  {
+  "name": "Kalendor Online",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-04",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Indie"
+  ]
+ },
+ {
   "name": "Kamata",
   "alias": [],
   "pop": 0,
@@ -34883,6 +34903,21 @@
   ]
  },
  {
+  "name": "Keep Making Games",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy",
+   "Indie"
+  ]
+ },
+ {
   "name": "Keep the Last Train Running",
   "alias": [],
   "pop": 0,
@@ -35065,6 +35100,20 @@
    "Adventure",
    "Indie",
    "Arcade"
+  ]
+ },
+ {
+  "name": "Kiipluu",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Adventure"
   ]
  },
  {
@@ -35323,7 +35372,9 @@
  },
  {
   "name": "Kingside Break",
-  "alias": [],
+  "alias": [
+   "Kingside Break.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -35422,6 +35473,20 @@
   ],
   "g": [
    "Simulator",
+   "Adventure"
+  ]
+ },
+ {
+  "name": "Kirby and the World Beyond",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Platform",
    "Adventure"
   ]
  },
@@ -35589,6 +35654,19 @@
   "g": [
    "Role-playing (RPG)",
    "Adventure"
+  ]
+ },
+ {
+  "name": "KnighTD",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy"
   ]
  },
  {
@@ -35849,22 +35927,6 @@
   ]
  },
  {
-  "name": "Kvlt",
-  "alias": [
-   "KVLT"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Shooter",
-   "Indie"
-  ]
- },
- {
   "name": "Ký Ức Di Sản",
   "alias": [],
   "pop": 0,
@@ -35936,6 +35998,13 @@
   "d": "2026-12-08",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Simulator",
+   "Strategy",
+   "Indie",
+   "Visual Novel"
   ]
  },
  {
@@ -36230,30 +36299,14 @@
   ]
  },
  {
-  "name": "Last Chance: Birth",
-  "alias": [
-   "Last Chance Birth.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Role-playing (RPG)",
-   "Strategy",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Last Escape",
   "alias": [],
   "pop": 0,
   "y": 2026,
-  "d": "2026-12-31"
+  "d": "2026-12-31",
+  "g": [
+   "Indie"
+  ]
  },
  {
   "name": "Last Gambit",
@@ -36269,6 +36322,22 @@
   "g": [
    "Strategy",
    "Indie"
+  ]
+ },
+ {
+  "name": "Last Haul",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Shooter",
+   "Hack and slash/Beat 'em up",
+   "Indie",
+   "Arcade"
   ]
  },
  {
@@ -36359,6 +36428,23 @@
   ]
  },
  {
+  "name": "Last Salaryman: Survival Idle RPG",
+  "alias": [
+   "末日上班族：放置生存RPG"
+  ],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-05",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Strategy",
+   "Indie"
+  ]
+ },
+ {
   "name": "Last Spin: Survive",
   "alias": [
    "LastSpinSurvive.exe"
@@ -36429,6 +36515,22 @@
   "g": [
    "Role-playing (RPG)",
    "Indie"
+  ]
+ },
+ {
+  "name": "Late Night Chats",
+  "alias": [
+   "LateNightChats.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-04",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie",
+   "Visual Novel"
   ]
  },
  {
@@ -36554,19 +36656,6 @@
   ]
  },
  {
-  "name": "Leap Galaxy",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie"
-  ]
- },
- {
   "name": "Leap of Legends",
   "alias": [
    "LeapofLegends.exe"
@@ -36579,7 +36668,8 @@
   ],
   "g": [
    "Platform",
-   "Indie"
+   "Indie",
+   "Arcade"
   ]
  },
  {
@@ -36764,6 +36854,21 @@
   ]
  },
  {
+  "name": "Let's Build Together",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-11",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
   "name": "Lets Bail",
   "alias": [
    "LetsBail.exe"
@@ -36901,6 +37006,12 @@
   "d": "2026-11-11",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Hack and slash/Beat 'em up",
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -37358,7 +37469,7 @@
   ],
   "pop": 0,
   "y": 2026,
-  "d": "2026-12-31",
+  "d": "2026-11-16",
   "p": [
    "pc"
   ],
@@ -37538,7 +37649,8 @@
  {
   "name": "Local Game Store Simulator",
   "alias": [
-   "LGS Simulator"
+   "LGS Simulator",
+   "LGSSimulator.exe"
   ],
   "pop": 0,
   "y": 2026,
@@ -39193,6 +39305,21 @@
   ]
  },
  {
+  "name": "Marble Souls",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Platform",
+   "Role-playing (RPG)",
+   "Indie"
+  ]
+ },
+ {
   "name": "Marbles: Tidy Up",
   "alias": [],
   "pop": 0,
@@ -39234,6 +39361,19 @@
   "g": [
    "Strategy",
    "Indie"
+  ]
+ },
+ {
+  "name": "Market Manager Simulator",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-11",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator"
   ]
  },
  {
@@ -39338,24 +39478,6 @@
    "Platform",
    "Adventure",
    "Indie"
-  ]
- },
- {
-  "name": "Marvel Cosmic Invasion: The Siege of Castle Doom",
-  "alias": [],
-  "pop": 1,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Fighting",
-   "Hack and slash/Beat 'em up",
-   "Adventure",
-   "Indie",
-   "Arcade"
   ]
  },
  {
@@ -39554,21 +39676,6 @@
   ]
  },
  {
-  "name": "Mayhem Brawler II: Best of Both Worlds",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Hack and slash/Beat 'em up",
-   "Indie"
-  ]
- },
- {
   "name": "Mayhem Duck",
   "alias": [
    "Mayhem_Duck_Simulator.exe",
@@ -39641,20 +39748,6 @@
   ],
   "g": [
    "Simulator",
-   "Indie"
-  ]
- },
- {
-  "name": "Meaningless Random Numbers",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy",
    "Indie"
   ]
  },
@@ -39735,21 +39828,6 @@
   ],
   "g": [
    "Shooter",
-   "Indie"
-  ]
- },
- {
-  "name": "Mecha Simultactics",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Strategy",
    "Indie"
   ]
  },
@@ -39865,6 +39943,22 @@
   ]
  },
  {
+  "name": "Megabait",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Platform",
+   "Puzzle",
+   "Indie",
+   "Arcade"
+  ]
+ },
+ {
   "name": "Megapain",
   "alias": [
    "MEGAPAIN"
@@ -39896,7 +39990,9 @@
  },
  {
   "name": "Meltdown Crew",
-  "alias": [],
+  "alias": [
+   "MeltdownCrew.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -40518,21 +40614,6 @@
   ]
  },
  {
-  "name": "Michael Test",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Micro RPG",
   "alias": [],
   "pop": 0,
@@ -40992,6 +41073,20 @@
   "g": [
    "Role-playing (RPG)",
    "Strategy",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Mini Market Tidy Up",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
    "Indie"
   ]
  },
@@ -41477,6 +41572,10 @@
   "d": "2026-11-22",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Indie",
+   "Visual Novel"
   ]
  },
  {
@@ -41737,24 +41836,6 @@
   ]
  },
  {
-  "name": "Moonbow Idle: Dark Fantasy Auto Battler",
-  "alias": [
-   "MoonbowIdle.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Simulator",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Moonbrella",
   "alias": [],
   "pop": 0,
@@ -41816,23 +41897,6 @@
   "g": [
    "Role-playing (RPG)",
    "Simulator",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Moonshire",
-  "alias": [
-   "MOONSHIRE"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
    "Adventure",
    "Indie"
   ]
@@ -41907,6 +41971,10 @@
   "d": "2026-12-09",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -42128,6 +42196,20 @@
   ]
  },
  {
+  "name": "Mountain Mover",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Indie"
+  ]
+ },
+ {
   "name": "Mourning Brew",
   "alias": [],
   "pop": 0,
@@ -42299,24 +42381,6 @@
   ]
  },
  {
-  "name": "Mucked",
-  "alias": [
-   "Mucked Poker",
-   "MUCKED",
-   "RIGGED",
-   "Rigged Poker"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "console"
-  ],
-  "g": [
-   "Card & Board Game"
-  ]
- },
- {
   "name": "Mug Shot!",
   "alias": [
    "Mug Shot! Coffee Deckbuilder"
@@ -42462,19 +42526,6 @@
   "pop": 0,
   "y": 2026,
   "d": "2026-11-26",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie"
-  ]
- },
- {
-  "name": "Music Power Up",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
   "p": [
    "pc"
   ],
@@ -42843,6 +42894,7 @@
    "pc"
   ],
   "g": [
+   "Platform",
    "Adventure",
    "Indie"
   ]
@@ -43089,6 +43141,22 @@
   "g": [
    "Indie",
    "Arcade"
+  ]
+ },
+ {
+  "name": "NAND²",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Puzzle",
+   "Simulator",
+   "Strategy",
+   "Indie"
   ]
  },
  {
@@ -43769,6 +43837,9 @@
   "d": "2026-11-17",
   "p": [
    "console"
+  ],
+  "g": [
+   "Sport"
   ]
  },
  {
@@ -43870,22 +43941,8 @@
    "Puzzle",
    "Simulator",
    "Indie"
-  ]
- },
- {
-  "name": "Never's End",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
   ],
-  "g": [
-   "Role-playing (RPG)",
-   "Strategy"
-  ]
+  "keep": 1
  },
  {
   "name": "Neverending Check-in: The Hotel Stories",
@@ -43893,24 +43950,6 @@
   "pop": 0,
   "y": 2026,
   "d": "2026-12-01",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Simulator",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Neverlooted Dungeon",
-  "alias": [
-   "Almost Epic Adventures: Neverlooted Dungeon"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
   "p": [
    "pc"
   ],
@@ -43982,6 +44021,23 @@
   ]
  },
  {
+  "name": "Next: The Portopia Serial Murder Case",
+  "alias": [
+   "Zoku Portopia Renzoku Satsujin Jiken: Boukyaku no Maisou"
+  ],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Adventure",
+   "Visual Novel"
+  ]
+ },
+ {
   "name": "Nexus: Eternal Ruin",
   "alias": [],
   "pop": 0,
@@ -44006,6 +44062,20 @@
   "g": [
    "Strategy",
    "Adventure",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Người ở lại ngày Tết",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-31",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
    "Indie"
   ]
  },
@@ -44039,21 +44109,6 @@
   ],
   "g": [
    "Strategy",
-   "Indie"
-  ]
- },
- {
-  "name": "Nick vs. the Brick of Ick from space",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy",
-   "Tactical",
    "Indie"
   ]
  },
@@ -44236,7 +44291,9 @@
  },
  {
   "name": "Night of the Living Toys",
-  "alias": [],
+  "alias": [
+   "Night of the Living Toys.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -44325,6 +44382,21 @@
    "Strategy",
    "Indie",
    "Card & Board Game"
+  ]
+ },
+ {
+  "name": "Nightveld",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Shooter",
+   "Indie",
+   "Arcade"
   ]
  },
  {
@@ -44499,6 +44571,16 @@
   ]
  },
  {
+  "name": "No Clean Start",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ]
+ },
+ {
   "name": "No Elevator",
   "alias": [],
   "pop": 0,
@@ -44574,20 +44656,6 @@
   "g": [
    "Shooter",
    "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "No More Ground",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Platform",
    "Indie"
   ]
  },
@@ -44961,7 +45029,9 @@
  },
  {
   "name": "Not My Dad",
-  "alias": [],
+  "alias": [
+   "Dady.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -45067,20 +45137,6 @@
    "Point-and-click",
    "Puzzle",
    "Role-playing (RPG)",
-   "Indie"
-  ]
- },
- {
-  "name": "Nowhere Manor",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
    "Indie"
   ]
  },
@@ -45394,6 +45450,16 @@
   ]
  },
  {
+  "name": "Odd Rock Out",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ]
+ },
+ {
   "name": "Oddinary Farm",
   "alias": [],
   "pop": 0,
@@ -45594,16 +45660,16 @@
   ]
  },
  {
-  "name": "Oh Puck!",
+  "name": "Oh No, Meteor!",
   "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
+  "y": 2027,
+  "d": "2027-03-02",
   "p": [
    "pc"
   ],
   "g": [
-   "Sport",
+   "Adventure",
    "Indie"
   ]
  },
@@ -45733,6 +45799,20 @@
   ]
  },
  {
+  "name": "OmniMart Tycoon",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy"
+  ]
+ },
+ {
   "name": "On Donuts and Holes",
   "alias": [],
   "pop": 0,
@@ -45831,7 +45911,9 @@
  },
  {
   "name": "One Billion Ducks",
-  "alias": [],
+  "alias": [
+   "one_billion_ducks.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-11",
@@ -45916,21 +45998,6 @@
   ],
   "g": [
    "Indie"
-  ]
- },
- {
-  "name": "One More Adventure",
-  "alias": [
-   "OneMoreAdventure.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)"
   ]
  },
  {
@@ -46311,22 +46378,6 @@
   ]
  },
  {
-  "name": "Oort Protocol: Perihelion",
-  "alias": [
-   "PERIHELION.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Simulator"
-  ]
- },
- {
   "name": "OpSec Simulator",
   "alias": [
    "OpSec Simulator.exe"
@@ -46461,6 +46512,20 @@
   "g": [
    "Simulator",
    "Adventure"
+  ]
+ },
+ {
+  "name": "Orbit to Riches",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy",
+   "Indie"
   ]
  },
  {
@@ -47258,6 +47323,21 @@
   ]
  },
  {
+  "name": "Paladin HC",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-05",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy",
+   "Indie"
+  ]
+ },
+ {
   "name": "Palehollow Hospital",
   "alias": [],
   "pop": 0,
@@ -47353,7 +47433,9 @@
  },
  {
   "name": "Panzer Planet",
-  "alias": [],
+  "alias": [
+   "PanzerPlanetV1.0.8.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -47377,21 +47459,6 @@
   "g": [
    "Simulator",
    "Strategy"
-  ]
- },
- {
-  "name": "Papa Needs a Headshot",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Shooter",
-   "Indie"
   ]
  },
  {
@@ -47446,7 +47513,8 @@
   "name": "Paperworks",
   "alias": [
    "PAPERWORKS: Paper Shredder Inc.",
-   "PAPERWORKS"
+   "PAPERWORKS",
+   "PAPERWORKS.exe"
   ],
   "pop": 0,
   "y": 2026,
@@ -47466,6 +47534,12 @@
   "d": "2027-02-01",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Racing",
+   "Strategy",
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -47540,7 +47614,9 @@
  },
  {
   "name": "Parasite Core",
-  "alias": [],
+  "alias": [
+   "Parasite Core.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -47569,20 +47645,20 @@
   ]
  },
  {
-  "name": "Parley",
+  "name": "Parralysis",
   "alias": [
-   "PARLEY",
-   "PARLEY.exe"
+   "Parralysis.exe",
+   "PARRALYSIS"
   ],
   "pop": 0,
   "y": 2026,
-  "d": "2026-11-10",
+  "d": "2026-12-10",
   "p": [
    "pc"
   ],
   "g": [
-   "Real Time Strategy (RTS)",
-   "Strategy",
+   "Point-and-click",
+   "Simulator",
    "Indie"
   ]
  },
@@ -47652,6 +47728,9 @@
   "d": "2026-12-31",
   "p": [
    "console"
+  ],
+  "g": [
+   "Indie"
   ]
  },
  {
@@ -47705,6 +47784,26 @@
   ]
  },
  {
+  "name": "Path of Exile 2",
+  "alias": [
+   "Path of Exile II",
+   "PoE2",
+   "PathOfExileSteam.exe"
+  ],
+  "pop": 231,
+  "y": 2026,
+  "d": "2026-12-11",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Hack and slash/Beat 'em up",
+   "Adventure"
+  ]
+ },
+ {
   "name": "Path of Exile: Covens of Umbra",
   "alias": [],
   "pop": 0,
@@ -47742,22 +47841,6 @@
   "d": "2026-11-20",
   "p": [
    "pc"
-  ]
- },
- {
-  "name": "Patience Balls",
-  "alias": [
-   "Patience Balls.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Indie"
   ]
  },
  {
@@ -47956,23 +48039,6 @@
   ]
  },
  {
-  "name": "Peace Dice",
-  "alias": [
-   "PeaceDice.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Peaceward Chronicles",
   "alias": [
    "Peaceward Chronicles.exe",
@@ -48090,22 +48156,6 @@
    "Strategy",
    "Arcade",
    "Card & Board Game"
-  ]
- },
- {
-  "name": "Pelican Post",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Point-and-click",
-   "Simulator",
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -48268,6 +48318,16 @@
   ]
  },
  {
+  "name": "Pest Control VR",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-02-01",
+  "p": [
+   "console"
+  ]
+ },
+ {
   "name": "Pest Protocol",
   "alias": [],
   "pop": 0,
@@ -48328,7 +48388,9 @@
  },
  {
   "name": "Petri Party",
-  "alias": [],
+  "alias": [
+   "Petri Party.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -48340,20 +48402,6 @@
    "Adventure",
    "Indie",
    "Arcade"
-  ]
- },
- {
-  "name": "Petrichor",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Adventure"
   ]
  },
  {
@@ -48552,6 +48600,22 @@
   ]
  },
  {
+  "name": "Picatso",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Platform",
+   "Strategy",
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
   "name": "Pick a Boo",
   "alias": [
    "PICK A BOO",
@@ -48702,19 +48766,6 @@
   ]
  },
  {
-  "name": "Piggy Monte",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie"
-  ]
- },
- {
   "name": "Pikmin 4: Nintendo Switch 2 Edition + Dandori Academy",
   "alias": [],
   "pop": 1,
@@ -48859,6 +48910,19 @@
   ]
  },
  {
+  "name": "Pink Panther: Diamond Heist",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Adventure"
+  ]
+ },
+ {
   "name": "Pinpoint Panic",
   "alias": [],
   "pop": 0,
@@ -48994,6 +49058,11 @@
   "d": "2027-01-12",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Strategy",
+   "Indie"
   ]
  },
  {
@@ -49546,6 +49615,21 @@
   ]
  },
  {
+  "name": "Poker Kaleido",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Puzzle",
+   "Strategy",
+   "Indie"
+  ]
+ },
+ {
   "name": "Poko: Tilt & Roll!",
   "alias": [],
   "pop": 0,
@@ -49588,6 +49672,16 @@
   ],
   "g": [
    "Simulator"
+  ]
+ },
+ {
+  "name": "PokéDungeon",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-10",
+  "p": [
+   "console"
   ]
  },
  {
@@ -49636,6 +49730,25 @@
   "d": "2026-12-09",
   "p": [
    "console"
+  ]
+ },
+ {
+  "name": "Pokémon Void",
+  "alias": [
+   "Pokemon Void",
+   "PKMN Void"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-28",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Turn-based strategy (TBS)",
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -50121,21 +50234,6 @@
   ]
  },
  {
-  "name": "Potion-making: Path of the Alchemist",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy",
-   "Indie",
-   "Card & Board Game"
-  ]
- },
- {
   "name": "Potions Galore",
   "alias": [],
   "pop": 0,
@@ -50164,22 +50262,6 @@
   "g": [
    "Simulator",
    "Indie"
-  ]
- },
- {
-  "name": "Powder Park",
-  "alias": [
-   "PowderPark.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Sport"
   ]
  },
  {
@@ -50224,23 +50306,6 @@
   "g": [
    "Simulator",
    "Indie"
-  ]
- },
- {
-  "name": "Pray Your God!",
-  "alias": [
-   "Pray Your God",
-   "pray-your-god.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie",
-   "Arcade"
   ]
  },
  {
@@ -50501,24 +50566,6 @@
   ]
  },
  {
-  "name": "Procession Engine",
-  "alias": [
-   "Procession Engine.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Real Time Strategy (RTS)",
-   "Strategy",
-   "Indie",
-   "Card & Board Game"
-  ]
- },
- {
   "name": "Professor Layton and the New World of Steam",
   "alias": [
    "LaytonGame.exe",
@@ -50554,7 +50601,9 @@
  },
  {
   "name": "Project Angels 2",
-  "alias": [],
+  "alias": [
+   "Project Angels 2.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -50594,22 +50643,6 @@
   "g": [
    "Puzzle",
    "Adventure"
-  ]
- },
- {
-  "name": "Project Hole",
-  "alias": [
-   "Project Hole.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -50720,23 +50753,6 @@
   ]
  },
  {
-  "name": "Project: Autumn",
-  "alias": [
-   "projectautumn.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Project: Home!",
   "alias": [],
   "pop": 0,
@@ -50803,21 +50819,6 @@
   "g": [
    "Simulator",
    "Strategy"
-  ]
- },
- {
-  "name": "Protocell",
-  "alias": [
-   "Protocell.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie"
   ]
  },
  {
@@ -50919,21 +50920,6 @@
    "Visual Novel"
   ],
   "keep": 1
- },
- {
-  "name": "Psychotic Bathtub",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Point-and-click",
-   "Indie",
-   "Visual Novel"
-  ]
  },
  {
   "name": "Psychotic Descent",
@@ -51245,12 +51231,13 @@
   ],
   "pop": 0,
   "y": 2026,
-  "d": "2026-12-02",
+  "d": "2026-12-09",
   "p": [
    "pc"
   ],
   "g": [
-   "Simulator"
+   "Simulator",
+   "Indie"
   ]
  },
  {
@@ -51547,6 +51534,23 @@
   ]
  },
  {
+  "name": "Quickdrive",
+  "alias": [
+   "Quickdrive.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Racing",
+   "Indie",
+   "Arcade"
+  ]
+ },
+ {
   "name": "Quiet",
   "alias": [
    "QUIET"
@@ -51770,7 +51774,8 @@
    "Strategy",
    "Indie",
    "Arcade"
-  ]
+  ],
+  "keep": 1
  },
  {
   "name": "Race on Stream!",
@@ -51865,6 +51870,9 @@
   "d": "2026-12-09",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Adventure"
   ]
  },
  {
@@ -51921,6 +51929,21 @@
   "g": [
    "Role-playing (RPG)",
    "Adventure"
+  ]
+ },
+ {
+  "name": "Raid Haven",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Strategy",
+   "Indie"
   ]
  },
  {
@@ -51982,7 +52005,9 @@
  },
  {
   "name": "Railway End",
-  "alias": [],
+  "alias": [
+   "Railway End.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -52078,24 +52103,6 @@
    "Strategy",
    "Tactical",
    "Indie"
-  ]
- },
- {
-  "name": "Rally Shift",
-  "alias": [
-   "RallyShift.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Racing",
-   "Simulator",
-   "Sport",
-   "Adventure"
   ]
  },
  {
@@ -52534,23 +52541,6 @@
   ]
  },
  {
-  "name": "Rebirth TD",
-  "alias": [
-   "Rebirth.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Real Time Strategy (RTS)",
-   "Strategy",
-   "Indie"
-  ]
- },
- {
   "name": "Rebirth of Arcadia",
   "alias": [],
   "pop": 0,
@@ -52610,6 +52600,22 @@
   ],
   "g": [
    "Visual Novel"
+  ]
+ },
+ {
+  "name": "Recovered Occurrence",
+  "alias": [
+   "RecoveredOccurrence.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -52708,6 +52714,22 @@
   ]
  },
  {
+  "name": "Red Life",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-11",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Racing",
+   "Simulator",
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
   "name": "Red Moon Kingdom",
   "alias": [],
   "pop": 0,
@@ -52739,7 +52761,9 @@
  },
  {
   "name": "Red Rising",
-  "alias": [],
+  "alias": [
+   "Red Rising.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -52792,16 +52816,6 @@
   ],
   "g": [
    "Shooter"
-  ]
- },
- {
-  "name": "Redressement",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-09",
-  "p": [
-   "pc"
   ]
  },
  {
@@ -53018,22 +53032,6 @@
   ]
  },
  {
-  "name": "Relocat",
-  "alias": [
-   "Relocat.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Remnants of R'lyeh",
   "alias": [],
   "pop": 0,
@@ -53110,23 +53108,6 @@
   "g": [
    "Role-playing (RPG)",
    "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Rense",
-  "alias": [
-   "RENSE.exe",
-   "RENSE"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Shooter",
    "Indie"
   ]
  },
@@ -53648,6 +53629,21 @@
   ]
  },
  {
+  "name": "Ricochet Rocket",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-20",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Shooter",
+   "Indie",
+   "Arcade"
+  ]
+ },
+ {
   "name": "Ricochord",
   "alias": [],
   "pop": 0,
@@ -53858,7 +53854,9 @@
  },
  {
   "name": "Rite of the Dealer",
-  "alias": [],
+  "alias": [
+   "Paccarat.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-31",
@@ -54349,6 +54347,22 @@
   ]
  },
  {
+  "name": "Roll N' Rage",
+  "alias": [
+   "RollNRage.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-07",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
   "name": "Roll for Order: Sort Every Set!",
   "alias": [
    "Roll for Order.exe"
@@ -54395,6 +54409,35 @@
   ]
  },
  {
+  "name": "Rollamon",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-04",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy",
+   "Turn-based strategy (TBS)",
+   "Indie",
+   "Card & Board Game"
+  ]
+ },
+ {
+  "name": "Rollercoaster VR Universe 2",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-14",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator"
+  ]
+ },
+ {
   "name": "Rolls and Dungeons",
   "alias": [
    "Debts and Dungeons"
@@ -54434,6 +54477,16 @@
   "d": "2027-02-13",
   "p": [
    "pc",
+   "console"
+  ]
+ },
+ {
+  "name": "Ronin 1999",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-01",
+  "p": [
    "console"
   ]
  },
@@ -54502,19 +54555,6 @@
   ]
  },
  {
-  "name": "Rootbound",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure"
-  ]
- },
- {
   "name": "Rose Guns Days: Season 3",
   "alias": [],
   "pop": 0,
@@ -54527,6 +54567,19 @@
    "Adventure",
    "Indie",
    "Visual Novel"
+  ]
+ },
+ {
+  "name": "Roselight",
+  "alias": [
+   "Shapes: Roselight - Ring Break"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-16",
+  "g": [
+   "Puzzle",
+   "Arcade"
   ]
  },
  {
@@ -54683,24 +54736,15 @@
   ]
  },
  {
-  "name": "Rude Supermarket Simulator",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator"
-  ]
- },
- {
   "name": "Rudefox Master Jump",
   "alias": [],
   "pop": 0,
   "y": 2026,
-  "d": "2026-12-31"
+  "d": "2026-12-31",
+  "g": [
+   "Platform",
+   "Indie"
+  ]
  },
  {
   "name": "Rudravati: Curse of Bhankilla",
@@ -54747,20 +54791,6 @@
    "Real Time Strategy (RTS)",
    "Simulator",
    "Strategy"
-  ]
- },
- {
-  "name": "Rulebound",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Indie"
   ]
  },
  {
@@ -54958,7 +54988,9 @@
  },
  {
   "name": "Runz",
-  "alias": [],
+  "alias": [
+   "runz.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -55210,23 +55242,6 @@
    "Tactical",
    "Adventure",
    "Indie"
-  ]
- },
- {
-  "name": "SableSyn Protocol",
-  "alias": [
-   "Game.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Strategy",
-   "Visual Novel"
   ]
  },
  {
@@ -55666,22 +55681,6 @@
   "g": [
    "Puzzle",
    "Simulator"
-  ]
- },
- {
-  "name": "Santa's Workshop: Tidy Up Christmas",
-  "alias": [
-   "TidyUpSantasWorkshop.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Indie"
   ]
  },
  {
@@ -56358,6 +56357,23 @@
   ]
  },
  {
+  "name": "Seasons Turning",
+  "alias": [
+   "Turning"
+  ],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Simulator",
+   "Indie"
+  ]
+ },
+ {
   "name": "Seasons of Books and Keys",
   "alias": [],
   "pop": 0,
@@ -56466,21 +56482,6 @@
   "g": [
    "Puzzle",
    "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Sectron",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy",
-   "Turn-based strategy (TBS)",
    "Indie"
   ]
  },
@@ -56687,6 +56688,21 @@
   ]
  },
  {
+  "name": "SetPoint Volleyball",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-03",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Sport",
+   "Indie",
+   "Arcade"
+  ]
+ },
+ {
   "name": "Seven Days: Strange Locked-Room Life",
   "alias": [
    "Game.exe"
@@ -56719,6 +56735,23 @@
   "g": [
    "Simulator",
    "Visual Novel"
+  ]
+ },
+ {
+  "name": "Seven Nights Ghost 2",
+  "alias": [
+   "Project_March.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -57166,6 +57199,19 @@
   ]
  },
  {
+  "name": "Shin-chan: Me and the Professor on Summer Vacation - The Endless Seven-Day Journey and Shin-chan: Shiro and the Coal Town Double Pack",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Adventure"
+  ]
+ },
+ {
   "name": "Shinovi Nexus: Senran Kagura",
   "alias": [
    "Shinobi NEXUS: Senran Kagura",
@@ -57452,24 +57498,6 @@
   "g": [
    "Simulator",
    "Indie"
-  ]
- },
- {
-  "name": "Shrek 2 Remastered",
-  "alias": [
-   "Shrek.exe",
-   "DreamWorks Shrek 2 Remastered"
-  ],
-  "pop": 2,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Platform",
-   "Adventure"
   ]
  },
  {
@@ -57764,6 +57792,21 @@
   ],
   "g": [
    "Adventure",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Silicon Life: From Bedroom to Billion",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy",
    "Indie"
   ]
  },
@@ -58215,20 +58258,6 @@
   ]
  },
  {
-  "name": "Skyblivion",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Adventure"
-  ]
- },
- {
   "name": "Skyclimbers",
   "alias": [
    "Sky Climbers",
@@ -58291,20 +58320,6 @@
   ],
   "g": [
    "Adventure"
-  ]
- },
- {
-  "name": "Slain 2: The Beast Within",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Hack and slash/Beat 'em up"
   ]
  },
  {
@@ -59143,6 +59158,20 @@
   ]
  },
  {
+  "name": "Solar Arena",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Shooter",
+   "Indie"
+  ]
+ },
+ {
   "name": "Solaria",
   "alias": [],
   "pop": 0,
@@ -59179,6 +59208,11 @@
   "d": "2026-12-07",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Puzzle",
+   "Indie",
+   "Card & Board Game"
   ]
  },
  {
@@ -60204,22 +60238,6 @@
   ]
  },
  {
-  "name": "Speed King",
-  "alias": [
-   "speed_king.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Racing",
-   "Indie"
-  ]
- },
- {
   "name": "Speff",
   "alias": [
    "Speff.exe"
@@ -60569,7 +60587,9 @@
  },
  {
   "name": "Spray to Grail",
-  "alias": [],
+  "alias": [
+   "SneakerPaint.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -60579,6 +60599,16 @@
   "g": [
    "Simulator",
    "Indie"
+  ]
+ },
+ {
+  "name": "Spray's Playhouse",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-05",
+  "g": [
+   "Puzzle"
   ]
  },
  {
@@ -60710,6 +60740,10 @@
   "d": "2027-01-12",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -60743,7 +60777,8 @@
   ],
   "g": [
    "Puzzle"
-  ]
+  ],
+  "keep": 1
  },
  {
   "name": "StackOn",
@@ -60918,6 +60953,102 @@
   ]
  },
  {
+  "name": "Star Wars: Galactic Racer - M-336 Carmine Landspeeder",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-07",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Racing",
+   "Sport",
+   "Adventure"
+  ]
+ },
+ {
+  "name": "Star Wars: Galactic Racer - M-337 Warrior Speeder Bike",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-07",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Racing",
+   "Sport",
+   "Adventure"
+  ]
+ },
+ {
+  "name": "Star Wars: Galactic Racer - M-338 Tempest Skim Speeder",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-07",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Racing",
+   "Sport",
+   "Adventure"
+  ]
+ },
+ {
+  "name": "Star Wars: Galactic Racer - M-68 Landspeeder 'Icon Vehicle'",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-07",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Racing",
+   "Sport",
+   "Adventure"
+  ]
+ },
+ {
+  "name": "Star Wars: Galactic Racer - Speed Legends Vehicle Pack",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-07",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Racing",
+   "Sport",
+   "Adventure"
+  ]
+ },
+ {
+  "name": "Star Wars: Galactic Racer - The Mandalorian Speeder Pack",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-07",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Racing",
+   "Sport",
+   "Adventure"
+  ]
+ },
+ {
   "name": "Star Wrath",
   "alias": [],
   "pop": 0,
@@ -61075,21 +61206,6 @@
    "Role-playing (RPG)",
    "Strategy",
    "Adventure",
-   "Indie",
-   "Arcade"
-  ]
- },
- {
-  "name": "Starlight Cove",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
    "Indie",
    "Arcade"
   ]
@@ -61735,6 +61851,19 @@
   ]
  },
  {
+  "name": "StoneSpace",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-11",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie"
+  ]
+ },
+ {
   "name": "Stop The F",
   "alias": [],
   "pop": 0,
@@ -61960,6 +62089,17 @@
   ]
  },
  {
+  "name": "Street Fighter 6: Year 4 - Tifa",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-26",
+  "p": [
+   "pc",
+   "console"
+  ]
+ },
+ {
   "name": "Street League Football",
   "alias": [
    "StreetLeagueFootball.exe"
@@ -61992,6 +62132,19 @@
    "Strategy",
    "Indie",
    "Card & Board Game"
+  ]
+ },
+ {
+  "name": "Street Witch",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Adventure"
   ]
  },
  {
@@ -62036,6 +62189,7 @@
   ],
   "g": [
    "Simulator",
+   "Strategy",
    "Indie"
   ]
  },
@@ -62069,21 +62223,6 @@
    "Shooter",
    "Indie",
    "Arcade"
-  ]
- },
- {
-  "name": "Sublustrum",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -62915,6 +63054,20 @@
   ]
  },
  {
+  "name": "Sussy NPC",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy",
+   "Indie"
+  ]
+ },
+ {
   "name": "Suzerain Stories: The Neutral Lens",
   "alias": [
    "The Neutral Lens"
@@ -62935,19 +63088,16 @@
   ]
  },
  {
-  "name": "Swarmed",
-  "alias": [
-   "SWARMED",
-   "SWARMED.exe"
-  ],
+  "name": "Swarmwake",
+  "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
+  "y": 2027,
+  "d": "2027-01-01",
   "p": [
-   "pc"
+   "console"
   ],
   "g": [
-   "Indie"
+   "Shooter"
   ]
  },
  {
@@ -62994,6 +63144,20 @@
   ]
  },
  {
+  "name": "Sweet Roll Matching Simulator",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-19",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Indie"
+  ]
+ },
+ {
   "name": "SweetCanvas",
   "alias": [],
   "pop": 0,
@@ -63025,7 +63189,9 @@
  },
  {
   "name": "Sweetie's Motel",
-  "alias": [],
+  "alias": [
+   "SweetiesMotel.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-09",
@@ -63177,22 +63343,6 @@
    "Music",
    "Indie",
    "Visual Novel"
-  ]
- },
- {
-  "name": "Syncline",
-  "alias": [
-   "Syncline.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
-   "Indie"
   ]
  },
  {
@@ -63357,23 +63507,6 @@
   ]
  },
  {
-  "name": "Table Game World CCFolia",
-  "alias": [
-   "Table Game World CCFOLIA",
-   "テーブルゲームワールド CCFOLIA"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "jp": "テーブルゲームワールド CCFOLIA",
-  "p": [
-   "console"
-  ],
-  "g": [
-   "Card & Board Game"
-  ]
- },
- {
   "name": "Table for None",
   "alias": [],
   "pop": 0,
@@ -63402,21 +63535,6 @@
   ],
   "g": [
    "Strategy",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Tails of Fate",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
    "Adventure",
    "Indie"
   ]
@@ -63535,24 +63653,6 @@
   ]
  },
  {
-  "name": "Tako no Himitsu: Ocean of Secrets",
-  "alias": [
-   "Himitsu Project"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Platform",
-   "Role-playing (RPG)",
-   "Indie"
-  ]
- },
- {
   "name": "Talaka",
   "alias": [],
   "pop": 0,
@@ -63580,6 +63680,22 @@
    "pc"
   ],
   "g": [
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Tales of Eldoria",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-05",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Strategy",
    "Adventure",
    "Indie"
   ]
@@ -63905,18 +64021,16 @@
   ]
  },
  {
-  "name": "TaskFall",
-  "alias": [
-   "TaskFall.exe"
-  ],
+  "name": "Tasty Treats Tycoon",
+  "alias": [],
   "pop": 0,
   "y": 2026,
-  "d": "2026-11-10",
+  "d": "2026-12-03",
   "p": [
    "pc"
   ],
   "g": [
-   "Adventure",
+   "Simulator",
    "Indie"
   ]
  },
@@ -64081,7 +64195,9 @@
  },
  {
   "name": "Tech Store Simulator",
-  "alias": [],
+  "alias": [
+   "TechStoreSimulator.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-11-12",
@@ -64570,7 +64686,9 @@
  },
  {
   "name": "That Damn Grass",
-  "alias": [],
+  "alias": [
+   "That Damn Grass.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -64585,7 +64703,9 @@
  },
  {
   "name": "That Mountain Needs to Fall",
-  "alias": [],
+  "alias": [
+   "thatmountainntf.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -64672,24 +64792,6 @@
   ]
  },
  {
-  "name": "The Adventures of Tango Rio",
-  "alias": [
-   "TangoRio.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Point-and-click",
-   "Puzzle",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "The American Dream of Gunther Aims",
   "alias": [],
   "pop": 0,
@@ -64725,23 +64827,6 @@
   "d": "2026-12-01",
   "p": [
    "console"
-  ]
- },
- {
-  "name": "The Ashen Oz",
-  "alias": [
-   "The Ashen OZ"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Platform",
-   "Indie"
   ]
  },
  {
@@ -64855,22 +64940,6 @@
   ]
  },
  {
-  "name": "The Bornless",
-  "alias": [
-   "Bornless"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Shooter",
-   "Adventure"
-  ]
- },
- {
   "name": "The Brave Few",
   "alias": [
    "The Few: WWII",
@@ -64931,22 +65000,6 @@
    "pc"
   ],
   "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "The Cabbage Effect",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Shooter",
    "Adventure",
    "Indie"
   ]
@@ -65096,6 +65149,21 @@
    "Indie",
    "Arcade",
    "Visual Novel"
+  ]
+ },
+ {
+  "name": "The Concrete Sutra #1",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -65344,6 +65412,21 @@
   ],
   "g": [
    "Puzzle",
+   "Indie"
+  ]
+ },
+ {
+  "name": "The Dream of the Limbo",
+  "alias": [
+   "夢遊邊境"
+  ],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
    "Indie"
   ]
  },
@@ -65724,6 +65807,19 @@
   ]
  },
  {
+  "name": "The Granny Detective Society",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-03",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie"
+  ]
+ },
+ {
   "name": "The Great 48",
   "alias": [],
   "pop": 0,
@@ -65766,26 +65862,6 @@
   "g": [
    "Simulator",
    "Strategy"
-  ]
- },
- {
-  "name": "The Guestbook of the Otherworld",
-  "alias": [
-   "异界宿帐",
-   "Ikai no Shukuchou",
-   "Guestbook.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Adventure",
-   "Indie",
-   "Visual Novel"
   ]
  },
  {
@@ -65895,20 +65971,6 @@
   ]
  },
  {
-  "name": "The Hollowing",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Indie"
-  ]
- },
- {
   "name": "The House Always Wins",
   "alias": [
    "The House Always Wins.exe"
@@ -66011,19 +66073,16 @@
   ]
  },
  {
-  "name": "The Infectious Madness of Doctor Dekker 2",
+  "name": "The Infinite Shift: Backrooms",
   "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
+  "y": 2027,
+  "d": "2027-03-01",
   "p": [
-   "pc",
-   "console"
+   "pc"
   ],
   "g": [
-   "Simulator",
-   "Adventure",
-   "Visual Novel"
+   "Adventure"
   ]
  },
  {
@@ -66339,20 +66398,6 @@
   ]
  },
  {
-  "name": "The Last Zeppelin",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Shooter",
-   "Arcade"
-  ]
- },
- {
   "name": "The Legend of Celia",
   "alias": [],
   "pop": 0,
@@ -66497,6 +66542,20 @@
   ],
   "g": [
    "Indie"
+  ]
+ },
+ {
+  "name": "The Lost City of Kane",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy"
   ]
  },
  {
@@ -67131,6 +67190,20 @@
   ]
  },
  {
+  "name": "The Retired Mage's Apprentice: Tidy Up the Magic Tower",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Indie"
+  ]
+ },
+ {
   "name": "The Retrospection of Tomorrow",
   "alias": [
    "TROT.exe"
@@ -67225,23 +67298,6 @@
    "Strategy",
    "Indie",
    "Card & Board Game"
-  ]
- },
- {
-  "name": "The Sea Is Our Stage",
-  "alias": [
-   "SeaStage.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie",
-   "Visual Novel"
   ]
  },
  {
@@ -67847,21 +67903,6 @@
   ]
  },
  {
-  "name": "The Yard: Escape from Prison",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Theatre of War: Rearmed",
   "alias": [
    "Launch.exe"
@@ -67900,6 +67941,10 @@
   "d": "2026-12-04",
   "p": [
    "console"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy"
   ]
  },
  {
@@ -68084,21 +68129,6 @@
   ]
  },
  {
-  "name": "Thieves and Gold",
-  "alias": [
-   "Thieves & Gold.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Indie"
-  ]
- },
- {
   "name": "Third Bloc",
   "alias": [],
   "pop": 0,
@@ -68167,6 +68197,11 @@
   "d": "2026-12-18",
   "p": [
    "console"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -68242,6 +68277,21 @@
    "Role-playing (RPG)",
    "Strategy",
    "Card & Board Game"
+  ]
+ },
+ {
+  "name": "Throw Weight",
+  "alias": [
+   "Throw Weight: Fleet Doctrine"
+  ],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy"
   ]
  },
  {
@@ -68919,6 +68969,7 @@
  {
   "name": "Tiny Fortress",
   "alias": [
+   "Tiny Fortress.exe",
    "Tiny Towers"
   ],
   "pop": 0,
@@ -69440,22 +69491,6 @@
   ]
  },
  {
-  "name": "Too Hot to Hold",
-  "alias": [
-   "TooHotToHold.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Too Many Clankers",
   "alias": [
    "TOO MANY CLANKERS",
@@ -69572,27 +69607,10 @@
   ]
  },
  {
-  "name": "Torawase: The Girl in the Mirror",
-  "alias": [
-   "TORAWASE ～被囚禁的偽妃夢寐以求的幸福～",
-   "TORAWASE ～被囚禁的伪妃梦寐以求的幸福～",
-   "TORAWASE: The Girl in the Mirror",
-   "TO･RA･WA･SE ～囚われの偽妃が夢みる初夜～"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "jp": "TO･RA･WA･SE ～囚われの偽妃が夢みる初夜～",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Visual Novel"
-  ]
- },
- {
   "name": "Torii: Beyond the Gates",
-  "alias": [],
+  "alias": [
+   "Torii.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -69770,20 +69788,6 @@
   ]
  },
  {
-  "name": "Tower of Tears",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Towerlings",
   "alias": [],
   "pop": 0,
@@ -69794,22 +69798,6 @@
   ],
   "g": [
    "Simulator",
-   "Strategy",
-   "Indie"
-  ]
- },
- {
-  "name": "Towers of Babble",
-  "alias": [
-   "TowersOfBabble.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
    "Strategy",
    "Indie"
   ]
@@ -69846,24 +69834,6 @@
    "Strategy",
    "Turn-based strategy (TBS)",
    "Card & Board Game"
-  ]
- },
- {
-  "name": "Townseek",
-  "alias": [
-   "Townseek (Jam Version)"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Adventure",
-   "Indie",
-   "Arcade"
   ]
  },
  {
@@ -69924,21 +69894,6 @@
   "g": [
    "Puzzle",
    "Simulator"
-  ]
- },
- {
-  "name": "Toymaker: Threads of Joy",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Indie",
-   "Visual Novel"
   ]
  },
  {
@@ -70098,6 +70053,48 @@
    "Simulator",
    "Strategy",
    "Indie"
+  ]
+ },
+ {
+  "name": "Train Sim World 7: Cargo Line Vol. 7 - Vans",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-10",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Simulator"
+  ]
+ },
+ {
+  "name": "Train Sim World 7: Cargo Line Vol. 8 - Taschenwagen",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-26",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Simulator"
+  ]
+ },
+ {
+  "name": "Train Sim World 7: Neckartalbahn: Heidelberg - Neckarelz Route Add-On",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Simulator"
   ]
  },
  {
@@ -70296,6 +70293,22 @@
   ],
   "g": [
    "Adventure"
+  ]
+ },
+ {
+  "name": "Treasury of Lies",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-15",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy",
+   "Turn-based strategy (TBS)",
+   "Indie"
   ]
  },
  {
@@ -70508,6 +70521,23 @@
   ],
   "g": [
    "Music",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Trine 6: Together in Time",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Platform",
+   "Puzzle",
+   "Adventure",
    "Indie"
   ]
  },
@@ -70747,25 +70777,6 @@
    "Adventure",
    "Indie",
    "Visual Novel"
-  ]
- },
- {
-  "name": "Tsurugihime",
-  "alias": [
-   "TSURUGIHIME",
-   "神剑少女战记",
-   "Tsurugi hime"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Hack and slash/Beat 'em up",
-   "Indie"
   ]
  },
  {
@@ -71083,6 +71094,24 @@
   ],
   "g": [
    "Role-playing (RPG)"
+  ]
+ },
+ {
+  "name": "Ultakia",
+  "alias": [
+   "Entrotria",
+   "Entrorxia"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-18",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy",
+   "Indie"
   ]
  },
  {
@@ -71659,6 +71688,10 @@
   "d": "2027-01-15",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Indie"
   ]
  },
  {
@@ -71789,6 +71822,20 @@
   ]
  },
  {
+  "name": "Upstage",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-07",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Puzzle",
+   "Quiz/Trivia"
+  ]
+ },
+ {
   "name": "Usual June",
   "alias": [],
   "pop": 0,
@@ -71862,6 +71909,22 @@
   "p": [
    "pc",
    "console"
+  ]
+ },
+ {
+  "name": "VATEC E-Sports",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-06",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Simulator",
+   "Sport",
+   "Strategy",
+   "Indie"
   ]
  },
  {
@@ -71941,6 +72004,20 @@
   ]
  },
  {
+  "name": "Vaelorath",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-28",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Strategy"
+  ]
+ },
+ {
   "name": "Vajra",
   "alias": [],
   "pop": 0,
@@ -71972,19 +72049,20 @@
   ]
  },
  {
-  "name": "Valkyrie Iteration: Mecha Pilot Raising Pocket Simulator",
+  "name": "Vale's Echo",
   "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
+  "y": 2027,
+  "d": "2027-03-01",
   "p": [
    "pc"
   ],
   "g": [
-   "Simulator",
+   "Point-and-click",
+   "Platform",
+   "Puzzle",
    "Adventure",
-   "Indie",
-   "Visual Novel"
+   "Indie"
   ]
  },
  {
@@ -72063,24 +72141,6 @@
   ]
  },
  {
-  "name": "Vampire: The Masquerade - Oaths and Ashes",
-  "alias": [
-   "Vampire the Masquerade Oaths & Ashes.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Adventure",
-   "Indie",
-   "Visual Novel"
-  ]
- },
- {
   "name": "Vampires Die",
   "alias": [],
   "pop": 0,
@@ -72145,6 +72205,24 @@
   "d": "2026-11-22",
   "g": [
    "Role-playing (RPG)"
+  ]
+ },
+ {
+  "name": "Varthos: Heir to the Throne",
+  "alias": [
+   "Varthos - Heir to the Throne",
+   "Varthos.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -72501,21 +72579,6 @@
    "Simulator",
    "Adventure",
    "Indie"
-  ]
- },
- {
-  "name": "Vinculum",
-  "alias": [
-   "vinculum.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy"
   ]
  },
  {
@@ -73504,7 +73567,8 @@
    "Role-playing (RPG)",
    "Indie",
    "Arcade"
-  ]
+  ],
+  "keep": 1
  },
  {
   "name": "Warlordocracy: Chapter 6",
@@ -73555,22 +73619,6 @@
    "Role-playing (RPG)",
    "Simulator",
    "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Warpack",
-  "alias": [
-   "Warpack.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy",
    "Indie"
   ]
  },
@@ -73649,20 +73697,6 @@
   ]
  },
  {
-  "name": "Water Me & You",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Water Polo: Arcade World Cup",
   "alias": [
    "WaterPolo27.exe"
@@ -73724,6 +73758,22 @@
    "pc"
   ],
   "g": [
+   "Indie"
+  ]
+ },
+ {
+  "name": "Wavertree Mountain",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-02",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Strategy",
+   "Adventure",
    "Indie"
   ]
  },
@@ -73858,7 +73908,9 @@
  },
  {
   "name": "Welcome, [Employee Name]",
-  "alias": [],
+  "alias": [
+   "welcomeEmployeeName.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -73902,9 +73954,23 @@
   ]
  },
  {
+  "name": "What Da Font: Tidy Up the Print Shop",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator"
+  ]
+ },
+ {
   "name": "What Do You Meme? The Video Game",
   "alias": [
-   "What Do You Meme? The Party Video Game"
+   "What Do You Meme? The Party Video Game",
+   "WDYM.exe"
   ],
   "pop": 0,
   "y": 2026,
@@ -74537,6 +74603,22 @@
   ]
  },
  {
+  "name": "Who Heckled?",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Puzzle",
+   "Strategy",
+   "Indie",
+   "Arcade"
+  ]
+ },
+ {
   "name": "Who Wants To Be King?!",
   "alias": [],
   "pop": 0,
@@ -74656,18 +74738,17 @@
   ]
  },
  {
-  "name": "WildBonds",
+  "name": "Wild Weekend",
   "alias": [],
   "pop": 0,
   "y": 2026,
-  "d": "2026-11-10",
+  "d": "2026-11-20",
   "p": [
    "pc"
   ],
   "g": [
-   "Strategy",
-   "Adventure",
-   "Indie"
+   "Indie",
+   "Visual Novel"
   ]
  },
  {
@@ -74699,22 +74780,6 @@
    "Racing",
    "Role-playing (RPG)",
    "Adventure"
-  ]
- },
- {
-  "name": "Wilderdark",
-  "alias": [
-   "PrehistoricPress.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -75334,6 +75399,21 @@
   ]
  },
  {
+  "name": "Wo Long 2: Wings of Ember",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Adventure"
+  ]
+ },
+ {
   "name": "Woe Reigns Unending",
   "alias": [],
   "pop": 0,
@@ -75477,6 +75557,9 @@
   "p": [
    "pc",
    "console"
+  ],
+  "g": [
+   "Puzzle"
   ]
  },
  {
@@ -75616,23 +75699,6 @@
   ],
   "g": [
    "Simulator",
-   "Indie"
-  ]
- },
- {
-  "name": "Worst Class Ever",
-  "alias": [
-   "Worst Class Ever.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Adventure",
    "Indie"
   ]
  },
@@ -75786,22 +75852,6 @@
   ]
  },
  {
-  "name": "Xploit.Zero",
-  "alias": [
-   "Xploit Tower Defense"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "console"
-  ],
-  "g": [
-   "Strategy",
-   "Arcade"
-  ]
- },
- {
   "name": "Yami Mura",
   "alias": [
    "Yami Mura.exe"
@@ -75815,6 +75865,19 @@
   "g": [
    "Adventure",
    "Indie"
+  ]
+ },
+ {
+  "name": "Yarn to Art: The Originals",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-07",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Puzzle"
   ]
  },
  {
@@ -76217,6 +76280,22 @@
   ]
  },
  {
+  "name": "ZapZap TV: 150 Microgames",
+  "alias": [
+   "ZapZapTV.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-19",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie",
+   "Arcade"
+  ]
+ },
+ {
   "name": "Zaploopa 4040",
   "alias": [
    "ZAPLOOPA 4040"
@@ -76268,6 +76347,21 @@
   "p": [
    "pc",
    "console"
+  ]
+ },
+ {
+  "name": "Zero Gumbit",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-04",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy",
+   "Indie",
+   "Card & Board Game"
   ]
  },
  {
