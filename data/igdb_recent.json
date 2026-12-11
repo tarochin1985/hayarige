@@ -753,6 +753,21 @@
   ]
  },
  {
+  "name": "888Pool",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-23",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Simulator",
+   "Sport",
+   "Strategy"
+  ]
+ },
+ {
   "name": "8AM: The Graveyard",
   "alias": [],
   "pop": 0,
@@ -5385,7 +5400,7 @@
   "alias": [
    "A.O.T. 3"
   ],
-  "pop": 0,
+  "pop": 1,
   "y": 2026,
   "d": "2026-12-10",
   "p": [
@@ -6197,7 +6212,10 @@
   "alias": [],
   "pop": 0,
   "y": 2026,
-  "d": "2026-12-05"
+  "d": "2026-12-05",
+  "g": [
+   "Arcade"
+  ]
  },
  {
   "name": "Ball Buster Breakout",
@@ -8782,6 +8800,21 @@
   ]
  },
  {
+  "name": "Brewery Simulator",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-30",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Simulator",
+   "Indie"
+  ]
+ },
+ {
   "name": "BrickOps",
   "alias": [],
   "pop": 0,
@@ -9455,6 +9488,16 @@
   ],
   "g": [
    "Strategy"
+  ]
+ },
+ {
+  "name": "Byte Bistro",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-03-05",
+  "p": [
+   "pc"
   ]
  },
  {
@@ -18424,21 +18467,6 @@
   ]
  },
  {
-  "name": "Draft Eleven",
-  "alias": [],
-  "pop": 0,
-  "y": 2027,
-  "d": "2027-01-19",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Sport",
-   "Strategy",
-   "Indie"
-  ]
- },
- {
   "name": "Dragon Gold",
   "alias": [],
   "pop": 0,
@@ -19036,6 +19064,22 @@
    "Platform",
    "Adventure",
    "Indie"
+  ]
+ },
+ {
+  "name": "Drillo: Digger Maze Arcade",
+  "alias": [
+   "Drillo"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-09",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie",
+   "Arcade"
   ]
  },
  {
@@ -19976,20 +20020,6 @@
   ]
  },
  {
-  "name": "Earth's Last Live",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Visual Novel"
-  ]
- },
- {
   "name": "Earth-ish",
   "alias": [],
   "pop": 0,
@@ -20685,17 +20715,6 @@
   ],
   "g": [
    "Strategy"
-  ]
- },
- {
-  "name": "Elsewhere Battles",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "g": [
-   "Strategy",
-   "Turn-based strategy (TBS)"
   ]
  },
  {
@@ -29064,6 +29083,23 @@
   ]
  },
  {
+  "name": "Hand Cricket World Tour",
+  "alias": [
+   "Hand Cricket",
+   "HCWT"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-07",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Sport",
+   "Indie"
+  ]
+ },
+ {
   "name": "Handlime",
   "alias": [],
   "pop": 0,
@@ -35524,7 +35560,7 @@
  {
   "name": "Kitsune Zero",
   "alias": [],
-  "pop": 0,
+  "pop": 1,
   "y": 2026,
   "d": "2026-11-19",
   "p": [
@@ -35768,6 +35804,24 @@
    "pc"
   ],
   "g": [
+   "Visual Novel"
+  ]
+ },
+ {
+  "name": "KoiHaji: Loser to Lover",
+  "alias": [
+   "Renai, Hajimemashite"
+  ],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-08",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Indie",
    "Visual Novel"
   ]
  },
@@ -36772,22 +36826,6 @@
   "g": [
    "Simulator",
    "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Lestvitsa",
-  "alias": [
-   "Lestvitsa.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
    "Indie"
   ]
  },
@@ -38684,6 +38722,21 @@
   ]
  },
  {
+  "name": "Maastunnel Simulator 2",
+  "alias": [
+   "MTS2"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-27",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Simulator"
+  ]
+ },
+ {
   "name": "Machine of the Wasteland",
   "alias": [],
   "pop": 0,
@@ -39402,6 +39455,10 @@
   "d": "2026-11-13",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Indie"
   ]
  },
  {
@@ -43359,7 +43416,7 @@
   "alias": [],
   "pop": 0,
   "y": 2026,
-  "d": "2026-12-14",
+  "d": "2026-12-11",
   "p": [
    "pc"
   ],
@@ -45369,7 +45426,9 @@
  },
  {
   "name": "OctaRace",
-  "alias": [],
+  "alias": [
+   "OctaRace.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-11",
@@ -45378,21 +45437,6 @@
   ],
   "g": [
    "Racing"
-  ]
- },
- {
-  "name": "Octive",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Music",
-   "Indie"
   ]
  },
  {
@@ -48217,6 +48261,20 @@
   ]
  },
  {
+  "name": "Persaki Cabin",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-11-24",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Indie"
+  ]
+ },
+ {
   "name": "Persona 4 Revival",
   "alias": [
    "P4R",
@@ -50258,7 +50316,7 @@
  {
   "name": "PowerWash Simulator 2: Barbie Pack",
   "alias": [],
-  "pop": 0,
+  "pop": 1,
   "y": 2026,
   "d": "2026-12-03",
   "p": [
@@ -50633,22 +50691,6 @@
    "Real Time Strategy (RTS)",
    "Strategy",
    "Tactical"
-  ]
- },
- {
-  "name": "Project M.E.D.S.",
-  "alias": [
-   "M.E.D.S.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Indie"
   ]
  },
  {
@@ -57096,16 +57138,6 @@
   ]
  },
  {
-  "name": "Shelves and Sorcery: Too Many Potions!",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ]
- },
- {
   "name": "Shelves and Sorcery: Too Many Weapons!",
   "alias": [],
   "pop": 0,
@@ -63377,24 +63409,6 @@
   ],
   "g": [
    "Shooter",
-   "Indie"
-  ]
- },
- {
-  "name": "System Arrival",
-  "alias": [
-   "System Arrival.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-10",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Shooter",
-   "Role-playing (RPG)",
-   "Adventure",
    "Indie"
   ]
  },
