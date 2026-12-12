@@ -79,7 +79,7 @@
    "new": false
   }
  ],
- "generated": "2026-12-12 11:05",
+ "generated": "2026-12-12 11:12",
  "range": "直近24時間",
  "days": [
   "12/06",
@@ -91,19 +91,115 @@
   "12/12"
  ],
  "totals": {
-  "videos": 3451,
-  "games": 477,
-  "channels": 2241
+  "videos": 3445,
+  "games": 485,
+  "channels": 2239
  },
  "rising": [
+  {
+   "game": "給食マスター！",
+   "canonical": "給食マスター！",
+   "videos": 7,
+   "n": 7.0,
+   "raw": 11,
+   "channels": 4,
+   "views": 2229,
+   "streams": [
+    {
+     "t": "【給食マスター！】#2 給食、完全に理解した【鵺本ねむ】 #PR",
+     "c": "鵺本ねむ / Nuemoto Nemu",
+     "ci": "UCwE-RdkK2db-m-ukMxcp_Hw",
+     "u": "https://www.youtube.com/watch?v=2MyW7LCX1wQ",
+     "th": "https://i.ytimg.com/vi/2MyW7LCX1wQ/mqdefault.jpg",
+     "v": 474
+    },
+    {
+     "t": "【給食マスター！】きょむねこらんど給食センター開業！！【鵺本ねむ】 #PR",
+     "c": "鵺本ねむ / Nuemoto Nemu",
+     "ci": "UCwE-RdkK2db-m-ukMxcp_Hw",
+     "u": "https://www.youtube.com/watch?v=5MjE8TqTRE4",
+     "th": "https://i.ytimg.com/vi/5MjE8TqTRE4/mqdefault.jpg",
+     "v": 448
+    },
+    {
+     "t": "【#給食マスター！】イベントスタートダッシュ！一緒に始めよう！【#VTuber /#小向なのか /#PR】",
+     "c": "小向なのか / Komukai Nanoka",
+     "ci": "UCSLjNuhqfkZFWcwx7-JMI6A",
+     "u": "https://www.youtube.com/watch?v=CQ8awZ_GX4s",
+     "th": "https://i.ytimg.com/vi/CQ8awZ_GX4s/mqdefault.jpg",
+     "v": 393
+    },
+    {
+     "t": "【給食マスター！】初見プレイ！みんなで遊ぼーっ！ランキング狙いたい！ 【博多弁猫Vtuberゆっきん】#PR",
+     "c": "- ゆっきん【博多弁猫Vtuber】 yukkin -",
+     "ci": "UC2YLG8u2xHZdu7ACn_9t2jg",
+     "u": "https://www.youtube.com/watch?v=5JTA3a6CblU",
+     "th": "https://i.ytimg.com/vi/5JTA3a6CblU/mqdefault.jpg",
+     "v": 377
+    },
+    {
+     "t": "【給食マスター！】初見プレイ！みんなで遊ぼーっ！ランキング狙いたい！ 【博多弁猫Vtuberゆっきん】#PR",
+     "c": "- ゆっきん【博多弁猫Vtuber】 yukkin -",
+     "ci": "UC2YLG8u2xHZdu7ACn_9t2jg",
+     "u": "https://www.youtube.com/watch?v=_ypqwIi3wtE",
+     "th": "https://i.ytimg.com/vi/_ypqwIi3wtE/mqdefault.jpg",
+     "v": 369
+    },
+    {
+     "t": "【#給食マスター！】どの世界でも情報がいるな…Wiki見るぞ！【#VTuber /#小向なのか /#PR】",
+     "c": "小向なのか / Komukai Nanoka",
+     "ci": "UCSLjNuhqfkZFWcwx7-JMI6A",
+     "u": "https://www.youtube.com/watch?v=exvaWHHoPZI",
+     "th": "https://i.ytimg.com/vi/exvaWHHoPZI/mqdefault.jpg",
+     "v": 285
+    },
+    {
+     "t": "【#給食マスター！】実績解除を全力で目指す枠！【#VTuber /#小向なのか /#PR】",
+     "c": "小向なのか / Komukai Nanoka",
+     "ci": "UCSLjNuhqfkZFWcwx7-JMI6A",
+     "u": "https://www.youtube.com/watch?v=5nzVVGg9iNo",
+     "th": "https://i.ytimg.com/vi/5nzVVGg9iNo/mqdefault.jpg?v=6b1c16ec",
+     "v": 257
+    },
+    {
+     "t": "【給食マスター！⌇3】完全初見で7年目から！☆５いけるかな！？🍽️初見さん歓迎￤#PR【Vtuber対抗戦】",
+     "c": "ゆるふわまったり勢のゆかりさん",
+     "ci": "UC-3Hk5H2es2W966cKH5RGvg",
+     "u": "https://www.youtube.com/watch?v=NChSpJUXjHU",
+     "th": "https://i.ytimg.com/vi/NChSpJUXjHU/mqdefault.jpg",
+     "v": 230
+    }
+   ],
+   "orgs": {
+    "個人・その他": 11
+   },
+   "spark": [
+    0,
+    0,
+    0,
+    1.0,
+    0,
+    2.0,
+    7.0
+   ],
+   "p_videos": 5,
+   "p_channels": 3,
+   "p_views": 53,
+   "score": 21.1,
+   "base": 0.5,
+   "growth": 8.75,
+   "steam": null,
+   "amazon": null,
+   "rank": 197
+  },
   {
    "game": "GUILTY GEAR -STRIVE-",
    "canonical": "GUILTY GEAR -STRIVE-",
    "videos": 12,
-   "n": 12.5,
-   "raw": 13,
-   "channels": 12,
-   "views": 510462,
+   "n": 11.5,
+   "raw": 12,
+   "channels": 11,
+   "views": 510318,
    "streams": [
     {
      "t": "【GGST】まさかの『ラグナ』衝撃参戦！ あまりの懐かしさにブレイブルー原人と化してしまうどぐら",
@@ -171,7 +267,7 @@
     }
    ],
    "orgs": {
-    "個人・その他": 13
+    "個人・その他": 12
    },
    "spark": [
     2.5,
@@ -179,18 +275,18 @@
     1.0,
     1.0,
     3.0,
-    3.0,
-    12.5
+    4.0,
+    11.5
    ],
-   "p_videos": 11,
-   "p_channels": 11,
+   "p_videos": 8,
+   "p_channels": 9,
    "p_views": 90,
-   "score": 38.6,
-   "base": 1.8,
-   "growth": 6.67,
+   "score": 37.0,
+   "base": 1.9,
+   "growth": 6.32,
    "steam": "https://store.steampowered.com/search/?term=GUILTY%20GEAR%20-STRIVE-",
    "amazon": null,
-   "rank": 23,
+   "rank": 24,
    "mv": {
     "t": "new"
    }
@@ -250,14 +346,14 @@
     4.0
    ],
    "p_videos": 3,
-   "p_channels": 4,
+   "p_channels": 3,
    "p_views": 80,
-   "score": 30.3,
+   "score": 29.9,
    "base": 0.3,
    "growth": 5.0,
    "steam": "https://store.steampowered.com/search/?term=ARMORED%20CORE%20VI",
    "amazon": null,
-   "rank": 53
+   "rank": 58
   },
   {
    "game": "Armored Core",
@@ -322,14 +418,14 @@
     4.0
    ],
    "p_videos": 3,
-   "p_channels": 4,
+   "p_channels": 3,
    "p_views": 74,
-   "score": 28.2,
+   "score": 27.8,
    "base": 0.2,
    "growth": 5.0,
    "steam": null,
    "amazon": null,
-   "rank": 73
+   "rank": 74
   },
   {
    "game": "Citystate Metropolis",
@@ -386,14 +482,14 @@
     4.0
    ],
    "p_videos": 3,
-   "p_channels": 4,
+   "p_channels": 3,
    "p_views": 70,
-   "score": 26.8,
+   "score": 26.4,
    "base": 0.0,
    "growth": 5.0,
    "steam": "https://store.steampowered.com/search/?term=Citystate%20Metropolis",
    "amazon": null,
-   "rank": 86
+   "rank": 90
   },
   {
    "game": "DARK SOULS III",
@@ -465,107 +561,116 @@
    "growth": 5.0,
    "steam": "https://store.steampowered.com/search/?term=DARK%20SOULS%20III",
    "amazon": null,
-   "rank": 295
-  },
-  {
-   "game": "Path of Exile 2",
-   "canonical": "Path of Exile 2",
-   "videos": 10,
-   "n": 10.0,
-   "raw": 11,
-   "channels": 9,
-   "views": 51085,
-   "streams": [
-    {
-     "t": "POE2 | 1.0 正式リリースだ～～❗️| #pathofexile2【静凛/にじさんじ】",
-     "c": "Shizuka Rin Official",
-     "ci": "UC6oDys1BGgBsIC3WhG1BovQ",
-     "u": "https://www.youtube.com/watch?v=UBliUoQfJqA",
-     "th": "https://i.ytimg.com/vi/UBliUoQfJqA/mqdefault.jpg?v=6b1bf5ad",
-     "v": 27656
-    },
-    {
-     "t": "【PoE2】本日正式リリース！新クラス「シャドウ」で遊んでみるぞ！最強ビルド目指して",
-     "c": "ぴろちゃん -ゲーム攻略・情報ch-",
-     "ci": "UC9fend03DfkOpPHGPhrPX6w",
-     "u": "https://www.youtube.com/watch?v=Wfh4_Yl-J-U",
-     "th": "https://i.ytimg.com/vi/Wfh4_Yl-J-U/mqdefault.jpg",
-     "v": 6641
-    },
-    {
-     "t": "【PoE2 1.0】ハクスラ初見のVTuberはこの先生きのこれるか【獅堂リオ VTuber】",
-     "c": "Lio Ch.獅堂リオ",
-     "ci": "UC8L07dTOhR4-uOXTbIDWEnQ",
-     "u": "https://www.youtube.com/watch?v=aEizZNLXQjs",
-     "th": "https://i.ytimg.com/vi/aEizZNLXQjs/mqdefault.jpg?v=6b1c5c8a",
-     "v": 6160
-    },
-    {
-     "t": "【PoE2】ドパれると聞いて飛び込んだ！正式リリース直前のハクスラ完全初見プレイ！",
-     "c": "祢子丸きりや",
-     "ci": "UCgdcOV9exdPe4lsJ3LVmcAQ",
-     "u": "https://www.youtube.com/watch?v=z2V49OAddqY",
-     "th": "https://i.ytimg.com/vi/z2V49OAddqY/mqdefault.jpg",
-     "v": 4174
-    },
-    {
-     "t": "【POE2】明日に備えてすやぁする前に追加パッチと新パッシブツリーみていきます！【conquerors of wraeclast 1.0】",
-     "c": "RHYME",
-     "ci": "UCp5aK0RIwkdl033fvbVllnA",
-     "u": "https://www.youtube.com/watch?v=RBaA1N3CpKE",
-     "th": "https://i.ytimg.com/vi/RBaA1N3CpKE/mqdefault.jpg",
-     "v": 3687
-    },
-    {
-     "t": "【PoE2】シャドウ→アサシン極め隊🔥序盤強いビルドや稼ぎなど探していく！アクト駆け抜けるぞ！『攻略配信』【パスオブエグザイル2】",
-     "c": "ゆーだい【HIHITI-GAMERS】",
-     "ci": "UCF_88rKmvt8TMlpF4g3kDrg",
-     "u": "https://www.youtube.com/watch?v=leRM-r6ak_8",
-     "th": "https://i.ytimg.com/vi/leRM-r6ak_8/mqdefault.jpg",
-     "v": 1614
-    },
-    {
-     "t": "【PoE2】正式リリース来たああああ！シャドウで開幕から行くぞおおおお【田中くぅすけ】#PoE2",
-     "c": "田中くぅすけ",
-     "ci": "UCMAO-u6s8PMs3Qo0jOnq-Og",
-     "u": "https://www.youtube.com/watch?v=L00fSAeOxQQ",
-     "th": "https://i.ytimg.com/vi/L00fSAeOxQQ/mqdefault.jpg?v=6b1c4443",
-     "v": 780
-    },
-    {
-     "t": "【PoE2】1.0基本無料！今から始める初心者・のんびり勢が最初に知っておきたい「リーグ・モード・交易・課金」の基礎知識【Path of Exile 2】",
-     "c": "ごえもぉん",
-     "ci": "UCtNcCvWi12xHRo1y4mtG35g",
-     "u": "https://www.youtube.com/watch?v=lY89f3WskdY",
-     "th": "https://i.ytimg.com/vi/lY89f3WskdY/mqdefault.jpg",
-     "v": 225
-    }
-   ],
-   "orgs": {
-    "個人・その他": 10,
-    "にじさんじ": 1
-   },
-   "spark": [
-    0,
-    1.0,
-    2.5,
-    2.5,
-    3.5,
-    5.0,
-    10.0
-   ],
-   "p_videos": 8,
-   "p_channels": 8,
-   "p_views": 74,
-   "score": 31.1,
-   "base": 2.4,
-   "growth": 4.17,
-   "steam": "https://store.steampowered.com/search/?term=Path%20of%20Exile%202",
-   "amazon": null,
-   "rank": 47
+   "rank": 297
   }
  ],
  "spread": [
+  {
+   "game": "モンスターハンターワイルズ",
+   "canonical": "モンスターハンターワイルズ",
+   "videos": 140,
+   "n": 140.5,
+   "raw": 177,
+   "channels": 116,
+   "views": 1954446,
+   "streams": [
+    {
+     "t": "【アセンダンス14時から】急遽はしゃぎまろび蔓延ったβテストを無限にやる",
+     "c": "なべぞーチャンネル",
+     "ci": "UCYe7WGfN56m7XULosCKVp5A",
+     "u": "https://www.youtube.com/watch?v=CrPCwlZ8d5E",
+     "th": "https://i.ytimg.com/vi/CrPCwlZ8d5E/mqdefault.jpg",
+     "v": 245914
+    },
+    {
+     "t": "アセンダンスオープンベータがくる！チャージアックス研究会。【モンハンワイルズ アセンダンス】",
+     "c": "ごりらぱんてぃ",
+     "ci": "UCm0gb9HnGQYCYLLCIB1IExQ",
+     "u": "https://www.youtube.com/watch?v=tmqPKqiw3ms",
+     "th": "https://i.ytimg.com/vi/tmqPKqiw3ms/mqdefault.jpg",
+     "v": 46333
+    },
+    {
+     "t": "モンハンワイルズアセンダンスOBTきたぁぁぁあああ【MHWs】",
+     "c": "あまみちゃんねる",
+     "ci": "UClrGx_LMxcE-Unwhgvb334Q",
+     "u": "https://www.youtube.com/watch?v=aSEA1Is_nmw",
+     "th": "https://i.ytimg.com/vi/aSEA1Is_nmw/mqdefault.jpg",
+     "v": 38015
+    },
+    {
+     "t": "【初日 昼の部】モンハンアセンダンスのβテストがきたー！【モンスターハンターワイルズアセンダンス #1】",
+     "c": "桜ころみん coromin Ch",
+     "ci": "UCmZA7XRRzmxhM4jPltZX1Zg",
+     "u": "https://www.youtube.com/watch?v=9I64CJGR0lo",
+     "th": "https://i.ytimg.com/vi/9I64CJGR0lo/mqdefault.jpg",
+     "v": 33456
+    },
+    {
+     "t": "【🔴アセンダンスβテスト】遂に来た！β版最速『全力で堪能していくぞ！【モンハンワイルズアセンダンス】",
+     "c": "やきぷりんかっか",
+     "ci": "UCD-Uw6pKQ_fvZsR7gOhKgrw",
+     "u": "https://www.youtube.com/watch?v=TNxI--KfPJQ",
+     "th": "https://i.ytimg.com/vi/TNxI--KfPJQ/mqdefault.jpg",
+     "v": 28950
+    },
+    {
+     "t": "急にモンハンアセンダンスのオープンベータが来たぞ～！！！【＃とまライブ】",
+     "c": "Tomari Mari channel / 兎鞠まりちゃんねる",
+     "ci": "UCkPIfBOLoO0hVPG-tI2YeGg",
+     "u": "https://www.youtube.com/watch?v=BrBRBHpFkAk",
+     "th": "https://i.ytimg.com/vi/BrBRBHpFkAk/mqdefault.jpg",
+     "v": 25731
+    },
+    {
+     "t": "アセンダンスOBT来た！狩猟笛で狩りまくる【MHWA/PS5Pro/狩猟笛】",
+     "c": "QuA / くえ",
+     "ci": "UC2b_4DxEj-EjNGn2yIfnFRA",
+     "u": "https://www.youtube.com/watch?v=JJ7XiNRLBEg",
+     "th": "https://i.ytimg.com/vi/JJ7XiNRLBEg/mqdefault.jpg",
+     "v": 10020
+    },
+    {
+     "t": "【ミラー配信】流石にモンハンアセンダンスの新情報出ないと世間は許してくれませんよねぇ【THE GAME AWARDS 2026】",
+     "c": "みんどぅー",
+     "ci": "UCh1wkj9W-e5fiHcxRDKRceA",
+     "u": "https://www.youtube.com/watch?v=CCs9gqSTRZc",
+     "th": "https://i.ytimg.com/vi/CCs9gqSTRZc/mqdefault.jpg",
+     "v": 7756
+    }
+   ],
+   "orgs": {
+    "個人・その他": 166,
+    "個人勢": 7,
+    "実況グループ": 1,
+    "ななしいんく": 1,
+    "追加指定": 1,
+    "ホロライブ": 1
+   },
+   "spark": [
+    42.0,
+    39.0,
+    22.5,
+    35.0,
+    31.0,
+    37.5,
+    140.5
+   ],
+   "p_videos": 100,
+   "p_channels": 100,
+   "p_views": 99,
+   "score": 99.7,
+   "base": 34.5,
+   "growth": 4.06,
+   "steam": "https://store.steampowered.com/search/?term=%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%AF%E3%82%A4%E3%83%AB%E3%82%BA",
+   "amazon": null,
+   "rank": 1,
+   "mv": {
+    "t": "up",
+    "d": 8,
+    "p": 9
+   }
+  },
   {
    "game": "Minecraft",
    "canonical": "Minecraft",
@@ -650,25 +755,25 @@
    },
    "spark": [
     87.5,
-    97.5,
-    74.5,
+    98.5,
+    74.0,
     55.5,
     89.5,
     76.5,
     118.0
    ],
-   "p_videos": 100,
-   "p_channels": 100,
+   "p_videos": 84,
+   "p_channels": 97,
    "p_views": 99,
-   "score": 99.7,
+   "score": 93.8,
    "base": 80.2,
    "growth": 1.47,
    "steam": "https://store.steampowered.com/search/?term=Minecraft",
    "amazon": null,
-   "rank": 1,
+   "rank": 2,
    "mv": {
-    "t": "up",
-    "d": 1,
+    "t": "same",
+    "d": 0,
     "p": 2
    }
   },
@@ -755,129 +860,25 @@
    "spark": [
     77.5,
     87.0,
-    84.0,
-    86.0,
+    85.0,
+    85.0,
     100.5,
     101.5,
     107.5
    ],
-   "p_videos": 91,
-   "p_channels": 85,
+   "p_videos": 77,
+   "p_channels": 82,
    "p_views": 99,
-   "score": 91.7,
+   "score": 86.4,
    "base": 89.4,
    "growth": 1.21,
    "steam": "https://store.steampowered.com/search/?term=Apex%20Legends",
    "amazon": null,
-   "rank": 2,
-   "mv": {
-    "t": "down",
-    "d": 1,
-    "p": 1
-   }
-  },
-  {
-   "game": "モンスターハンターワイルズ",
-   "canonical": "モンスターハンターワイルズ",
-   "videos": 98,
-   "n": 98.5,
-   "raw": 116,
-   "channels": 87,
-   "views": 1119888,
-   "streams": [
-    {
-     "t": "アセンダンスオープンベータがくる！チャージアックス研究会。【モンハンワイルズ アセンダンス】",
-     "c": "ごりらぱんてぃ",
-     "ci": "UCm0gb9HnGQYCYLLCIB1IExQ",
-     "u": "https://www.youtube.com/watch?v=tmqPKqiw3ms",
-     "th": "https://i.ytimg.com/vi/tmqPKqiw3ms/mqdefault.jpg",
-     "v": 46333
-    },
-    {
-     "t": "モンハンワイルズアセンダンスOBTきたぁぁぁあああ【MHWs】",
-     "c": "あまみちゃんねる",
-     "ci": "UClrGx_LMxcE-Unwhgvb334Q",
-     "u": "https://www.youtube.com/watch?v=aSEA1Is_nmw",
-     "th": "https://i.ytimg.com/vi/aSEA1Is_nmw/mqdefault.jpg",
-     "v": 38015
-    },
-    {
-     "t": "【初日 昼の部】モンハンアセンダンスのβテストがきたー！【モンスターハンターワイルズアセンダンス #1】",
-     "c": "桜ころみん coromin Ch",
-     "ci": "UCmZA7XRRzmxhM4jPltZX1Zg",
-     "u": "https://www.youtube.com/watch?v=9I64CJGR0lo",
-     "th": "https://i.ytimg.com/vi/9I64CJGR0lo/mqdefault.jpg",
-     "v": 33456
-    },
-    {
-     "t": "【🔴アセンダンスβテスト】遂に来た！β版最速『全力で堪能していくぞ！【モンハンワイルズアセンダンス】",
-     "c": "やきぷりんかっか",
-     "ci": "UCD-Uw6pKQ_fvZsR7gOhKgrw",
-     "u": "https://www.youtube.com/watch?v=TNxI--KfPJQ",
-     "th": "https://i.ytimg.com/vi/TNxI--KfPJQ/mqdefault.jpg",
-     "v": 28950
-    },
-    {
-     "t": "【モンハンワイルズ】朝からSwitch2でストーリー進めて終わったら参加型！アセンダンスに向けてがんばりたい【眠未まおまお/Live2Dモデル完全自作Vtuber】",
-     "c": "maomao",
-     "ci": "UCSLd1eqYxlWIA5sOjeSi2bg",
-     "u": "https://www.youtube.com/watch?v=0TjLSViHrfg",
-     "th": "https://i.ytimg.com/vi/0TjLSViHrfg/mqdefault.jpg",
-     "v": 3419
-    },
-    {
-     "t": "【MHWilds  モンスターハンターワイルズ】ゲリラ！？　switch勢さんようこそ🎉お手伝いしたり護石周回したり",
-     "c": "ココ",
-     "ci": "UChwM9Xa4Cl4NHMYCONpj6Ng",
-     "u": "https://www.youtube.com/watch?v=L_rCpVXiKRg",
-     "th": "https://i.ytimg.com/vi/L_rCpVXiKRg/mqdefault.jpg",
-     "v": 728
-    },
-    {
-     "t": "【ワイルズ126参加型110】初心者救済配信！！みんなで新規さんを助けるよ！＜ #りりルズ配信 初見初心者大歓迎！ モンハンワイルズ MHW MHWilds＞",
-     "c": "LiLy💠りりねこにゃんねる",
-     "ci": "UCRQq-fvf6QJ0XWHi0x9XT8g",
-     "u": "https://www.youtube.com/watch?v=Ga6NULNw-bY",
-     "th": "https://i.ytimg.com/vi/Ga6NULNw-bY/mqdefault.jpg",
-     "v": 594
-    },
-    {
-     "t": "【アセンダンス/視聴型】MHWsA OBT視聴型配信　(PS5・MOMO)#70【モンスターハンターワイルズアセンダンスオープンベータテスト】",
-     "c": "長老&MOMO  ゲームチャンネル",
-     "ci": "UCXxN-iGzik2Tk_1U9nXaVwA",
-     "u": "https://www.youtube.com/watch?v=Rf9BJqGgxZY",
-     "th": "https://i.ytimg.com/vi/Rf9BJqGgxZY/mqdefault.jpg",
-     "v": 314
-    }
-   ],
-   "orgs": {
-    "個人・その他": 109,
-    "個人勢": 5,
-    "実況グループ": 1,
-    "ななしいんく": 1
-   },
-   "spark": [
-    42.0,
-    39.0,
-    22.5,
-    35.0,
-    30.0,
-    36.0,
-    98.5
-   ],
-   "p_videos": 83,
-   "p_channels": 78,
-   "p_views": 96,
-   "score": 85.8,
-   "base": 34.1,
-   "growth": 2.87,
-   "steam": "https://store.steampowered.com/search/?term=%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%AF%E3%82%A4%E3%83%AB%E3%82%BA",
-   "amazon": null,
    "rank": 3,
    "mv": {
-    "t": "up",
-    "d": 7,
-    "p": 10
+    "t": "down",
+    "d": 2,
+    "p": 1
    }
   }
  ],
@@ -888,6 +889,112 @@
  },
  "ranking": [
   {
+   "game": "モンスターハンターワイルズ",
+   "canonical": "モンスターハンターワイルズ",
+   "videos": 140,
+   "n": 140.5,
+   "raw": 177,
+   "channels": 116,
+   "views": 1954446,
+   "streams": [
+    {
+     "t": "【アセンダンス14時から】急遽はしゃぎまろび蔓延ったβテストを無限にやる",
+     "c": "なべぞーチャンネル",
+     "ci": "UCYe7WGfN56m7XULosCKVp5A",
+     "u": "https://www.youtube.com/watch?v=CrPCwlZ8d5E",
+     "th": "https://i.ytimg.com/vi/CrPCwlZ8d5E/mqdefault.jpg",
+     "v": 245914
+    },
+    {
+     "t": "アセンダンスオープンベータがくる！チャージアックス研究会。【モンハンワイルズ アセンダンス】",
+     "c": "ごりらぱんてぃ",
+     "ci": "UCm0gb9HnGQYCYLLCIB1IExQ",
+     "u": "https://www.youtube.com/watch?v=tmqPKqiw3ms",
+     "th": "https://i.ytimg.com/vi/tmqPKqiw3ms/mqdefault.jpg",
+     "v": 46333
+    },
+    {
+     "t": "モンハンワイルズアセンダンスOBTきたぁぁぁあああ【MHWs】",
+     "c": "あまみちゃんねる",
+     "ci": "UClrGx_LMxcE-Unwhgvb334Q",
+     "u": "https://www.youtube.com/watch?v=aSEA1Is_nmw",
+     "th": "https://i.ytimg.com/vi/aSEA1Is_nmw/mqdefault.jpg",
+     "v": 38015
+    },
+    {
+     "t": "【初日 昼の部】モンハンアセンダンスのβテストがきたー！【モンスターハンターワイルズアセンダンス #1】",
+     "c": "桜ころみん coromin Ch",
+     "ci": "UCmZA7XRRzmxhM4jPltZX1Zg",
+     "u": "https://www.youtube.com/watch?v=9I64CJGR0lo",
+     "th": "https://i.ytimg.com/vi/9I64CJGR0lo/mqdefault.jpg",
+     "v": 33456
+    },
+    {
+     "t": "【🔴アセンダンスβテスト】遂に来た！β版最速『全力で堪能していくぞ！【モンハンワイルズアセンダンス】",
+     "c": "やきぷりんかっか",
+     "ci": "UCD-Uw6pKQ_fvZsR7gOhKgrw",
+     "u": "https://www.youtube.com/watch?v=TNxI--KfPJQ",
+     "th": "https://i.ytimg.com/vi/TNxI--KfPJQ/mqdefault.jpg",
+     "v": 28950
+    },
+    {
+     "t": "急にモンハンアセンダンスのオープンベータが来たぞ～！！！【＃とまライブ】",
+     "c": "Tomari Mari channel / 兎鞠まりちゃんねる",
+     "ci": "UCkPIfBOLoO0hVPG-tI2YeGg",
+     "u": "https://www.youtube.com/watch?v=BrBRBHpFkAk",
+     "th": "https://i.ytimg.com/vi/BrBRBHpFkAk/mqdefault.jpg",
+     "v": 25731
+    },
+    {
+     "t": "アセンダンスOBT来た！狩猟笛で狩りまくる【MHWA/PS5Pro/狩猟笛】",
+     "c": "QuA / くえ",
+     "ci": "UC2b_4DxEj-EjNGn2yIfnFRA",
+     "u": "https://www.youtube.com/watch?v=JJ7XiNRLBEg",
+     "th": "https://i.ytimg.com/vi/JJ7XiNRLBEg/mqdefault.jpg",
+     "v": 10020
+    },
+    {
+     "t": "【ミラー配信】流石にモンハンアセンダンスの新情報出ないと世間は許してくれませんよねぇ【THE GAME AWARDS 2026】",
+     "c": "みんどぅー",
+     "ci": "UCh1wkj9W-e5fiHcxRDKRceA",
+     "u": "https://www.youtube.com/watch?v=CCs9gqSTRZc",
+     "th": "https://i.ytimg.com/vi/CCs9gqSTRZc/mqdefault.jpg",
+     "v": 7756
+    }
+   ],
+   "orgs": {
+    "個人・その他": 166,
+    "個人勢": 7,
+    "実況グループ": 1,
+    "ななしいんく": 1,
+    "追加指定": 1,
+    "ホロライブ": 1
+   },
+   "spark": [
+    42.0,
+    39.0,
+    22.5,
+    35.0,
+    31.0,
+    37.5,
+    140.5
+   ],
+   "p_videos": 100,
+   "p_channels": 100,
+   "p_views": 99,
+   "score": 99.7,
+   "base": 34.5,
+   "growth": 4.06,
+   "steam": "https://store.steampowered.com/search/?term=%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%AF%E3%82%A4%E3%83%AB%E3%82%BA",
+   "amazon": null,
+   "rank": 1,
+   "mv": {
+    "t": "up",
+    "d": 8,
+    "p": 9
+   }
+  },
+  {
    "game": "Minecraft",
    "canonical": "Minecraft",
    "videos": 118,
@@ -971,25 +1078,25 @@
    },
    "spark": [
     87.5,
-    97.5,
-    74.5,
+    98.5,
+    74.0,
     55.5,
     89.5,
     76.5,
     118.0
    ],
-   "p_videos": 100,
-   "p_channels": 100,
+   "p_videos": 84,
+   "p_channels": 97,
    "p_views": 99,
-   "score": 99.7,
+   "score": 93.8,
    "base": 80.2,
    "growth": 1.47,
    "steam": "https://store.steampowered.com/search/?term=Minecraft",
    "amazon": null,
-   "rank": 1,
+   "rank": 2,
    "mv": {
-    "t": "up",
-    "d": 1,
+    "t": "same",
+    "d": 0,
     "p": 2
    }
   },
@@ -1076,139 +1183,35 @@
    "spark": [
     77.5,
     87.0,
-    84.0,
-    86.0,
+    85.0,
+    85.0,
     100.5,
     101.5,
     107.5
    ],
-   "p_videos": 91,
-   "p_channels": 85,
+   "p_videos": 77,
+   "p_channels": 82,
    "p_views": 99,
-   "score": 91.7,
+   "score": 86.4,
    "base": 89.4,
    "growth": 1.21,
    "steam": "https://store.steampowered.com/search/?term=Apex%20Legends",
    "amazon": null,
-   "rank": 2,
-   "mv": {
-    "t": "down",
-    "d": 1,
-    "p": 1
-   }
-  },
-  {
-   "game": "モンスターハンターワイルズ",
-   "canonical": "モンスターハンターワイルズ",
-   "videos": 98,
-   "n": 98.5,
-   "raw": 116,
-   "channels": 87,
-   "views": 1119888,
-   "streams": [
-    {
-     "t": "アセンダンスオープンベータがくる！チャージアックス研究会。【モンハンワイルズ アセンダンス】",
-     "c": "ごりらぱんてぃ",
-     "ci": "UCm0gb9HnGQYCYLLCIB1IExQ",
-     "u": "https://www.youtube.com/watch?v=tmqPKqiw3ms",
-     "th": "https://i.ytimg.com/vi/tmqPKqiw3ms/mqdefault.jpg",
-     "v": 46333
-    },
-    {
-     "t": "モンハンワイルズアセンダンスOBTきたぁぁぁあああ【MHWs】",
-     "c": "あまみちゃんねる",
-     "ci": "UClrGx_LMxcE-Unwhgvb334Q",
-     "u": "https://www.youtube.com/watch?v=aSEA1Is_nmw",
-     "th": "https://i.ytimg.com/vi/aSEA1Is_nmw/mqdefault.jpg",
-     "v": 38015
-    },
-    {
-     "t": "【初日 昼の部】モンハンアセンダンスのβテストがきたー！【モンスターハンターワイルズアセンダンス #1】",
-     "c": "桜ころみん coromin Ch",
-     "ci": "UCmZA7XRRzmxhM4jPltZX1Zg",
-     "u": "https://www.youtube.com/watch?v=9I64CJGR0lo",
-     "th": "https://i.ytimg.com/vi/9I64CJGR0lo/mqdefault.jpg",
-     "v": 33456
-    },
-    {
-     "t": "【🔴アセンダンスβテスト】遂に来た！β版最速『全力で堪能していくぞ！【モンハンワイルズアセンダンス】",
-     "c": "やきぷりんかっか",
-     "ci": "UCD-Uw6pKQ_fvZsR7gOhKgrw",
-     "u": "https://www.youtube.com/watch?v=TNxI--KfPJQ",
-     "th": "https://i.ytimg.com/vi/TNxI--KfPJQ/mqdefault.jpg",
-     "v": 28950
-    },
-    {
-     "t": "【モンハンワイルズ】朝からSwitch2でストーリー進めて終わったら参加型！アセンダンスに向けてがんばりたい【眠未まおまお/Live2Dモデル完全自作Vtuber】",
-     "c": "maomao",
-     "ci": "UCSLd1eqYxlWIA5sOjeSi2bg",
-     "u": "https://www.youtube.com/watch?v=0TjLSViHrfg",
-     "th": "https://i.ytimg.com/vi/0TjLSViHrfg/mqdefault.jpg",
-     "v": 3419
-    },
-    {
-     "t": "【MHWilds  モンスターハンターワイルズ】ゲリラ！？　switch勢さんようこそ🎉お手伝いしたり護石周回したり",
-     "c": "ココ",
-     "ci": "UChwM9Xa4Cl4NHMYCONpj6Ng",
-     "u": "https://www.youtube.com/watch?v=L_rCpVXiKRg",
-     "th": "https://i.ytimg.com/vi/L_rCpVXiKRg/mqdefault.jpg",
-     "v": 728
-    },
-    {
-     "t": "【ワイルズ126参加型110】初心者救済配信！！みんなで新規さんを助けるよ！＜ #りりルズ配信 初見初心者大歓迎！ モンハンワイルズ MHW MHWilds＞",
-     "c": "LiLy💠りりねこにゃんねる",
-     "ci": "UCRQq-fvf6QJ0XWHi0x9XT8g",
-     "u": "https://www.youtube.com/watch?v=Ga6NULNw-bY",
-     "th": "https://i.ytimg.com/vi/Ga6NULNw-bY/mqdefault.jpg",
-     "v": 594
-    },
-    {
-     "t": "【アセンダンス/視聴型】MHWsA OBT視聴型配信　(PS5・MOMO)#70【モンスターハンターワイルズアセンダンスオープンベータテスト】",
-     "c": "長老&MOMO  ゲームチャンネル",
-     "ci": "UCXxN-iGzik2Tk_1U9nXaVwA",
-     "u": "https://www.youtube.com/watch?v=Rf9BJqGgxZY",
-     "th": "https://i.ytimg.com/vi/Rf9BJqGgxZY/mqdefault.jpg",
-     "v": 314
-    }
-   ],
-   "orgs": {
-    "個人・その他": 109,
-    "個人勢": 5,
-    "実況グループ": 1,
-    "ななしいんく": 1
-   },
-   "spark": [
-    42.0,
-    39.0,
-    22.5,
-    35.0,
-    30.0,
-    36.0,
-    98.5
-   ],
-   "p_videos": 83,
-   "p_channels": 78,
-   "p_views": 96,
-   "score": 85.8,
-   "base": 34.1,
-   "growth": 2.87,
-   "steam": "https://store.steampowered.com/search/?term=%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%AF%E3%82%A4%E3%83%AB%E3%82%BA",
-   "amazon": null,
    "rank": 3,
    "mv": {
-    "t": "up",
-    "d": 7,
-    "p": 10
+    "t": "down",
+    "d": 2,
+    "p": 1
    }
   },
   {
    "game": "ストリートファイター6",
    "canonical": "ストリートファイター6",
-   "videos": 71,
-   "n": 71.0,
-   "raw": 87,
+   "videos": 70,
+   "n": 70.5,
+   "raw": 86,
    "channels": 61,
-   "views": 1652865,
+   "views": 1617557,
    "streams": [
     {
      "t": "【スト６】配信 SFL DivisionF 第10節をミラー配信する男",
@@ -1276,7 +1279,7 @@
     }
    ],
    "orgs": {
-    "個人・その他": 84,
+    "個人・その他": 83,
     "ぶいすぽっ！": 2,
     "Neo-Porte": 1
    },
@@ -1286,15 +1289,15 @@
     48.5,
     60.5,
     64.0,
-    76.0,
-    71.0
+    76.5,
+    70.5
    ],
-   "p_videos": 60,
-   "p_channels": 54,
+   "p_videos": 50,
+   "p_channels": 53,
    "p_views": 98,
-   "score": 71.2,
-   "base": 61.8,
-   "growth": 1.15,
+   "score": 67.8,
+   "base": 61.9,
+   "growth": 1.13,
    "steam": "https://store.steampowered.com/search/?term=%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%95%E3%82%A1%E3%82%A4%E3%82%BF%E3%83%BC6",
    "amazon": null,
    "rank": 4,
@@ -1389,7 +1392,7 @@
     "実況グループ": 1
    },
    "spark": [
-    96.5,
+    95.5,
     81.5,
     67.5,
     60.0,
@@ -1397,11 +1400,11 @@
     47.0,
     54.5
    ],
-   "p_videos": 46,
-   "p_channels": 46,
+   "p_videos": 39,
+   "p_channels": 45,
    "p_views": 97,
-   "score": 63.8,
-   "base": 67.6,
+   "score": 61.4,
+   "base": 67.4,
    "growth": 0.8,
    "steam": "https://store.steampowered.com/search/?term=%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA4%20%E6%9E%AF%E3%82%8C%E6%9C%A8%E3%81%AE%E5%9B%BD%E3%81%AE%E3%83%93%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%BB%E3%83%95%E3%83%AD%E3%83%BC%E3%83%A9",
    "amazon": null,
@@ -1503,10 +1506,10 @@
     46.0,
     51.0
    ],
-   "p_videos": 43,
-   "p_channels": 46,
+   "p_videos": 36,
+   "p_channels": 44,
    "p_views": 99,
-   "score": 63.6,
+   "score": 60.8,
    "base": 21.1,
    "growth": 2.42,
    "steam": "https://store.steampowered.com/search/?term=PUKEY%20GODDESS%20SHOT%20TRICK",
@@ -1522,10 +1525,10 @@
    "game": "VALORANT",
    "canonical": "VALORANT",
    "videos": 52,
-   "n": 52.5,
-   "raw": 65,
-   "channels": 46,
-   "views": 2136571,
+   "n": 51.5,
+   "raw": 64,
+   "channels": 45,
+   "views": 2135212,
    "streams": [
     {
      "t": "【Valorant】にじクアドラスクリム 最終日 vs 23時ロレTeam【ぽんぴ、くりえいた3、小柳ロウ3、赤城3 コーチ：ツルギ】",
@@ -1568,6 +1571,14 @@
      "v": 101199
     },
     {
+     "t": "【デビクラ杯】やばい！これトムかも！？【VALORANT】",
+     "c": "Lazvell",
+     "ci": "UCqf8Mlsu9tsWigALK2gT-1g",
+     "u": "https://www.youtube.com/watch?v=TcAOC_JTEsw",
+     "th": "https://i.ytimg.com/vi/TcAOC_JTEsw/mqdefault.jpg",
+     "v": 79387
+    },
+    {
      "t": "【VALORANT】チーム葛葉３ー１日目！#にじクアドラ with サムネの皆【にじさんじ / 赤城ウェン】",
      "c": "赤城ウェン / Akagi Wen【にじさんじ】",
      "ci": "UC1vawzfbCnRpHT9SJ5pHlHw",
@@ -1582,38 +1593,30 @@
      "u": "https://www.youtube.com/watch?v=ey3L5d3sHdE",
      "th": "https://i.ytimg.com/vi/ey3L5d3sHdE/mqdefault.jpg",
      "v": 45054
-    },
-    {
-     "t": "内部レートが終わってる男のソロコンペ【VALORANT】",
-     "c": "ユウレイです",
-     "ci": "UCH10qWQxBZbgh7kINzWNQrw",
-     "u": "https://www.youtube.com/watch?v=O8G-esORQx0",
-     "th": "https://i.ytimg.com/vi/O8G-esORQx0/mqdefault.jpg",
-     "v": 10710
     }
    ],
    "orgs": {
-    "個人・その他": 43,
+    "個人・その他": 42,
     "にじさんじ": 15,
     "ぶいすぽっ！": 4,
     "Neo-Porte": 2,
     "ミリプロ": 1
    },
    "spark": [
-    39.5,
-    34.5,
+    38.5,
+    34.0,
     30.0,
     26.0,
     42.0,
-    36.5,
-    52.5
+    37.0,
+    51.5
    ],
-   "p_videos": 44,
-   "p_channels": 41,
+   "p_videos": 37,
+   "p_channels": 39,
    "p_views": 100,
-   "score": 62.5,
-   "base": 34.8,
-   "growth": 1.49,
+   "score": 59.8,
+   "base": 34.6,
+   "growth": 1.5,
    "steam": "https://store.steampowered.com/search/?term=VALORANT",
    "amazon": null,
    "rank": 7,
@@ -1621,107 +1624,6 @@
     "t": "down",
     "d": 1,
     "p": 6
-   }
-  },
-  {
-   "game": "フォートナイト",
-   "canonical": "Fortnite",
-   "videos": 51,
-   "n": 51.0,
-   "raw": 65,
-   "channels": 46,
-   "views": 319346,
-   "streams": [
-    {
-     "t": "19歳来たー!!!誕生日配信【Fortnite/フォートナイト】",
-     "c": "こよた",
-     "ci": "UCJ5e3yAt_Wg9tJGjFO0S-xQ",
-     "u": "https://www.youtube.com/watch?v=MkIvMU6VzEI",
-     "th": "https://i.ytimg.com/vi/MkIvMU6VzEI/mqdefault.jpg",
-     "v": 42162
-    },
-    {
-     "t": "ゼロビルドリロード大会！上位狙うぜ【フォートナイト/Fortnite】",
-     "c": "Nephrite【ネフライト】",
-     "ci": "UCFkncXKwLRtA2MFdXOv34yQ",
-     "u": "https://www.youtube.com/watch?v=zcin4JbdTtg",
-     "th": "https://i.ytimg.com/vi/zcin4JbdTtg/mqdefault.jpg",
-     "v": 29816
-    },
-    {
-     "t": "【配信255日目】自分のプレイ戻します!!参加型じゃありません 俺下手すぎ　【フォートナイト】",
-     "c": "みらいfv",
-     "ci": "UCAWO_ksxsC1RSuZac-kDsDw",
-     "u": "https://www.youtube.com/watch?v=vhbGzkjaLIg",
-     "th": "https://i.ytimg.com/vi/vhbGzkjaLIg/mqdefault.jpg",
-     "v": 2946
-    },
-    {
-     "t": "🔴【 闘樂祭-とうらくさい-】陰キャ代表きゅっとん視点！！頑張りますかぁ【フォートナイト/Fortnite】【Vtuber】",
-     "c": "きゅっとん【Kyutton】",
-     "ci": "UCC1U5Bi2IGCOm2k5d7Mp1Pg",
-     "u": "https://www.youtube.com/watch?v=jzoWkgyPbN0",
-     "th": "https://i.ytimg.com/vi/jzoWkgyPbN0/mqdefault.jpg",
-     "v": 399
-    },
-    {
-     "t": "そろそろビクロイが取りたいぞ！【 #フォートナイト / #FORTNITE 】",
-     "c": "わんにゃードルGAME",
-     "ci": "UCUtpaTbHhgWghV9eGPiX2gQ",
-     "u": "https://www.youtube.com/watch?v=GLSzgo1tzoQ",
-     "th": "https://i.ytimg.com/vi/GLSzgo1tzoQ/mqdefault.jpg",
-     "v": 167
-    },
-    {
-     "t": "【#フォートナイト参加型】★新シーズンもたくさん遊ぼ！！初見さんも一緒に遊ぼ★ゼロビルド参加型★ #fortnite #参加型配信 #初見さん大歓迎",
-     "c": "もめﾀﾝ🏖️🥞",
-     "ci": "UCP3rhgPdPd_GdnsYJrsyC0g",
-     "u": "https://www.youtube.com/watch?v=GRQA2oBE8AA",
-     "th": "https://i.ytimg.com/vi/GRQA2oBE8AA/mqdefault.jpg",
-     "v": 143
-    },
-    {
-     "t": "【＃フォートナイト　＃スクワッド＃参加型　ライブ配信中参加できます】初見さん大歓迎　概要欄読んでね！",
-     "c": "あおどん🍭",
-     "ci": "UCTawLWkmk_yq0g47rd5AHzA",
-     "u": "https://www.youtube.com/watch?v=YiID8tzHM5Y",
-     "th": "https://i.ytimg.com/vi/YiID8tzHM5Y/mqdefault.jpg",
-     "v": 104
-    },
-    {
-     "t": "【フォートナイト⛄】参加型配信 どなたでもー！雪の季節もフォトナじゃー！バトロワかボックスファイトで凸ります。 Vol.226",
-     "c": "コタローウェブドットコム  🐺",
-     "ci": "UCnuSF6Xrvhw3OaQPec4dO1w",
-     "u": "https://www.youtube.com/watch?v=ctUX61o12Uk",
-     "th": "https://i.ytimg.com/vi/ctUX61o12Uk/mqdefault.jpg",
-     "v": 84
-    }
-   ],
-   "orgs": {
-    "個人・その他": 65
-   },
-   "spark": [
-    59.5,
-    44.0,
-    37.5,
-    29.0,
-    31.0,
-    40.5,
-    51.0
-   ],
-   "p_videos": 43,
-   "p_channels": 41,
-   "p_views": 87,
-   "score": 57.7,
-   "base": 40.2,
-   "growth": 1.27,
-   "steam": "https://store.steampowered.com/search/?term=%E3%83%95%E3%82%A9%E3%83%BC%E3%83%88%E3%83%8A%E3%82%A4%E3%83%88",
-   "amazon": null,
-   "rank": 8,
-   "mv": {
-    "t": "down",
-    "d": 1,
-    "p": 7
    }
   },
   {
@@ -1811,19 +1713,120 @@
     37.0,
     48.5
    ],
-   "p_videos": 41,
-   "p_channels": 41,
+   "p_videos": 35,
+   "p_channels": 40,
    "p_views": 88,
-   "score": 57.4,
+   "score": 55.3,
    "base": 41.7,
    "growth": 1.15,
    "steam": null,
    "amazon": null,
+   "rank": 8,
+   "mv": {
+    "t": "up",
+    "d": 2,
+    "p": 10
+   }
+  },
+  {
+   "game": "フォートナイト",
+   "canonical": "Fortnite",
+   "videos": 51,
+   "n": 51.0,
+   "raw": 65,
+   "channels": 46,
+   "views": 319346,
+   "streams": [
+    {
+     "t": "19歳来たー!!!誕生日配信【Fortnite/フォートナイト】",
+     "c": "こよた",
+     "ci": "UCJ5e3yAt_Wg9tJGjFO0S-xQ",
+     "u": "https://www.youtube.com/watch?v=MkIvMU6VzEI",
+     "th": "https://i.ytimg.com/vi/MkIvMU6VzEI/mqdefault.jpg",
+     "v": 42162
+    },
+    {
+     "t": "ゼロビルドリロード大会！上位狙うぜ【フォートナイト/Fortnite】",
+     "c": "Nephrite【ネフライト】",
+     "ci": "UCFkncXKwLRtA2MFdXOv34yQ",
+     "u": "https://www.youtube.com/watch?v=zcin4JbdTtg",
+     "th": "https://i.ytimg.com/vi/zcin4JbdTtg/mqdefault.jpg",
+     "v": 29816
+    },
+    {
+     "t": "【配信255日目】自分のプレイ戻します!!参加型じゃありません 俺下手すぎ　【フォートナイト】",
+     "c": "みらいfv",
+     "ci": "UCAWO_ksxsC1RSuZac-kDsDw",
+     "u": "https://www.youtube.com/watch?v=vhbGzkjaLIg",
+     "th": "https://i.ytimg.com/vi/vhbGzkjaLIg/mqdefault.jpg",
+     "v": 2946
+    },
+    {
+     "t": "🔴【 闘樂祭-とうらくさい-】陰キャ代表きゅっとん視点！！頑張りますかぁ【フォートナイト/Fortnite】【Vtuber】",
+     "c": "きゅっとん【Kyutton】",
+     "ci": "UCC1U5Bi2IGCOm2k5d7Mp1Pg",
+     "u": "https://www.youtube.com/watch?v=jzoWkgyPbN0",
+     "th": "https://i.ytimg.com/vi/jzoWkgyPbN0/mqdefault.jpg",
+     "v": 399
+    },
+    {
+     "t": "そろそろビクロイが取りたいぞ！【 #フォートナイト / #FORTNITE 】",
+     "c": "わんにゃードルGAME",
+     "ci": "UCUtpaTbHhgWghV9eGPiX2gQ",
+     "u": "https://www.youtube.com/watch?v=GLSzgo1tzoQ",
+     "th": "https://i.ytimg.com/vi/GLSzgo1tzoQ/mqdefault.jpg",
+     "v": 167
+    },
+    {
+     "t": "【#フォートナイト参加型】★新シーズンもたくさん遊ぼ！！初見さんも一緒に遊ぼ★ゼロビルド参加型★ #fortnite #参加型配信 #初見さん大歓迎",
+     "c": "もめﾀﾝ🏖️🥞",
+     "ci": "UCP3rhgPdPd_GdnsYJrsyC0g",
+     "u": "https://www.youtube.com/watch?v=GRQA2oBE8AA",
+     "th": "https://i.ytimg.com/vi/GRQA2oBE8AA/mqdefault.jpg",
+     "v": 143
+    },
+    {
+     "t": "【＃フォートナイト　＃スクワッド＃参加型　ライブ配信中参加できます】初見さん大歓迎　概要欄読んでね！",
+     "c": "あおどん🍭",
+     "ci": "UCTawLWkmk_yq0g47rd5AHzA",
+     "u": "https://www.youtube.com/watch?v=YiID8tzHM5Y",
+     "th": "https://i.ytimg.com/vi/YiID8tzHM5Y/mqdefault.jpg",
+     "v": 104
+    },
+    {
+     "t": "【フォートナイト⛄】参加型配信 どなたでもー！雪の季節もフォトナじゃー！バトロワかボックスファイトで凸ります。 Vol.226",
+     "c": "コタローウェブドットコム  🐺",
+     "ci": "UCnuSF6Xrvhw3OaQPec4dO1w",
+     "u": "https://www.youtube.com/watch?v=ctUX61o12Uk",
+     "th": "https://i.ytimg.com/vi/ctUX61o12Uk/mqdefault.jpg",
+     "v": 84
+    }
+   ],
+   "orgs": {
+    "個人・その他": 65
+   },
+   "spark": [
+    59.5,
+    44.0,
+    37.5,
+    29.0,
+    31.0,
+    39.5,
+    51.0
+   ],
+   "p_videos": 36,
+   "p_channels": 40,
+   "p_views": 87,
+   "score": 55.2,
+   "base": 40.1,
+   "growth": 1.27,
+   "steam": "https://store.steampowered.com/search/?term=%E3%83%95%E3%82%A9%E3%83%BC%E3%83%88%E3%83%8A%E3%82%A4%E3%83%88",
+   "amazon": null,
    "rank": 9,
    "mv": {
-    "t": "same",
-    "d": 0,
-    "p": 9
+    "t": "down",
+    "d": 2,
+    "p": 7
    }
   },
   {
@@ -1916,10 +1919,10 @@
     35.5,
     35.5
    ],
-   "p_videos": 30,
-   "p_channels": 30,
+   "p_videos": 25,
+   "p_channels": 29,
    "p_views": 99,
-   "score": 54.1,
+   "score": 52.3,
    "base": 34.5,
    "growth": 1.04,
    "steam": null,
@@ -2011,16 +2014,16 @@
    "spark": [
     44.0,
     31.0,
-    31.5,
-    30.5,
+    32.0,
+    29.5,
     36.0,
     36.0,
     46.5
    ],
-   "p_videos": 39,
-   "p_channels": 38,
+   "p_videos": 33,
+   "p_channels": 36,
    "p_views": 78,
-   "score": 52.3,
+   "score": 49.8,
    "base": 34.8,
    "growth": 1.32,
    "steam": "https://store.steampowered.com/search/?term=%E9%9B%80%E9%AD%82",
@@ -2118,10 +2121,10 @@
     21.5,
     37.5
    ],
-   "p_videos": 32,
-   "p_channels": 30,
+   "p_videos": 27,
+   "p_channels": 29,
    "p_views": 87,
-   "score": 50.5,
+   "score": 48.7,
    "base": 31.4,
    "growth": 1.21,
    "steam": null,
@@ -2220,10 +2223,10 @@
     32.5,
     34.0
    ],
-   "p_videos": 29,
-   "p_channels": 29,
+   "p_videos": 24,
+   "p_channels": 28,
    "p_views": 85,
-   "score": 48.6,
+   "score": 46.8,
    "base": 30.2,
    "growth": 1.13,
    "steam": "https://store.steampowered.com/search/?term=Dead%20by%20Daylight",
@@ -2239,11 +2242,19 @@
    "game": "ポケモンチャンピオンズ",
    "canonical": "ポケモンチャンピオンズ",
    "videos": 26,
-   "n": 26.5,
-   "raw": 30,
-   "channels": 25,
+   "n": 25.5,
+   "raw": 29,
+   "channels": 24,
    "views": 773100,
    "streams": [
+    {
+     "t": "カクレオン、わざ没収されすぎじゃない？【ポケモンチャンピオンズ】【ゆっくり実況】",
+     "c": "ぽへチャンネル",
+     "ci": "UCu0HaR1uI4R8gbdHnd5GWAQ",
+     "u": "https://www.youtube.com/watch?v=Sm4ILkFWkQQ",
+     "th": "https://i.ytimg.com/vi/Sm4ILkFWkQQ/mqdefault.jpg",
+     "v": 294939
+    },
     {
      "t": "バカすぎる調整で弱体した『ヘイラッシャ』←実際どうなんですか？？？【ポケモンチャンピオンズ】",
      "c": "ライバロリ",
@@ -2299,18 +2310,10 @@
      "u": "https://www.youtube.com/watch?v=cEiTU4dIMY4",
      "th": "https://i.ytimg.com/vi/cEiTU4dIMY4/mqdefault.jpg",
      "v": 256
-    },
-    {
-     "t": "【ポケモンチャンピオンズやる３　決めろ！ぜったいれいど】vtuberのココエと申しますいつもお世話になっております。これから楽しんで配信をしていきますのでどうかよろしくお願いし",
-     "c": "ココエほーるでぃんぐす",
-     "ci": "UCFddV7-ta8BCkZGI4VzfNmA",
-     "u": "https://www.youtube.com/watch?v=8-pMg95A_oU",
-     "th": "https://i.ytimg.com/vi/8-pMg95A_oU/mqdefault.jpg",
-     "v": 206
     }
    ],
    "orgs": {
-    "個人・その他": 30
+    "個人・その他": 29
    },
    "spark": [
     27.5,
@@ -2318,14 +2321,14 @@
     16.0,
     22.5,
     14.0,
-    23.5,
-    26.5
+    24.5,
+    25.5
    ],
-   "p_videos": 22,
-   "p_channels": 22,
+   "p_videos": 18,
+   "p_channels": 21,
    "p_views": 93,
-   "score": 46.8,
-   "base": 21.1,
+   "score": 45.3,
+   "base": 21.2,
    "growth": 1.23,
    "steam": null,
    "amazon": null,
@@ -2423,10 +2426,10 @@
     18.0,
     26.5
    ],
-   "p_videos": 22,
+   "p_videos": 19,
    "p_channels": 21,
    "p_views": 92,
-   "score": 46.1,
+   "score": 45.2,
    "base": 14.8,
    "growth": 1.76,
    "steam": "https://store.steampowered.com/search/?term=%E5%8E%9F%E7%A5%9E",
@@ -2524,10 +2527,10 @@
     26.5,
     33.5
    ],
-   "p_videos": 28,
-   "p_channels": 29,
+   "p_videos": 24,
+   "p_channels": 28,
    "p_views": 77,
-   "score": 45.5,
+   "score": 44.0,
    "base": 27.6,
    "growth": 1.23,
    "steam": null,
@@ -2625,10 +2628,10 @@
     15.5,
     24.5
    ],
-   "p_videos": 21,
-   "p_channels": 19,
+   "p_videos": 17,
+   "p_channels": 18,
    "p_views": 93,
-   "score": 45.5,
+   "score": 43.9,
    "base": 14.0,
    "growth": 1.71,
    "steam": null,
@@ -2727,10 +2730,10 @@
     32.0,
     26.5
    ],
-   "p_videos": 22,
-   "p_channels": 23,
+   "p_videos": 19,
+   "p_channels": 22,
    "p_views": 82,
-   "score": 43.3,
+   "score": 42.1,
    "base": 26.8,
    "growth": 0.97,
    "steam": null,
@@ -2825,16 +2828,16 @@
    "spark": [
     25.5,
     17.5,
-    21.5,
-    15.5,
+    22.0,
+    14.5,
     24.0,
     23.5,
     22.5
    ],
-   "p_videos": 19,
-   "p_channels": 18,
+   "p_videos": 16,
+   "p_channels": 17,
    "p_views": 84,
-   "score": 41.4,
+   "score": 40.1,
    "base": 21.2,
    "growth": 1.04,
    "steam": "https://store.steampowered.com/search/?term=Grand%20Theft%20Auto%20V",
@@ -2933,10 +2936,10 @@
     4.0,
     16.5
    ],
-   "p_videos": 14,
+   "p_videos": 12,
    "p_channels": 12,
    "p_views": 92,
-   "score": 40.6,
+   "score": 40.0,
    "base": 4.6,
    "growth": 3.48,
    "steam": "https://store.steampowered.com/search/?term=%E5%B4%A9%E5%A3%8A%EF%BC%9A%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%AC%E3%82%A4%E3%83%AB",
@@ -2944,7 +2947,7 @@
    "rank": 20,
    "mv": {
     "t": "in",
-    "p": 116
+    "p": 117
    }
   },
   {
@@ -3035,10 +3038,10 @@
     8.0,
     16.0
    ],
-   "p_videos": 14,
+   "p_videos": 11,
    "p_channels": 12,
    "p_views": 91,
-   "score": 40.2,
+   "score": 39.3,
    "base": 6.8,
    "growth": 2.35,
    "steam": "https://store.steampowered.com/search/?term=ARK%3A%20Survival%20Ascended",
@@ -3135,10 +3138,10 @@
     20.0,
     24.5
    ],
-   "p_videos": 21,
-   "p_channels": 20,
+   "p_videos": 17,
+   "p_channels": 19,
    "p_views": 76,
-   "score": 39.9,
+   "score": 38.3,
    "base": 22.8,
    "growth": 1.05,
    "steam": null,
@@ -3148,105 +3151,6 @@
     "t": "same",
     "d": 0,
     "p": 22
-   }
-  },
-  {
-   "game": "GUILTY GEAR -STRIVE-",
-   "canonical": "GUILTY GEAR -STRIVE-",
-   "videos": 12,
-   "n": 12.5,
-   "raw": 13,
-   "channels": 12,
-   "views": 510462,
-   "streams": [
-    {
-     "t": "【GGST】まさかの『ラグナ』衝撃参戦！ あまりの懐かしさにブレイブルー原人と化してしまうどぐら",
-     "c": "どぐら 生駒デビル",
-     "ci": "UCS_rn3TUkwpXCKc-WUtxNMw",
-     "u": "https://www.youtube.com/watch?v=QuTi41cKUJU",
-     "th": "https://i.ytimg.com/vi/QuTi41cKUJU/mqdefault.jpg",
-     "v": 178630
-    },
-    {
-     "t": "【GGST】配信 新キャラ\"ラグナ=ザ=ブラッドエッジ\"を使ってみる男",
-     "c": "かずのこチャンネル",
-     "ci": "UCQ78z42ZYZHLlCiDrUiZoiw",
-     "u": "https://www.youtube.com/watch?v=kY4cLa18FMU",
-     "th": "https://i.ytimg.com/vi/kY4cLa18FMU/mqdefault.jpg",
-     "v": 164235
-    },
-    {
-     "t": "【GUILTY GEAR -STRIVE-】ネクサス操作&やっぱり新キャラきた神ゲーGGST【 本阿弥あずさ / すぺしゃりて 】",
-     "c": "本阿弥あずさ / Azusa Honami",
-     "ci": "UC5UPG3fV3zzuq-JLPw-XdWQ",
-     "u": "https://www.youtube.com/watch?v=KDHLyUbgKgw",
-     "th": "https://i.ytimg.com/vi/KDHLyUbgKgw/mqdefault.jpg",
-     "v": 98112
-    },
-    {
-     "t": "GGSTにラグナ参戦で放心状態になるぐらい感動するりゅうせい【ブレイブルー】",
-     "c": "りゅうせい",
-     "ci": "UCPr2Pyu41o1O7NXl4eDaLPw",
-     "u": "https://www.youtube.com/watch?v=uABohiMLGOg",
-     "th": "https://i.ytimg.com/vi/uABohiMLGOg/mqdefault.jpg",
-     "v": 58676
-    },
-    {
-     "t": "見せ蒼ラグナ配信 #GGST #格ゲー",
-     "c": "格ゲー好きな高岡",
-     "ci": "UCaeQxmbJoax6dzR8MG8Hy_Q",
-     "u": "https://www.youtube.com/watch?v=cemldqNlXbI",
-     "th": "https://i.ytimg.com/vi/cemldqNlXbI/mqdefault.jpg",
-     "v": 4595
-    },
-    {
-     "t": "イッツレイト＝ナメられてる←！？【GGST/ギルティギアストライヴ/友人をキレさせる動画】",
-     "c": "マツコング元帥",
-     "ci": "UC0EAcLhJ3qlvmeiDMRCB2zg",
-     "u": "https://www.youtube.com/watch?v=qgkotd4eWDY",
-     "th": "https://i.ytimg.com/vi/qgkotd4eWDY/mqdefault.jpg",
-     "v": 2489
-    },
-    {
-     "t": "【GGST】今ラグナ=ザ=ブラッドエッジって言いましたか！？？！？？！？？！",
-     "c": "オールコレクト酒井",
-     "ci": "UC-MWY7ObnqlglfXVhrVH2ng",
-     "u": "https://www.youtube.com/watch?v=6jA_jNFUAbQ",
-     "th": "https://i.ytimg.com/vi/6jA_jNFUAbQ/mqdefault.jpg",
-     "v": 1396
-    },
-    {
-     "t": "真の「ギルティ力」が試される……2先勝ち抜きルーレットバトル！第3回 ネクサス＆ラグナSP[ギルティギア ストライヴ]",
-     "c": "ゲムぼく。チャンネル",
-     "ci": "UCgnZlSPpIBhqWMUe5L5gc0w",
-     "u": "https://www.youtube.com/watch?v=IxSF8h9jEAg",
-     "th": "https://i.ytimg.com/vi/IxSF8h9jEAg/mqdefault.jpg",
-     "v": 1379
-    }
-   ],
-   "orgs": {
-    "個人・その他": 13
-   },
-   "spark": [
-    2.5,
-    0,
-    1.0,
-    1.0,
-    3.0,
-    3.0,
-    12.5
-   ],
-   "p_videos": 11,
-   "p_channels": 11,
-   "p_views": 90,
-   "score": 38.6,
-   "base": 1.8,
-   "growth": 6.67,
-   "steam": "https://store.steampowered.com/search/?term=GUILTY%20GEAR%20-STRIVE-",
-   "amazon": null,
-   "rank": 23,
-   "mv": {
-    "t": "new"
    }
   },
   {
@@ -3331,23 +3235,122 @@
     3.0,
     5.0,
     3.0,
-    26.5,
-    20.5,
+    27.5,
+    19.5,
     20.0
    ],
-   "p_videos": 17,
-   "p_channels": 17,
+   "p_videos": 14,
+   "p_channels": 16,
    "p_views": 78,
-   "score": 38.3,
+   "score": 37.1,
    "base": 11.0,
    "growth": 1.82,
    "steam": null,
    "amazon": null,
-   "rank": 24,
+   "rank": 23,
    "mv": {
     "t": "down",
-    "d": 5,
+    "d": 4,
     "p": 19
+   }
+  },
+  {
+   "game": "GUILTY GEAR -STRIVE-",
+   "canonical": "GUILTY GEAR -STRIVE-",
+   "videos": 12,
+   "n": 11.5,
+   "raw": 12,
+   "channels": 11,
+   "views": 510318,
+   "streams": [
+    {
+     "t": "【GGST】まさかの『ラグナ』衝撃参戦！ あまりの懐かしさにブレイブルー原人と化してしまうどぐら",
+     "c": "どぐら 生駒デビル",
+     "ci": "UCS_rn3TUkwpXCKc-WUtxNMw",
+     "u": "https://www.youtube.com/watch?v=QuTi41cKUJU",
+     "th": "https://i.ytimg.com/vi/QuTi41cKUJU/mqdefault.jpg",
+     "v": 178630
+    },
+    {
+     "t": "【GGST】配信 新キャラ\"ラグナ=ザ=ブラッドエッジ\"を使ってみる男",
+     "c": "かずのこチャンネル",
+     "ci": "UCQ78z42ZYZHLlCiDrUiZoiw",
+     "u": "https://www.youtube.com/watch?v=kY4cLa18FMU",
+     "th": "https://i.ytimg.com/vi/kY4cLa18FMU/mqdefault.jpg",
+     "v": 164235
+    },
+    {
+     "t": "【GUILTY GEAR -STRIVE-】ネクサス操作&やっぱり新キャラきた神ゲーGGST【 本阿弥あずさ / すぺしゃりて 】",
+     "c": "本阿弥あずさ / Azusa Honami",
+     "ci": "UC5UPG3fV3zzuq-JLPw-XdWQ",
+     "u": "https://www.youtube.com/watch?v=KDHLyUbgKgw",
+     "th": "https://i.ytimg.com/vi/KDHLyUbgKgw/mqdefault.jpg",
+     "v": 98112
+    },
+    {
+     "t": "GGSTにラグナ参戦で放心状態になるぐらい感動するりゅうせい【ブレイブルー】",
+     "c": "りゅうせい",
+     "ci": "UCPr2Pyu41o1O7NXl4eDaLPw",
+     "u": "https://www.youtube.com/watch?v=uABohiMLGOg",
+     "th": "https://i.ytimg.com/vi/uABohiMLGOg/mqdefault.jpg",
+     "v": 58676
+    },
+    {
+     "t": "見せ蒼ラグナ配信 #GGST #格ゲー",
+     "c": "格ゲー好きな高岡",
+     "ci": "UCaeQxmbJoax6dzR8MG8Hy_Q",
+     "u": "https://www.youtube.com/watch?v=cemldqNlXbI",
+     "th": "https://i.ytimg.com/vi/cemldqNlXbI/mqdefault.jpg",
+     "v": 4595
+    },
+    {
+     "t": "イッツレイト＝ナメられてる←！？【GGST/ギルティギアストライヴ/友人をキレさせる動画】",
+     "c": "マツコング元帥",
+     "ci": "UC0EAcLhJ3qlvmeiDMRCB2zg",
+     "u": "https://www.youtube.com/watch?v=qgkotd4eWDY",
+     "th": "https://i.ytimg.com/vi/qgkotd4eWDY/mqdefault.jpg",
+     "v": 2489
+    },
+    {
+     "t": "【GGST】今ラグナ=ザ=ブラッドエッジって言いましたか！？？！？？！？？！",
+     "c": "オールコレクト酒井",
+     "ci": "UC-MWY7ObnqlglfXVhrVH2ng",
+     "u": "https://www.youtube.com/watch?v=6jA_jNFUAbQ",
+     "th": "https://i.ytimg.com/vi/6jA_jNFUAbQ/mqdefault.jpg",
+     "v": 1396
+    },
+    {
+     "t": "真の「ギルティ力」が試される……2先勝ち抜きルーレットバトル！第3回 ネクサス＆ラグナSP[ギルティギア ストライヴ]",
+     "c": "ゲムぼく。チャンネル",
+     "ci": "UCgnZlSPpIBhqWMUe5L5gc0w",
+     "u": "https://www.youtube.com/watch?v=IxSF8h9jEAg",
+     "th": "https://i.ytimg.com/vi/IxSF8h9jEAg/mqdefault.jpg",
+     "v": 1379
+    }
+   ],
+   "orgs": {
+    "個人・その他": 12
+   },
+   "spark": [
+    2.5,
+    0,
+    1.0,
+    1.0,
+    3.0,
+    4.0,
+    11.5
+   ],
+   "p_videos": 8,
+   "p_channels": 9,
+   "p_views": 90,
+   "score": 37.0,
+   "base": 1.9,
+   "growth": 6.32,
+   "steam": "https://store.steampowered.com/search/?term=GUILTY%20GEAR%20-STRIVE-",
+   "amazon": null,
+   "rank": 24,
+   "mv": {
+    "t": "new"
    }
   },
   {
@@ -3436,10 +3439,10 @@
     14.0,
     15.5
    ],
-   "p_videos": 13,
+   "p_videos": 11,
    "p_channels": 12,
    "p_views": 84,
-   "score": 37.5,
+   "score": 36.9,
    "base": 11.0,
    "growth": 1.45,
    "steam": "https://store.steampowered.com/search/?term=eFootball",
@@ -3449,207 +3452,6 @@
     "t": "down",
     "d": 2,
     "p": 23
-   }
-  },
-  {
-   "game": "鉄拳8",
-   "canonical": "鉄拳8",
-   "videos": 22,
-   "n": 21.5,
-   "raw": 25,
-   "channels": 20,
-   "views": 34368,
-   "streams": [
-    {
-     "t": "【鉄拳8:Tekken8】いったんウロボロスまで【初見コメント歓迎】",
-     "c": "TaiHeiYo",
-     "ci": "UC7EfcqUK_3SJV9wj9kM30_A",
-     "u": "https://www.youtube.com/watch?v=346y7YzANt8",
-     "th": "https://i.ytimg.com/vi/346y7YzANt8/mqdefault.jpg",
-     "v": 3336
-    },
-    {
-     "t": "【鉄拳８】州光もリーと同じぐらい使えるようになりたいから練習再開！【初心者さん質問歓迎】",
-     "c": "佐藤芸術@MIGIABARABONE",
-     "ci": "UCBmDWDJOPrsUSnkvNJCpBSw",
-     "u": "https://www.youtube.com/watch?v=v38kgwwcN0s",
-     "th": "https://i.ytimg.com/vi/v38kgwwcN0s/mqdefault.jpg",
-     "v": 1993
-    },
-    {
-     "t": "本日20:30～SHO拳カップ実況します！鉄拳8 シーズン3",
-     "c": "ゲンヤ Genya",
-     "ci": "UCZbjt_lZLiGcGTDw2zzjrQQ",
-     "u": "https://www.youtube.com/watch?v=ZUHb4rb1-WE",
-     "th": "https://i.ytimg.com/vi/ZUHb4rb1-WE/mqdefault.jpg",
-     "v": 1141
-    },
-    {
-     "t": "【TEKKEN8】まったりリハビリ配信　2026/12/10",
-     "c": "バチちゃんねる",
-     "ci": "UCngNDmTKf84FZn4aoc5uZlQ",
-     "u": "https://www.youtube.com/watch?v=HZinIfOqwO0",
-     "th": "https://i.ytimg.com/vi/HZinIfOqwO0/mqdefault.jpg",
-     "v": 938
-    },
-    {
-     "t": "【鉄拳8】神湊しおさんに鉄拳を布教するよ！！！！【質問・初見歓迎】",
-     "c": "ser【さー】",
-     "ci": "UCODjkneqMTXACYUazE_rzEA",
-     "u": "https://www.youtube.com/watch?v=o_qIzbUBL4U",
-     "th": "https://i.ytimg.com/vi/o_qIzbUBL4U/mqdefault.jpg",
-     "v": 340
-    },
-    {
-     "t": "【 #鉄拳8 / #TEKKEN8 】Yes,I'm an アマチュアだが出すプロ根性【 #リロイ / #LEROY 】",
-     "c": "Kidoo Ch.キドゥー",
-     "ci": "UCNKswgnQ4i9SGiUUjMQRZPg",
-     "u": "https://www.youtube.com/watch?v=_o2tEIHzQqY",
-     "th": "https://i.ytimg.com/vi/_o2tEIHzQqY/mqdefault.jpg",
-     "v": 309
-    },
-    {
-     "t": "【Tekken8】ミアリズランクマ！破壊神壱目指す！　#ゲーム実況  #鉄拳8＃MIARYZO#미아리조＃철권8 ＃豚咲あおい＃新人vtuber",
-     "c": "豚咲あおい_TomisakiAoi",
-     "ci": "UC1_huUu2dGfQX-gjtXWQL8w",
-     "u": "https://www.youtube.com/watch?v=Ytc-AsERGYY",
-     "th": "https://i.ytimg.com/vi/Ytc-AsERGYY/mqdefault.jpg",
-     "v": 276
-    },
-    {
-     "t": "【#鉄拳8】浅瀬の鉄拳8エンジョイ勢が集まって遊んでいきます #視聴者参加型 #格闘ゲーム #tekken8 #鉄拳 #tekken #初心者歓迎 #初見大歓迎 #初見歓迎",
-     "c": "蜂蜜みのり / Fighting Games CH",
-     "ci": "UC4DxwbsR9KZSXTom5p_d9sA",
-     "u": "https://www.youtube.com/watch?v=owwbILLWjz0",
-     "th": "https://i.ytimg.com/vi/owwbILLWjz0/mqdefault.jpg",
-     "v": 269
-    }
-   ],
-   "orgs": {
-    "個人・その他": 25
-   },
-   "spark": [
-    17.5,
-    12.0,
-    18.5,
-    17.0,
-    11.5,
-    14.0,
-    21.5
-   ],
-   "p_videos": 18,
-   "p_channels": 18,
-   "p_views": 72,
-   "score": 36.9,
-   "base": 15.1,
-   "growth": 1.46,
-   "steam": "https://store.steampowered.com/search/?term=%E9%89%84%E6%8B%B38",
-   "amazon": null,
-   "rank": 26,
-   "mv": {
-    "t": "in",
-    "p": 33
-   }
-  },
-  {
-   "game": "ホロライブ麻雀 -ホロじゃん-",
-   "canonical": "ホロライブ麻雀 -ホロじゃん-",
-   "videos": 18,
-   "n": 17.5,
-   "raw": 19,
-   "channels": 17,
-   "views": 71181,
-   "streams": [
-    {
-     "t": "【#ホロじゃん】ホロじゃん徹底攻略チャンネル。時間の許す限り麻雀全ての情報を残す配信【歌衣メイカ】",
-     "c": "メイカちゃんねる",
-     "ci": "UC7-N7MvN5muVIHqyQx9LFbA",
-     "u": "https://www.youtube.com/watch?v=8G2_AfhBHvc",
-     "th": "https://i.ytimg.com/vi/8G2_AfhBHvc/mqdefault.jpg",
-     "v": 23061
-    },
-    {
-     "t": "【ホロじゃん】本気の朝活！ラスを引くまで　【麻雀VTuber】",
-     "c": "ラッキーハゲの麻雀LIVEチャンネル　",
-     "ci": "UC_1Zrw5MVS6yH1dOz7XNT0g",
-     "u": "https://www.youtube.com/watch?v=gCVPe_LbzdM",
-     "th": "https://i.ytimg.com/vi/gCVPe_LbzdM/mqdefault.jpg",
-     "v": 8333
-    },
-    {
-     "t": "【ホロじゃん】C⁺からB昇格めざしてランクマッチ！！ 【海汐もるふ/Varium】",
-     "c": "Molf Ch. 海汐もるふ",
-     "ci": "UCyVypf7vg9KqoDiXkDIvetg",
-     "u": "https://www.youtube.com/watch?v=FTlCJSQLN7U",
-     "th": "https://i.ytimg.com/vi/FTlCJSQLN7U/mqdefault.jpg",
-     "v": 6065
-    },
-    {
-     "t": "【ホロじゃん】1時間ちょいだけ！！ホロじゃん！！【#ホロじゃん】※ネタバレあり #初見歓迎  ＃vtuber #麻雀",
-     "c": "ゆんちゅる@宝石彫留職人・VPL5期生麻雀新人VTuber",
-     "ci": "UCwB-qeplyIBQ5McR2V-XG-A",
-     "u": "https://www.youtube.com/watch?v=8M_0WfF2uX4",
-     "th": "https://i.ytimg.com/vi/8M_0WfF2uX4/mqdefault.jpg",
-     "v": 1420
-    },
-    {
-     "t": "【ホロライブ麻雀】視聴者参加型三麻　初心者・初見さん歓迎！【ホロじゃん / 麻雀 / Vtuber】",
-     "c": "三十三凛音レトロゲーム麻雀ch.",
-     "ci": "UCcRKxFSu_EibeP2b9myjaNw",
-     "u": "https://www.youtube.com/watch?v=Sv9xZ3EKX74",
-     "th": "https://i.ytimg.com/vi/Sv9xZ3EKX74/mqdefault.jpg",
-     "v": 737
-    },
-    {
-     "t": "【#ホロじゃん】質問大歓迎！リハビリ段位戦※ネタバレ注意【#段位戦】",
-     "c": "皇マリア@VTuber",
-     "ci": "UCfooUnd8xgsYl-FlHXlpZMA",
-     "u": "https://www.youtube.com/watch?v=yQl-Go8CQAo",
-     "th": "https://i.ytimg.com/vi/yQl-Go8CQAo/mqdefault.jpg",
-     "v": 675
-    },
-    {
-     "t": "【ホロじゃん /参加型】初見さん初心者さん超大歓迎💜負けられないんだよ！麻雀の参加型です。三麻でも人数多かったら4人でも。いないときはランクマ。勝ちにいくんだよ！楽しく遊びましょう✨【#ホロじゃん 】",
-     "c": "光希みい Koki_Mi ch. ",
-     "ci": "UCxBR40sefJRSp0hE4tm_8Gg",
-     "u": "https://www.youtube.com/watch?v=wn50bTF8SgY",
-     "th": "https://i.ytimg.com/vi/wn50bTF8SgY/mqdefault.jpg",
-     "v": 533
-    },
-    {
-     "t": "【ホロじゃん/ランクマッチ】目指すは最高段位！ホロライブの麻雀でも頂点を目指す！【南風乃てつん】",
-     "c": "南風乃てつん-Haeno Tetsun-",
-     "ci": "UCDtmjwjkN3WgjTeMBWn_m2w",
-     "u": "https://www.youtube.com/watch?v=CkG0l_mir4E",
-     "th": "https://i.ytimg.com/vi/CkG0l_mir4E/mqdefault.jpg",
-     "v": 421
-    }
-   ],
-   "orgs": {
-    "個人・その他": 18,
-    "個人勢": 1
-   },
-   "spark": [
-    17.0,
-    19.5,
-    19.5,
-    13.0,
-    22.0,
-    18.0,
-    17.5
-   ],
-   "p_videos": 15,
-   "p_channels": 15,
-   "p_views": 77,
-   "score": 36.7,
-   "base": 18.2,
-   "growth": 0.99,
-   "steam": null,
-   "amazon": null,
-   "rank": 27,
-   "mv": {
-    "t": "in",
-    "p": 32
    }
   },
   {
@@ -3740,18 +3542,219 @@
     10.0,
     12.0
    ],
-   "p_videos": 10,
-   "p_channels": 10,
+   "p_videos": 9,
+   "p_channels": 9,
    "p_views": 86,
-   "score": 36.6,
+   "score": 35.9,
    "base": 6.4,
    "growth": 1.88,
    "steam": "https://store.steampowered.com/search/?term=%E9%B3%B4%E6%BD%AE",
    "amazon": null,
-   "rank": 28,
+   "rank": 26,
    "mv": {
     "t": "in",
     "p": 39
+   }
+  },
+  {
+   "game": "ホロライブ麻雀 -ホロじゃん-",
+   "canonical": "ホロライブ麻雀 -ホロじゃん-",
+   "videos": 18,
+   "n": 17.5,
+   "raw": 19,
+   "channels": 17,
+   "views": 71181,
+   "streams": [
+    {
+     "t": "【#ホロじゃん】ホロじゃん徹底攻略チャンネル。時間の許す限り麻雀全ての情報を残す配信【歌衣メイカ】",
+     "c": "メイカちゃんねる",
+     "ci": "UC7-N7MvN5muVIHqyQx9LFbA",
+     "u": "https://www.youtube.com/watch?v=8G2_AfhBHvc",
+     "th": "https://i.ytimg.com/vi/8G2_AfhBHvc/mqdefault.jpg",
+     "v": 23061
+    },
+    {
+     "t": "【ホロじゃん】本気の朝活！ラスを引くまで　【麻雀VTuber】",
+     "c": "ラッキーハゲの麻雀LIVEチャンネル　",
+     "ci": "UC_1Zrw5MVS6yH1dOz7XNT0g",
+     "u": "https://www.youtube.com/watch?v=gCVPe_LbzdM",
+     "th": "https://i.ytimg.com/vi/gCVPe_LbzdM/mqdefault.jpg",
+     "v": 8333
+    },
+    {
+     "t": "【ホロじゃん】C⁺からB昇格めざしてランクマッチ！！ 【海汐もるふ/Varium】",
+     "c": "Molf Ch. 海汐もるふ",
+     "ci": "UCyVypf7vg9KqoDiXkDIvetg",
+     "u": "https://www.youtube.com/watch?v=FTlCJSQLN7U",
+     "th": "https://i.ytimg.com/vi/FTlCJSQLN7U/mqdefault.jpg",
+     "v": 6065
+    },
+    {
+     "t": "【ホロじゃん】1時間ちょいだけ！！ホロじゃん！！【#ホロじゃん】※ネタバレあり #初見歓迎  ＃vtuber #麻雀",
+     "c": "ゆんちゅる@宝石彫留職人・VPL5期生麻雀新人VTuber",
+     "ci": "UCwB-qeplyIBQ5McR2V-XG-A",
+     "u": "https://www.youtube.com/watch?v=8M_0WfF2uX4",
+     "th": "https://i.ytimg.com/vi/8M_0WfF2uX4/mqdefault.jpg",
+     "v": 1420
+    },
+    {
+     "t": "【ホロライブ麻雀】視聴者参加型三麻　初心者・初見さん歓迎！【ホロじゃん / 麻雀 / Vtuber】",
+     "c": "三十三凛音レトロゲーム麻雀ch.",
+     "ci": "UCcRKxFSu_EibeP2b9myjaNw",
+     "u": "https://www.youtube.com/watch?v=Sv9xZ3EKX74",
+     "th": "https://i.ytimg.com/vi/Sv9xZ3EKX74/mqdefault.jpg",
+     "v": 737
+    },
+    {
+     "t": "【#ホロじゃん】質問大歓迎！リハビリ段位戦※ネタバレ注意【#段位戦】",
+     "c": "皇マリア@VTuber",
+     "ci": "UCfooUnd8xgsYl-FlHXlpZMA",
+     "u": "https://www.youtube.com/watch?v=yQl-Go8CQAo",
+     "th": "https://i.ytimg.com/vi/yQl-Go8CQAo/mqdefault.jpg",
+     "v": 675
+    },
+    {
+     "t": "【ホロじゃん /参加型】初見さん初心者さん超大歓迎💜負けられないんだよ！麻雀の参加型です。三麻でも人数多かったら4人でも。いないときはランクマ。勝ちにいくんだよ！楽しく遊びましょう✨【#ホロじゃん 】",
+     "c": "光希みい Koki_Mi ch. ",
+     "ci": "UCxBR40sefJRSp0hE4tm_8Gg",
+     "u": "https://www.youtube.com/watch?v=wn50bTF8SgY",
+     "th": "https://i.ytimg.com/vi/wn50bTF8SgY/mqdefault.jpg",
+     "v": 533
+    },
+    {
+     "t": "【ホロじゃん/ランクマッチ】目指すは最高段位！ホロライブの麻雀でも頂点を目指す！【南風乃てつん】",
+     "c": "南風乃てつん-Haeno Tetsun-",
+     "ci": "UCDtmjwjkN3WgjTeMBWn_m2w",
+     "u": "https://www.youtube.com/watch?v=CkG0l_mir4E",
+     "th": "https://i.ytimg.com/vi/CkG0l_mir4E/mqdefault.jpg",
+     "v": 421
+    }
+   ],
+   "orgs": {
+    "個人・その他": 18,
+    "個人勢": 1
+   },
+   "spark": [
+    17.0,
+    19.5,
+    19.5,
+    13.0,
+    22.0,
+    18.0,
+    17.5
+   ],
+   "p_videos": 12,
+   "p_channels": 15,
+   "p_views": 77,
+   "score": 35.8,
+   "base": 18.2,
+   "growth": 0.99,
+   "steam": null,
+   "amazon": null,
+   "rank": 27,
+   "mv": {
+    "t": "in",
+    "p": 32
+   }
+  },
+  {
+   "game": "鉄拳8",
+   "canonical": "鉄拳8",
+   "videos": 22,
+   "n": 21.5,
+   "raw": 25,
+   "channels": 20,
+   "views": 34368,
+   "streams": [
+    {
+     "t": "【鉄拳8:Tekken8】いったんウロボロスまで【初見コメント歓迎】",
+     "c": "TaiHeiYo",
+     "ci": "UC7EfcqUK_3SJV9wj9kM30_A",
+     "u": "https://www.youtube.com/watch?v=346y7YzANt8",
+     "th": "https://i.ytimg.com/vi/346y7YzANt8/mqdefault.jpg",
+     "v": 3336
+    },
+    {
+     "t": "【鉄拳８】州光もリーと同じぐらい使えるようになりたいから練習再開！【初心者さん質問歓迎】",
+     "c": "佐藤芸術@MIGIABARABONE",
+     "ci": "UCBmDWDJOPrsUSnkvNJCpBSw",
+     "u": "https://www.youtube.com/watch?v=v38kgwwcN0s",
+     "th": "https://i.ytimg.com/vi/v38kgwwcN0s/mqdefault.jpg",
+     "v": 1993
+    },
+    {
+     "t": "本日20:30～SHO拳カップ実況します！鉄拳8 シーズン3",
+     "c": "ゲンヤ Genya",
+     "ci": "UCZbjt_lZLiGcGTDw2zzjrQQ",
+     "u": "https://www.youtube.com/watch?v=ZUHb4rb1-WE",
+     "th": "https://i.ytimg.com/vi/ZUHb4rb1-WE/mqdefault.jpg",
+     "v": 1141
+    },
+    {
+     "t": "【TEKKEN8】まったりリハビリ配信　2026/12/10",
+     "c": "バチちゃんねる",
+     "ci": "UCngNDmTKf84FZn4aoc5uZlQ",
+     "u": "https://www.youtube.com/watch?v=HZinIfOqwO0",
+     "th": "https://i.ytimg.com/vi/HZinIfOqwO0/mqdefault.jpg",
+     "v": 938
+    },
+    {
+     "t": "【鉄拳8】神湊しおさんに鉄拳を布教するよ！！！！【質問・初見歓迎】",
+     "c": "ser【さー】",
+     "ci": "UCODjkneqMTXACYUazE_rzEA",
+     "u": "https://www.youtube.com/watch?v=o_qIzbUBL4U",
+     "th": "https://i.ytimg.com/vi/o_qIzbUBL4U/mqdefault.jpg",
+     "v": 340
+    },
+    {
+     "t": "【 #鉄拳8 / #TEKKEN8 】Yes,I'm an アマチュアだが出すプロ根性【 #リロイ / #LEROY 】",
+     "c": "Kidoo Ch.キドゥー",
+     "ci": "UCNKswgnQ4i9SGiUUjMQRZPg",
+     "u": "https://www.youtube.com/watch?v=_o2tEIHzQqY",
+     "th": "https://i.ytimg.com/vi/_o2tEIHzQqY/mqdefault.jpg",
+     "v": 309
+    },
+    {
+     "t": "【Tekken8】ミアリズランクマ！破壊神壱目指す！　#ゲーム実況  #鉄拳8＃MIARYZO#미아리조＃철권8 ＃豚咲あおい＃新人vtuber",
+     "c": "豚咲あおい_TomisakiAoi",
+     "ci": "UC1_huUu2dGfQX-gjtXWQL8w",
+     "u": "https://www.youtube.com/watch?v=Ytc-AsERGYY",
+     "th": "https://i.ytimg.com/vi/Ytc-AsERGYY/mqdefault.jpg",
+     "v": 276
+    },
+    {
+     "t": "【#鉄拳8】浅瀬の鉄拳8エンジョイ勢が集まって遊んでいきます #視聴者参加型 #格闘ゲーム #tekken8 #鉄拳 #tekken #初心者歓迎 #初見大歓迎 #初見歓迎",
+     "c": "蜂蜜みのり / Fighting Games CH",
+     "ci": "UC4DxwbsR9KZSXTom5p_d9sA",
+     "u": "https://www.youtube.com/watch?v=owwbILLWjz0",
+     "th": "https://i.ytimg.com/vi/owwbILLWjz0/mqdefault.jpg",
+     "v": 269
+    }
+   ],
+   "orgs": {
+    "個人・その他": 25
+   },
+   "spark": [
+    17.5,
+    12.0,
+    18.5,
+    17.0,
+    11.5,
+    14.0,
+    21.5
+   ],
+   "p_videos": 15,
+   "p_channels": 17,
+   "p_views": 72,
+   "score": 35.6,
+   "base": 15.1,
+   "growth": 1.46,
+   "steam": "https://store.steampowered.com/search/?term=%E9%89%84%E6%8B%B38",
+   "amazon": null,
+   "rank": 28,
+   "mv": {
+    "t": "in",
+    "p": 33
    }
   },
   {
@@ -3832,18 +3835,18 @@
     "個人・その他": 14
    },
    "spark": [
-    16.5,
-    12.5,
+    17.5,
+    11.5,
     8.0,
     12.5,
     17.0,
     9.5,
     14.0
    ],
-   "p_videos": 12,
+   "p_videos": 10,
    "p_channels": 12,
    "p_views": 78,
-   "score": 35.1,
+   "score": 34.5,
    "base": 12.7,
    "growth": 1.1,
    "steam": "https://store.steampowered.com/search/?term=%E3%82%A2%E3%83%BC%E3%82%AF%E3%83%8A%E3%82%A4%E3%83%84%EF%BC%9A%E3%82%A8%E3%83%B3%E3%83%89%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89",
@@ -3940,10 +3943,10 @@
     11.0,
     17.0
    ],
-   "p_videos": 14,
+   "p_videos": 12,
    "p_channels": 13,
    "p_views": 75,
-   "score": 35.0,
+   "score": 34.4,
    "base": 18.2,
    "growth": 0.93,
    "steam": null,
