@@ -1336,6 +1336,21 @@
   ]
  },
  {
+  "name": "ATV Proving Grounds",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-02-11",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Racing",
+   "Sport",
+   "Indie"
+  ]
+ },
+ {
   "name": "Abandoned Below",
   "alias": [
    "AbandonedBelow.exe"
@@ -4320,6 +4335,19 @@
   ]
  },
  {
+  "name": "Arrow Escape",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-31",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Puzzle"
+  ]
+ },
+ {
   "name": "Arrow Grid Escape",
   "alias": [],
   "pop": 0,
@@ -4550,21 +4578,6 @@
   ],
   "g": [
    "Hack and slash/Beat 'em up",
-   "Indie"
-  ]
- },
- {
-  "name": "Ash and Flame",
-  "alias": [],
-  "pop": 0,
-  "y": 2027,
-  "d": "2027-03-16",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Adventure",
    "Indie"
   ]
  },
@@ -5583,19 +5596,6 @@
   "g": [
    "Role-playing (RPG)",
    "Indie"
-  ]
- },
- {
-  "name": "Avtosh: Baku Drift",
-  "alias": [
-   "Avtosh"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-11",
-  "g": [
-   "Racing",
-   "Simulator"
   ]
  },
  {
@@ -7208,6 +7208,21 @@
    "Simulator",
    "Strategy",
    "Indie"
+  ]
+ },
+ {
+  "name": "BioShock Infinite: Legacy Edition",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Shooter",
+   "Adventure"
   ]
  },
  {
@@ -9497,12 +9512,17 @@
  },
  {
   "name": "C.L.T.",
-  "alias": [],
+  "alias": [
+   "CLT.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-11-24",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Adventure"
   ]
  },
  {
@@ -10791,6 +10811,16 @@
   "g": [
    "Role-playing (RPG)",
    "Indie"
+  ]
+ },
+ {
+  "name": "Caves of Qud: Diaspora",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-09",
+  "p": [
+   "pc"
   ]
  },
  {
@@ -14797,23 +14827,6 @@
   ]
  },
  {
-  "name": "DNA Fight",
-  "alias": [
-   "DnaFight.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-11",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Fighting",
-   "Role-playing (RPG)",
-   "Indie"
-  ]
- },
- {
   "name": "DNA Nemesis",
   "alias": [
    "DNA NEMESIS"
@@ -15992,21 +16005,6 @@
   "g": [
    "Hack and slash/Beat 'em up",
    "Arcade"
-  ]
- },
- {
-  "name": "Decommission Protocol",
-  "alias": [],
-  "pop": 0,
-  "y": 2027,
-  "d": "2027-03-16",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -21284,6 +21282,20 @@
   "g": [
    "Adventure",
    "Indie"
+  ]
+ },
+ {
+  "name": "Eternal Versus",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-31",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Real Time Strategy (RTS)",
+   "Strategy"
   ]
  },
  {
@@ -26807,6 +26819,21 @@
   ]
  },
  {
+  "name": "GlopShot",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-12",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Shooter",
+   "Indie",
+   "Arcade"
+  ]
+ },
+ {
   "name": "Glory Hole Barista",
   "alias": [],
   "pop": 0,
@@ -27534,7 +27561,7 @@
    "GTA6",
    "GTAVI"
   ],
-  "pop": 401,
+  "pop": 404,
   "y": 2026,
   "d": "2026-11-19",
   "p": [
@@ -31259,7 +31286,9 @@
  },
  {
   "name": "Horny Orc Alchemist",
-  "alias": [],
+  "alias": [
+   "Horny Orc Alchemist.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-11-28",
@@ -43310,21 +43339,6 @@
   ]
  },
  {
-  "name": "Nathan Run",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-11",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Platform",
-   "Indie",
-   "Arcade"
-  ]
- },
- {
   "name": "Natsuno-Kanata: Prologue",
   "alias": [],
   "pop": 0,
@@ -45359,7 +45373,8 @@
    "console"
   ],
   "g": [
-   "Platform"
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -48427,23 +48442,6 @@
    "pc"
   ],
   "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Phantom Gear",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-12",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Platform",
-   "Hack and slash/Beat 'em up",
    "Adventure",
    "Indie"
   ]
@@ -52592,7 +52590,9 @@
  },
  {
   "name": "Recently Extinct",
-  "alias": [],
+  "alias": [
+   "RecentlyExtinct.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-14",
@@ -55884,24 +55884,6 @@
   "pop": 0,
   "y": 2026,
   "d": "2026-11-26"
- },
- {
-  "name": "Scarecrow: 90s Crime Story",
-  "alias": [
-   "Scarecrow",
-   "ScarecrowRun.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-12",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie",
-   "Visual Novel"
-  ]
  },
  {
   "name": "Scarface: The World Is Yours - XBE Recomp",
@@ -63568,6 +63550,21 @@
   ]
  },
  {
+  "name": "Tabulakas II: RogueClicker",
+  "alias": [
+   "Tabulakas 2"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-10",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Strategy"
+  ]
+ },
+ {
   "name": "Tails & Talons",
   "alias": [
    "Balaspire"
@@ -65443,7 +65440,8 @@
   "d": "2027-03-18",
   "p": [
    "console"
-  ]
+  ],
+  "keep": 1
  },
  {
   "name": "The Echo of MeMe: For You Adrift in the Sea of Reveries",
@@ -65951,6 +65949,21 @@
   ],
   "g": [
    "Role-playing (RPG)",
+   "Adventure"
+  ]
+ },
+ {
+  "name": "The Hidden Staircase",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-08",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Point-and-click",
+   "Puzzle",
    "Adventure"
   ]
  },
@@ -68492,18 +68505,6 @@
   ]
  },
  {
-  "name": "Tidy Room",
-  "alias": [
-   "Tidy Room!"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-11",
-  "g": [
-   "Puzzle"
-  ]
- },
- {
   "name": "Tidy Slot Cars",
   "alias": [],
   "pop": 0,
@@ -68839,6 +68840,20 @@
   ]
  },
  {
+  "name": "Till the Field",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-29",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Indie"
+  ]
+ },
+ {
   "name": "Time Commando",
   "alias": [],
   "pop": 0,
@@ -69073,6 +69088,19 @@
   "g": [
    "Simulator",
    "Indie"
+  ]
+ },
+ {
+  "name": "Tiny Tidy Rooms",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-31",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Puzzle"
   ]
  },
  {
@@ -72136,6 +72164,21 @@
   ]
  },
  {
+  "name": "Valka",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Hack and slash/Beat 'em up",
+   "Adventure"
+  ]
+ },
+ {
   "name": "Valkyrie Rising: Hordes of Ragnarök",
   "alias": [
    "Thrud - Valkyrie Rising"
@@ -73356,21 +73399,6 @@
    "Simulator",
    "Adventure",
    "Indie"
-  ]
- },
- {
-  "name": "Wandering Sword",
-  "alias": [
-   "逸剑风云决 (中日英韩文版) - A Tale of a Young Swordsman"
-  ],
-  "pop": 0,
-  "y": 2027,
-  "d": "2027-03-18",
-  "p": [
-   "console"
-  ],
-  "g": [
-   "Role-playing (RPG)"
   ]
  },
  {
@@ -75868,22 +75896,6 @@
    "pc"
   ],
   "g": [
-   "Indie"
-  ]
- },
- {
-  "name": "Xplorite",
-  "alias": [],
-  "pop": 0,
-  "y": 2027,
-  "d": "2027-03-18",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Platform",
-   "Adventure",
    "Indie"
   ]
  },
