@@ -245,6 +245,11 @@ h1{{font-size:1.5em}}.lead{{color:#555}}.rec{{background:#f5f5f5;padding:1em 1.5
     out = Path(f"/tmp/hayarige-matome-preview-{k}.html")
     out.write_text(doc, encoding="utf-8")
     print(f"プレビュー: {out}")
+    # サイトを作るときと同じ確かめ。ここで引っかかると、その週・月のまとめは
+    # サイトに載らない（Bluesky の投稿だけ出てしまう。2026-12-14）
+    from build_site import check_special
+    for x in check_special(c):
+        print(f"⚠️ このままではサイトに載りません: {x}")
 
 
 def main():

@@ -128,6 +128,17 @@ BAD_SOURCE = [
     "search.yahoo.co.jp/realtime", "vtuber-matome", "vtubermatome",
 ]
 
+
+def is_bad_source(u):
+    """出典のURLが BAD_SOURCE に当たるか。
+
+    記事IDのような長い英数字の並びは外してから見る。Yahoo!ニュースの
+    記事ID「…afd32fc2955…」に「fc2」が入っていて、まとめ扱いされ
+    週まとめがサイトに載らなかった（2026-12-14）。
+    """
+    x = re.sub(r"[0-9a-z]{16,}", "", u.lower())
+    return any(ng in x for ng in BAD_SOURCE)
+
 MIN_BODY, MAX_BODY = 120, 480
 # 「今日の見どころ」（notes）。急上昇のカードの上に並ぶ短い行。
 # 長くすると、そこだけで読み終わってしまってカードを見なくなる。
@@ -720,10 +731,8 @@ def validate(col):
         if not re.match(r"^https?://", u):
             bad.append(f"出典のURLが不正です: {u!r}")
             continue
-        for ng in BAD_SOURCE:
-            if ng in u.lower():
-                bad.append(f"まとめ・二次情報を出典にしています: {u}")
-                break
+        if is_bad_source(u):
+            bad.append(f"まとめ・二次情報を出典にしています: {u}")
     return bad
 
 

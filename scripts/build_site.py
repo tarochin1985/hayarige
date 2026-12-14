@@ -17,7 +17,7 @@ from pathlib import Path
 from urllib.parse import quote, quote_plus
 from common import DATA, SITE, JST, log, read_json, write_json, today, column_frame
 import match as M
-from check_column import load_valid, HEDGE, BAD_SOURCE
+from check_column import load_valid, HEDGE, BAD_SOURCE, is_bad_source
 
 DAYS = 7
 MIN_FOR_MOMENTUM = 3          # 急上昇の対象にする最低本数（少数のブレを弾く）
@@ -1636,10 +1636,8 @@ def check_special(c):
         if not re.match(r"^https?://", u):
             bad.append(f"出典のURLが不正です: {u!r}")
         else:
-            for ng in BAD_SOURCE:
-                if ng in u.lower():
-                    bad.append(f"まとめ・二次情報を出典にしています: {u}")
-                    break
+            if is_bad_source(u):
+                bad.append(f"まとめ・二次情報を出典にしています: {u}")
     return bad
 
 
