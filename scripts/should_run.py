@@ -108,14 +108,14 @@ def read_mark():
 
 def judge(now, event):
     """(走るか, 理由) を返す。"""
-    if event != "schedule":
+    if event not in ("schedule", "auto"):
         return True, f"手で回したぶん（{event}）なので、そのまま走ります。"
     last, src = read_mark()
     if last is None:
         return True, "取り込みの記録がまだありません。走ります。"
     gap = now - last
     hours = gap.total_seconds() / 3600
-    doko = {"schedule": "定期実行", "workflow_dispatch": "手動"}.get(src, src or "不明")
+    doko = {"schedule": "定期実行", "workflow_dispatch": "手動", "auto": "外からの自動"}.get(src, src or "不明")
     if slot_of(last) == slot_of(now):
         return False, (f"同じ枠（{slot_of(now)}）で、すでに {last.astimezone(JST):%H:%M} に"
                        f"{doko}で取り込んでいます（{hours:.1f}時間前）。"
@@ -151,6 +151,12 @@ def main():
     a = ap.parse_args()
 
     event = a.event or os.environ.get("GITHUB_EVENT_NAME") or "workflow_dispatch"
+    # ★2026-12-15：外のサービス（cron-job.org など）から決まった時刻に
+    #   workflow_dispatch で起こす形を足した。そのときは auto=yes が付いてくる。
+    #   手で回したぶんとは違って、定期実行と同じく関所を通す
+    #   （同じ枠で GitHub の定期実行とどちらか先に来たほうだけが取りに行く）。
+    if event == "workflow_dispatch" and os.environ.get("AUTO") == "yes":
+        event = "auto"
     if a.test:
         now = datetime.fromisoformat(a.test.replace("Z", "+00:00"))
         if now.tzinfo is None:

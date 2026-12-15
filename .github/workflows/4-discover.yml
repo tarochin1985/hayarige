@@ -25,15 +25,72 @@ name: 4. 新しいチャンネルを探す（毎日・自動）
 #   どちらも data/channels_enriched.json を書き換えるので、
 #   同時に走ると最後の push がぶつかる。後から来たほうが待つ。
 on:
-  schedule:
-    # 日本時間 12:23。朝の更新（3時台〜）と夜の更新（17時台〜）のあいだ。
-    # GitHubの定期実行は1〜4時間おくれるので、遅れても夜の更新の前に
-    # 終わることが多い。重なったら concurrency で順番待ちになる。
-    - cron: "23 3 * * *"
+  # ★2026-12-15：定期実行（日本時間 12:23 に呼びかけ）をやめて、
+  #   「3. 毎日の更新」が終わったら続けて走る形にした。
+  #
+  #   GitHub の定期実行の遅れが伸びて、12:23 の呼びかけが実際に走るのは
+  #   翌日の 2〜5時になっていた（12-10〜12-15。11月は 21時ごろだった）。
+  #   探索と朝の更新は同じ順番待ち（concurrency）にいるので、**探索が明け方に
+  #   走ると、朝の更新がその後ろで待たされる**。12-11・12-12・12-15 は
+  #   朝の更新が11時を過ぎても来なかった。
+  #
+  #   「毎日の更新」が終わった直後なら、順番待ちは空いている。
+  #   1日1回にするため、下の「今日もう探したか」で止める（前回から20時間）。
+  #   search.list の1日の上限は太平洋時間の0時（日本時間17時）で戻るので、
+  #   20時間あけておけば同じ日に2回使うことはない。
+  workflow_run:
+    workflows: ["3. 毎日の更新"]
+    types: [completed]
   workflow_dispatch:
 
 jobs:
+  # ---------------------------------------------------------------- 関所
+  # 順番待ち（concurrency）に入る前に、走るかどうかだけ決める。
+  # 止まるときは順番待ちに並ばないので、朝の更新を待たせない。
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.g.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: data/last_discover.json
+          sparse-checkout-cone-mode: false
+      - name: 今日もう探したか
+        id: g
+        env:
+          EV: ${{ github.event_name }}
+          UP: ${{ github.event.workflow_run.event }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import datetime, timezone, timedelta
+          go = "yes"
+          if os.environ["EV"] == "workflow_run":
+              if os.environ.get("UP") == "push":
+                  # push で走った「毎日の更新」（サイトを作り直すだけ）のあとは探さない
+                  go, why = "no", "push で走った更新のあとなので探しません"
+              else:
+                  try:
+                      at = datetime.fromisoformat(json.load(open("data/last_discover.json", encoding="utf-8"))["at"])
+                      h = (datetime.now(timezone.utc) - at).total_seconds() / 3600
+                      if h < 20:
+                          go, why = "no", f"前の探索から {h:.1f} 時間しかたっていないので探しません"
+                      else:
+                          why = f"前の探索から {h:.1f} 時間たったので探します"
+                  except Exception as e:
+                      why = f"前の探索の記録が読めないので探します（{e}）"
+          else:
+              why = "手で回したので必ず探します"
+          print(why)
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"go={go}\n")
+          PY
+
   discover:
+    needs: gate
+    if: ${{ needs.gate.outputs.go != 'no' }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     permissions:
@@ -85,6 +142,8 @@ jobs:
           #   （11-21 の朝、push が2回続いて更新が2つ重なり、data/ と site/ の205ファイルが壊れた）。
           #   いまは **先に commit してから取り込む。ぶつかったら取り込みをやめて、失敗で止まる。**
           #   壊れたものは絶対に push しない。止まっても前のサイトがそのまま残るだけ。
+          # 次の「今日もう探したか」のために、探した時刻を残す（2026-12-15）
+          python -c "import json,datetime;json.dump({'at':datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')},open('data/last_discover.json','w',encoding='utf-8'))"
           git add data/
           git diff --staged --quiet || git commit -m "チャンネル探索（自動）"
           for i in 1 2 3 4 5; do

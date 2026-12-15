@@ -164,6 +164,19 @@ on:
         default: "yes"
         type: choice
         options: ["yes", "no"]
+      auto:
+        # ★2026-12-15：外のサービス（cron-job.org など）から決まった時刻に起こすときに yes。
+        #   yes だと「手で回したぶん」ではなく定期実行と同じ扱いになり、関所
+        #   （scripts/should_run.py）を通る。手で回すときは no のままでよい。
+        description: "外からの自動の呼び出し（手で回すときは no のまま）"
+        required: false
+        default: "no"
+        type: choice
+        options: ["no", "yes"]
+
+# 外から起こしたかどうかを、関所（should_run.py）に渡す
+env:
+  AUTO: ${{ inputs.auto }}
 
 jobs:
   # ---------------------------------------------------------------- 関所
