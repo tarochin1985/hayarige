@@ -282,6 +282,45 @@ def section_rising_check(out, data):
         out += rows[:15]
 
 
+# 拾いすぎの見張り（2026-12-17）。辞書の穴は「拾えていない」しか見ないので、
+# ふつうの言葉がゲーム名として当たる間違い（12-16『おかえり』＝雑談枠の挨拶）は
+# たろちんさんが目で見つけるしかなかった。題の中身から怪しいものだけ出す。
+_CHAT = re.compile(r"雑談|歌枠|朝活|作業|ASMR|凸待ち|お知らせ|おしゃべり|晩酌|Free ?Chat|freetalk|フリートーク|初見さん歓迎", re.I)
+_OPEN, _CLOSE = "【『「[〖〔（(《", "】』」]〗〕）)》"
+
+
+def _in_brackets(name, title):
+    """ゲーム名が【】『』などの括弧の中にあるか（ふつうはゲーム名を括弧に入れる）。"""
+    c = M.compact(name)
+    for seg in re.findall(f"[{re.escape(_OPEN)}]([^{re.escape(_CLOSE)}]*)[{re.escape(_CLOSE)}]", title):
+        if c and c in M.compact(seg):
+            return True
+    return False
+
+
+def section_overmatch(out, data):
+    """急上昇・広がり・ランキングで「拾いすぎかも」を出す。
+    ・題の半分以上が雑談・歌枠などで、ゲーム名が括弧に入っている題が半分未満
+    ・ゲーム名がひらがな・カタカナだけの短い言葉（2〜6字）で、括弧に入っている題が3割未満
+    11/15〜12/16 の data.json で試して、出たのは『おかえり』と数件だけ。"""
+    rows = []
+    for k in ("rising", "spread", "ranking"):
+        for r in data.get(k) or []:
+            name = r["game"]
+            ts = [s.get("t") or "" for s in (r.get("streams") or [])]
+            if len(ts) < 2:
+                continue
+            chat = sum(bool(_CHAT.search(t)) for t in ts) / len(ts)
+            br = sum(_in_brackets(name, t) for t in ts) / len(ts)
+            kana = bool(re.fullmatch(r"[ぁ-んァ-ンー]{2,6}", M.compact(name)))
+            if (chat >= 0.5 and br < 0.5) or (kana and br < 0.3):
+                rows.append(f"  {k} {name}（{len(ts)}本中 雑談など{chat:.0%}・括弧に名前{br:.0%}）例: "
+                            + " ／ ".join(f"「{t[:45]}」" for t in ts[:2]))
+    if rows:
+        out.append("⚠️拾いすぎかも（ふつうの言葉がゲーム名として当たっていないか読む。ゲームの配信なら何もしない）:")
+        out += rows[:10]
+
+
 # ---------------------------------------------------------------- 3. 紹介ツイートの材料
 def voices(name, leads):
     st = (leads.get("steam") or {}).get(name)
@@ -453,6 +492,7 @@ def main():
     section_misses(out, leads, data, today)
     out.append("")
     section_rising_check(out, data)
+    section_overmatch(out, data)
     out += ["", "## 3. 紹介ツイートの材料（今日のコラムの主役は除いた。大作・常連を外すのは窓）"]
     section_tweet(out, data, leads, today)
     out += ["", "## 4. コラムの材料"]
