@@ -13813,7 +13813,9 @@
  },
  {
   "name": "Crack Toss!",
-  "alias": [],
+  "alias": [
+   "Crack-Toss.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-19",
@@ -15869,6 +15871,23 @@
   ],
   "g": [
    "Indie"
+  ]
+ },
+ {
+  "name": "Dead Letters in December",
+  "alias": [
+   "DEAD LETTERS IN DECEMBER"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-18",
+  "p": [
+   "pc",
+   "console"
+  ],
+  "g": [
+   "Indie",
+   "Visual Novel"
   ]
  },
  {
@@ -18645,6 +18664,19 @@
   ]
  },
  {
+  "name": "Donut Killer",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-14",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie"
+  ]
+ },
+ {
   "name": "Don’t Return to Wonderland",
   "alias": [],
   "pop": 0,
@@ -19072,24 +19104,6 @@
   "g": [
    "Adventure",
    "Visual Novel"
-  ]
- },
- {
-  "name": "Dravora",
-  "alias": [
-   "Dravora.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-17",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Strategy",
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -19854,7 +19868,8 @@
   "y": 2026,
   "d": "2026-12-04",
   "p": [
-   "pc"
+   "pc",
+   "console"
   ],
   "g": [
    "Role-playing (RPG)",
@@ -26055,22 +26070,6 @@
    "Hack and slash/Beat 'em up",
    "Indie",
    "Arcade"
-  ]
- },
- {
-  "name": "Game Shelver 99: I Must Organize My Steam Library and Defend It Against Pirates With a Shotgun",
-  "alias": [
-   "Game Shelver 99"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-17",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Indie"
   ]
  },
  {
@@ -33424,7 +33423,9 @@
  },
  {
   "name": "Iona's Island",
-  "alias": [],
+  "alias": [
+   "IonasIsland.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-11-19",
@@ -35720,6 +35721,13 @@
   ]
  },
  {
+  "name": "Kitty Home: Cozy Cat Life",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-17"
+ },
+ {
   "name": "Kloa: Child of the Forest",
   "alias": [],
   "pop": 0,
@@ -36915,23 +36923,6 @@
   ]
  },
  {
-  "name": "Leverage Real Estate Simulator",
-  "alias": [
-   "LeverageRealEstateSimulator.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-17",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Strategy",
-   "Indie"
-  ]
- },
- {
   "name": "Leviathan: Rhino",
   "alias": [],
   "pop": 0,
@@ -37241,22 +37232,6 @@
    "Puzzle",
    "Role-playing (RPG)",
    "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Link Loop",
-  "alias": [
-   "LinkLoop.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-17",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Puzzle",
    "Indie"
   ]
  },
@@ -42373,24 +42348,6 @@
   ]
  },
  {
-  "name": "Muster",
-  "alias": [
-   "MUSTER",
-   "muster.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-17",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
-   "Strategy",
-   "Indie"
-  ]
- },
- {
   "name": "Muxi: Frostpass",
   "alias": [
    "幕隙 · 霜关无籍"
@@ -43549,7 +43506,10 @@
  },
  {
   "name": "Neoverse 2: Companion Star",
-  "alias": [],
+  "alias": [
+   "无尽宇宙2：伴星",
+   "無盡宇宙2：伴星"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-15",
@@ -50668,6 +50628,22 @@
   ]
  },
  {
+  "name": "Public Backrooms",
+  "alias": [
+   "start_protected_game.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-08",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
   "name": "Pudding Escape Super Jelly",
   "alias": [],
   "pop": 0,
@@ -52214,7 +52190,7 @@
   "alias": [
    "Reanimal: The Expanded World - Chapter 2"
   ],
-  "pop": 0,
+  "pop": 1,
   "y": 2026,
   "d": "2026-12-15",
   "p": [
@@ -52478,6 +52454,23 @@
   ],
   "g": [
    "Adventure"
+  ]
+ },
+ {
+  "name": "Redressement",
+  "alias": [
+   "Redressement.exe"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-11",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Strategy",
+   "Turn-based strategy (TBS)",
+   "Indie"
   ]
  },
  {
@@ -55563,7 +55556,9 @@
  },
  {
   "name": "Saurora",
-  "alias": [],
+  "alias": [
+   "EACLauncher.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-11-28",
@@ -55571,7 +55566,9 @@
    "pc"
   ],
   "g": [
-   "Simulator"
+   "Simulator",
+   "Adventure",
+   "Indie"
   ]
  },
  {
@@ -60681,18 +60678,6 @@
   ]
  },
  {
-  "name": "Squomb",
-  "alias": [
-   "Squomb.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-17",
-  "p": [
-   "pc"
-  ]
- },
- {
   "name": "St. Mary's 1985",
   "alias": [],
   "pop": 0,
@@ -63672,6 +63657,21 @@
   ],
   "g": [
    "Strategy"
+  ]
+ },
+ {
+  "name": "Taco Fortuna",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-15",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Puzzle",
+   "Simulator",
+   "Indie"
   ]
  },
  {
@@ -69640,23 +69640,6 @@
   ]
  },
  {
-  "name": "Tomider",
-  "alias": [
-   "TOMIDER.exe",
-   "TOMIDER"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-17",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Tontics: Gallery Heist",
   "alias": [],
   "pop": 0,
@@ -74614,7 +74597,9 @@
  },
  {
   "name": "Whispers From Below",
-  "alias": [],
+  "alias": [
+   "Whispers From Below.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-15",
@@ -75092,6 +75077,19 @@
    "Role-playing (RPG)",
    "Simulator",
    "Indie"
+  ]
+ },
+ {
+  "name": "Wing of Meris",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-18",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)"
   ]
  },
  {
