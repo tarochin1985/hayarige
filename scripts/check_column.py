@@ -250,21 +250,65 @@ def recent_heads(day, n=5):
     return out
 
 
+# ★2026-12-17 たろちんさん: 見出しの「形」が続くのは問題ではない。
+#   > 適切なボキャブラリーを選択できていれば形自体は被っていてもいいし、
+#   > メディアごとの特色ってむしろそういう文体が統一されているところにある
+#   なので形の ⚠️ はやめて、**同じ言葉（決まり文句）を直近の見出しで使い回していないか**を見る。
+#   形の札（head_shape）は直近の見出しを並べるときの目安としてだけ残す。
+HEAD_WORD = re.compile(r"[一-龥々]{2,}|[ァ-ヴー]{3,}|[A-Za-z]{3,}")
+# どの日にも出てきて当たり前の語と、ゲームの種類・事実を言う語。使い回しとは数えない
+# （「ホラー」「無料」はそのゲームを言うのに要る。見たいのは「ワンオペ」「スローライフ」のような決まり文句）
+HEAD_WORD_SKIP = {"配信", "配信者", "ゲーム", "プレイ", "みんな", "新作", "無料", "協力", "対戦", "発売",
+                  "ホラー", "アクション", "シミュレーション", "パズル", "ローグライク", "サバイバル",
+                  "RPG", "FPS", "TPS", "MMO", "DLC", "スマホ"}
+
+
+def head_words(head):
+    """見出しの中の、漢字2字以上・カタカナ3字以上・英字3字以上の語。
+    「」『』の中（配信者の言葉の引用）は数えない。"""
+    _, body = head_tag(str(head or ""))
+    body = re.sub(r"[「『][^」』]*[」』]", "", body)
+    return set(HEAD_WORD.findall(body)) - HEAD_WORD_SKIP
+
+
+SHOW_WORD_REPEAT = False
+
+
 def shape_check(head, day):
-    """直近と同じ形ばかりになっていないかを見る。"""
-    if not head or not day:
+    """直近7日の見出しと同じ言葉を使い回していないかを見る（関数の名前は昔のまま）。
+    11/19〜12/18 の30本で試して、引っかかったのは「ワンオペ」「スローライフ」「新作」「無料」の4回。"""
+    # ★2026-12-19 たろちんさん: 言葉の使い回しも ⚠️ にしない。
+    #   > 同じ決まり文句でも適切な語彙なら別にいい。「スローライフ」はむしろ一言でジャンルが伝わる
+    #   合う言葉かどうかは機械では決められないので、直近の見出しを並べて見せる（head_history）だけにする。
+    #   下は残しておく（使うときは SHOW_WORD_REPEAT = True）。
+    if not SHOW_WORD_REPEAT or not head or not day:
         return []
-    mine = head_shape(head)
-    rec = recent_heads(day)
-    same = [r for r in rec if r[2] == mine]
+    mine = head_words(head)
     out = []
-    if len(same) >= 3:
-        out.append(f"見出しが「{mine}」で、直近{len(rec)}日のうち{len(same)}日が同じ形です。"
-                   "読点で割らない／言い切りをやめる／口語にする／人を入れる、"
-                   "のどれかで形を変えてください")
-    elif mine.startswith("対句") and "口語" not in mine and "引用" not in mine:
-        out.append(f"見出しが「{mine}」です。**この形がいちばん出やすく、"
-                   "いちばん硬くなります。** ほかの形も1本作って見比べてください")
+    for d, h, _ in recent_heads(day, n=7):
+        same = sorted(mine & head_words(h))
+        if same:
+            out.append(f"見出しの「{'」「'.join(same)}」が、{d[5:]} の見出し「{h}」でも使われています。"
+                       "その日のゲームならではの言葉に換えられないか見てください（そのゲームを言うのにいちばん合う言葉なら、そのままでよい）")
+    return out
+
+
+def word_fix_check(text):
+    """data/columns/言い換え.json に当たる言葉があれば知らせる（不合格にはしない）。"""
+    try:
+        t = json.loads((DATA / "columns" / "言い換え.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    out = []
+    for r in t.get("表") or []:
+        try:
+            ms = [m.group(0) for m in re.finditer(r["✗"], text)]
+        except (re.error, KeyError):
+            continue
+        if not ms or any(w in text for w in (r.get("ok_if") or [])):
+            continue
+        out.append(f"「{ms[0]}」と書いています（{len(ms)}か所）。「{r.get('○', '')}」にしてください。"
+                   f"なぜ: {r.get('なぜ', '')}（data/columns/言い換え.json）")
     return out
 
 
@@ -415,6 +459,10 @@ def style(col, day=""):
             f"書き手の推測の言い回しが{n_guess}か所あります（{'・'.join(g)}）。"
             "1本に2〜3文までが決まりです（EDITORIAL.md 5章C）。"
             "言い切れるところは言い切ってください")
+    # ---- 言い換え表（2026-12-19 たろちんさん）
+    # 「その言葉遣いは違和感ある」と直された言葉を、毎日コツコツ外していく。
+    # EDITORIAL.md に1行ずつ足すと長くなるので、言葉の直しは表にして機械で見る。
+    out += word_fix_check(_all)
     b = [w for w in BUZZ if w in _all]
     if b and not isinstance(col.get("声"), dict):
         out.append(
@@ -549,7 +597,7 @@ def past_columns(game, day):
 
 
 def head_history(day):
-    """直近5日の見出しと、その形を並べる。**毎回必ず出す。**
+    """直近5日の見出しを並べる。**毎回必ず出す。**
 
     朝の窓は前の日に何を書いたかを知らない。だから見本も注意書きも無しで
     毎日書くと、同じ形に戻る（42本で90%が「A、B」になっていた）。
@@ -558,11 +606,10 @@ def head_history(day):
     rec = recent_heads(day)
     if not rec:
         return []
-    out = ["直近の見出しと、その文の形:"]
+    out = ["直近の見出し:"]
     for d, h, sh in rec:
-        out.append(f"      {d[5:]} [{sh}] {h}")
-    out.append("      ★今日はこれと違う形にしてください。"
-               "型は EDITORIAL.md の見出しの章（引用型・圧縮型・落差型・ネタ型）")
+        out.append(f"      {d[5:]} {h}")
+    out.append("      （参考。形や言葉がそろうのは構わない。その日のゲームにいちばん合う言葉を選ぶ）")
     return out
 
 

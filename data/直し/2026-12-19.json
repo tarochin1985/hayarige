@@ -1,0 +1,29 @@
+{
+ "メモ": "2026-12-19 週1の辞書の直し（data/辞書の穴.md のストック。数は 12-19 までのデータで数え直した。fallback=False・企画タグの引き継ぎ込み。scripts/morning.py の recount）。\n\n【別名】\n①『カプセルホテル』→ Capsule Hotel … 19本/19ch のうち7本/7chが落ちていた。Steam app 5591340 の題が「Capsule Hotel | カプセルホテル」（開発 TADAIMA WORKS・販売 RAYBIS GAMES。4Gamer 2026-11-19）。カタログの行（igdb_recent・2026-12-10）と同じもの。\n②『ぷよぷよeスポーツ』→ Puyo Puyo Champions … 19本/6ch のうち17本/6chが落ちていた。4Gamer のタイトルページ「Puyo Puyo Champions / ぷよぷよeスポーツ」（セガ・Steam app 971620）。\n③『テイルズオブジアビス』→ Tales of the Abyss … 32本/10ch のうち27本/10chが落ちていた（GAME Watch。PS2 2005-12-15）。2026-12-11 に発表されたリメイク『テイルズ オブ ジ アビス リプライズ』（2027年発売予定）の反応・ニュースの回もここに入る。辞書の直し方 2-10章（題が同じ・原作の題で書く人がいる → まとめる）に従った。\n④『ヘブバン』『ヘブンバーンズレッド』→ Heaven Burns Red … 14本/3ch が落ちていた。AUTOMATON 2026-11-27 の記事の題『ヘブンバーンズレッド（ヘブバン）』。\n⑤『夜勤事件』→ The Convenience Store … 11本/10ch が全部落ちていた。Steam app 1228520『[Chilla's Art] The Convenience Store | 夜勤事件』（2020-02-17）。\n⑥『リバース：1999』→ Reverse: 1999 … 2本/2ch。全角コロンの綴り（詰めると半角と同じ字）。Ver.4.0 は 2026-12-17 配信。\n⑦『Roll for Order』→ Roll for Order: Sort Every Set! … 1本/1ch。カタログに在る行。Steam で 2026-12-01 発売（CogConnected 2026-11 の記事）。\n\n【新しい行】\n⑧『Rest in Order: Cozy Tomb Tidy Up』（別名 Rest in Order）… 1本/1ch。Steam app 5433010（日本語の体験版 app 5606300「Rest In Order：お墓をきれいに」）。発売日は確かめられなかったので書かない。\n⑨『BOO & BONES: Bring the Village Back to Life』（別名 BOO & BONES・BOO&BONES）… 1本/1ch。Steam app 5418630。発売日は確かめられなかったので書かない。\n⑩『ケンナゲェル -SWORD FLINGER-』（別名 ケンナゲェル）… 10本/9ch が全部落ちていた。トムクリエイト。Steam app 4474400 で 2026-10-15 配信開始、Switch 版は 2026-12-17 発売（GameWith 掲載のプレスリリース・ニンテンドーストア）。発売日はストアの早いほう（Steam）。\n⑪『Resilient』… 11本/8ch が全部落ちていた。Steam app 4112270（中世×ゾンビのコロニー建設。製品版は「近日登場・未定」、体験版 app 5481540 で遊ばれている）。英単語だが、題に resilient を含む11本はすべてこの作品だったので完全一致にはしない。\n⑫『シーオブレムナンツ』（別名 Sea of Remnants）… 8本/7ch が全部落ちていた。『第五人格』の Joker Studio（NetEase）の新作。2026-12-04 から CBT（Game*Spark 2026-11-09）。製品版は未発売。\n⑬『#コンパス【戦闘摂理解析システム】』（別名 #コンパス）… 13本/4ch のうち12本/4chが落ちていた。4Gamer（G036204）と App Store（id1164400646）。NHN PlayArt の iOS／Android 3対3対戦アクション。\n⑭『LINE:ディズニー ツムツム』（別名 ツムツム）… 38本/3ch が全部落ちていた。4Gamer のタイトルページ（G024628）。LINE のスマホ向けパズル（2014年）。\n\n【見落としから消す語】（ゲームの判定には使わない。理由は miss_blocklist.json の _理由）\nマシュマロ（77本/37ch落ち）・新衣装お披露目・誘導枠・クトゥルフ神話TRPG・アナスターシャ・3Dio・縦型雑談・1日目・=PS版・〈物語〉シリーズコラボ・Ceros・弾き語り・CAPCOMミラー配信・ロックマンアニバーサリースペシャル・SZNO主催歌枠リレー・品行崩壊LINEギフト交換会",
+ "別名": {
+  "Capsule Hotel": ["カプセルホテル"],
+  "Puyo Puyo Champions": ["ぷよぷよeスポーツ"],
+  "Tales of the Abyss": ["テイルズオブジアビス"],
+  "Heaven Burns Red": ["ヘブバン", "ヘブンバーンズレッド"],
+  "The Convenience Store": ["夜勤事件"],
+  "Reverse: 1999": ["リバース：1999"],
+  "Roll for Order: Sort Every Set!": ["Roll for Order"],
+  "Rest in Order: Cozy Tomb Tidy Up": ["Rest in Order"],
+  "BOO & BONES: Bring the Village Back to Life": ["BOO & BONES", "BOO&BONES"],
+  "ケンナゲェル -SWORD FLINGER-": ["ケンナゲェル"],
+  "Resilient": ["Resilient Demo"],
+  "シーオブレムナンツ": ["Sea of Remnants"],
+  "#コンパス【戦闘摂理解析システム】": ["#コンパス"],
+  "LINE:ディズニー ツムツム": ["ツムツム"]
+ },
+ "発売日": {
+  "ケンナゲェル -SWORD FLINGER-": "2026-10-15",
+  "Resilient": "未発売",
+  "シーオブレムナンツ": "未発売"
+ },
+ "見落としから消す語": [
+  "マシュマロ", "新衣装お披露目", "誘導枠", "クトゥルフ神話TRPG", "アナスターシャ",
+  "3Dio", "縦型雑談", "1日目", "=PS版", "〈物語〉シリーズコラボ", "Ceros", "弾き語り",
+  "CAPCOMミラー配信", "ロックマンアニバーサリースペシャル", "SZNO主催歌枠リレー", "品行崩壊LINEギフト交換会"
+ ]
+}
