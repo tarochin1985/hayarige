@@ -24,9 +24,13 @@ BRACKETS = [("『", "』", 3), ("〖", "〗", 2), ("【", "】", 2),
 
 
 def norm(s: str) -> str:
+    # 記号・絵文字（│ ┆ 🌈 ★ など）は消すのではなく空白にする（2026-12-22）。
+    # 消すと前後の英字がくっついて「VCR STORY│GTA」が vcrstorygta になり、
+    # 英字の別名の「単語の切れ目」が見えなくなって VCRSTORY が当たらなかった。
+    # 空白は compact() で落ちるので、詰めた形は今までと同じ。
     s = unicodedata.normalize("NFKC", s).lower()
-    return "".join(ch for ch in s
-                   if unicodedata.category(ch)[0] not in ("S", "C") or ch.isascii())
+    return "".join(ch if (unicodedata.category(ch)[0] not in ("S", "C") or ch.isascii()) else " "
+                   for ch in s)
 
 
 def compact(s: str) -> str:
