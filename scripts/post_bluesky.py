@@ -47,6 +47,15 @@ GitHubの Settings → Secrets and variables → Actions に2つ登録する。
   鍵   … 「w/2026-11-30」「m/2026-11」。data/bluesky_posted.json の「まとめ」に残す
 **期間の終わりから MATOME_DAYS 日を過ぎたものは投稿しない**（仕組みを入れた日に、
 昔のまとめを全部投稿しないため。上がるのが遅れた週でも間に合うように7日）。
+
+次に流行るかもしれないゲーム（2026-12-23 たろちんさん「これからは次に流行るかもしれないゲームの
+投稿もブルースカイに自動投稿するようにしたい」）
+------------------------------------------------------------------------------
+data/紹介ツイート.json のうち、**紹介文（"文"）つきで、紹介した日から NEXT_DAYS 日以内**のものを1本ずつ。
+  文   … X と同じ形（1行目「次に流行るかもしれないゲーム👀」・『ゲーム名』・紹介文・タグ・URL）。@ は付けない
+  リンク … 記録の "url"。無ければ data/steam_media.json の Steam のページ。リンクのカード（画像は Steam のヘッダー）
+  鍵   … 「2026-12-24/表示名」。data/bluesky_posted.json の「紹介」に残す
+**紹介文の無い記録（2026-12-22 までの名前だけのもの）や、あとから足した昔の紹介文は投稿しない。**
 """
 import argparse
 import json
@@ -68,6 +77,8 @@ BLOB_MAX = 1000000          # 画像の上限（1,000,000バイト）。Bluesky�
 POST_MAX = 300              # 本文の上限（書記素で300）
 DONE = DATA / "bluesky_posted.json"
 MATOME_DAYS = 7             # 週まとめ・月まとめは、期間の終わりからこの日数までだけ投稿する
+NEXT_DAYS = 3               # 次に流行るかもしれないゲームは、紹介した日からこの日数までだけ投稿する
+NEXT_HEAD = "次に流行るかもしれないゲーム👀"
 JST = timezone(timedelta(hours=9))
 
 # タグの切れ目になる文字。全角の括弧やかぎかっこで終わらないと
@@ -269,6 +280,91 @@ def matome_post(key, slug, f):
     return text, raw, ctype, alt, p if raw else None
 
 
+def next_todo(done, today=None):
+    """まだ Bluesky に出していない「次に流行るかもしれないゲーム」。[(鍵, 記録), …]"""
+    today = today or datetime.now(JST).date()
+    posted = done.get("紹介") or {}
+    raw = read_json(DATA / "紹介ツイート.json", {}) or {}
+    out = []
+    for d, items in sorted(raw.items()):
+        if not str(d)[:1].isdigit():
+            continue
+        try:
+            late = (today - datetime.strptime(d, "%Y-%m-%d").date()).days
+        except ValueError:
+            continue
+        if late > NEXT_DAYS or late < 0:
+            continue
+        for it in items or []:
+            if not isinstance(it, dict) or not str(it.get("文") or "").strip():
+                continue
+            k = f"{d}/{it.get('g')}"
+            if k not in posted:
+                out.append((k, it))
+    return out
+
+
+def next_post(it):
+    """1本ぶんの (本文, 埋め込み用の情報)。本文が長すぎれば None。"""
+    name = str(it.get("g") or "").strip()
+    media = (read_json(DATA / "steam_media.json", {}) or {}).get(name) or {}
+    url = str(it.get("url") or media.get("store") or "").strip()
+    tags = " ".join("#" + str(t).lstrip("#＃") for t in (it.get("tags") or []) if str(t).strip())
+    parts = [f"{NEXT_HEAD}\n『{name}』", str(it["文"]).strip()]
+    if tags:
+        parts.append(tags)
+    if url:
+        parts.append(url)
+    text = "\n\n".join(parts)
+    if len(text) > POST_MAX:
+        log(f"⚠️ {name}: 本文が長すぎます（{len(text)}字／上限 {POST_MAX}）。投稿しません")
+        return None
+    card = {"uri": url, "title": f"『{name}』", "description": str(it["文"]).strip()[:300],
+            "thumb_url": str(media.get("header") or "")} if url else None
+    return text, card
+
+
+def fetch(url):
+    """画像を取ってくる。取れなければ (None, None)。"""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(
+                url, headers={"User-Agent": "hayarige"}), timeout=20) as r:
+            raw = r.read(BLOB_MAX + 1)
+            ctype = r.headers.get_content_type()
+    except Exception as e:  # noqa: BLE001
+        log(f"画像を取れませんでした（{e}）。画像なしのカードにします")
+        return None, None
+    if len(raw) > BLOB_MAX or not ctype.startswith("image/"):
+        return None, None
+    return raw, ctype
+
+
+def send_card(sess, text, card):
+    """リンクのカードつきで1本投稿して、その投稿のURLを返す。card が None なら文だけ。"""
+    handle, token, did = sess
+    record = {"$type": "app.bsky.feed.post", "text": text,
+              "createdAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+              "langs": ["ja"]}
+    fac = facets(text)
+    if fac:
+        record["facets"] = fac
+    if card:
+        ext = {"uri": card["uri"], "title": card["title"], "description": card["description"]}
+        if card.get("thumb_url"):
+            raw, ctype = fetch(card["thumb_url"])
+            if raw:
+                ext["thumb"] = api("com.atproto.repo.uploadBlob", token=token,
+                                   blob=raw, ctype=ctype)["blob"]
+        record["embed"] = {"$type": "app.bsky.embed.external", "external": ext}
+    res = api("com.atproto.repo.createRecord",
+              {"repo": did, "collection": "app.bsky.feed.post", "record": record},
+              token=token)
+    rkey = res.get("uri", "").rsplit("/", 1)[-1]
+    link = f"https://bsky.app/profile/{handle}/post/{rkey}" if rkey else res.get("uri", "")
+    log(f"投稿しました: {link}")
+    return link
+
+
 def main():
     ap = argparse.ArgumentParser(description="その日のコラムをBlueskyに投稿する")
     ap.add_argument("--dry-run", action="store_true",
@@ -278,7 +374,7 @@ def main():
     a = ap.parse_args()
 
     done = read_json(DONE, {}) or {}
-    done.setdefault("_説明", "Blueskyに投稿済みのコラムの日付（投稿済み）と、週まとめ・月まとめの鍵（まとめ）。"
+    done.setdefault("_説明", "Blueskyに投稿済みのコラムの日付（投稿済み）と、週まとめ・月まとめの鍵（まとめ）、次に流行るかもしれないゲーム（紹介）。"
                              "同じものを2回投稿しないために使います。"
                              "消すと、次の更新でもう一度投稿されます。")
     sess = None
@@ -356,6 +452,36 @@ def main():
             return code
         done.setdefault("まとめ", {})[mkey] = send(sess, mtext, raw, ctype, alt)
         done["まとめ"] = dict(sorted(done["まとめ"].items())[-30:])
+        write_json(DONE, done)
+
+    # ---- 次に流行るかもしれないゲーム（2026-12-23〜）
+    try:
+        ntodo = next_todo(done)
+    except Exception as e:  # noqa: BLE001
+        log(f"⚠️ 次に流行るかもしれないゲームを見られませんでした: {e}")
+        ntodo = []
+    for nkey, it in ntodo:
+        got = next_post(it)
+        if not got:
+            continue
+        ntext, card = got
+        log(f"---- 紹介 {nkey} ----")
+        log(ntext)
+        log("--------------")
+        log(f"カード: {card['uri'] if card else 'なし'}／画像: {'あり' if card and card.get('thumb_url') else 'なし'}")
+        if a.dry_run:
+            log("--dry-run なので、投稿していません")
+            continue
+        if sess is None:
+            sess = login()
+        if sess[0] is None:
+            return code
+        try:
+            done.setdefault("紹介", {})[nkey] = send_card(sess, ntext, card)
+        except Exception as e:  # noqa: BLE001
+            log(f"⚠️ {nkey}: 投稿できませんでした: {e}")
+            continue
+        done["紹介"] = dict(sorted(done["紹介"].items())[-60:])
         write_json(DONE, done)
     return code
 

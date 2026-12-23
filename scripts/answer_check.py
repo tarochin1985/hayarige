@@ -110,8 +110,25 @@ def picks():
         if str(day).startswith("_"):
             continue
         for g in games or []:
-            put(g, str(day), "紹介ツイート")
+            # 2026-12-23〜 紹介文つきの {"g": 表示名, "文": …} も書ける
+            put(g.get("g") if isinstance(g, dict) else g, str(day), "紹介ツイート")
     return out
+
+
+def grew(game, d0, s0, gd, tot, days, dn, inv):
+    """d0 の 3〜21日後に条件どおり伸びた最初の日 (日, チャンネル数, その日の全体, 何日後)。無ければ None。
+    サイトの「次に流行るかもしれないゲーム」の『その後』にも使う（scripts/next_picks.py）。"""
+    for d in days:
+        gap = (_d(d) - _d(d0)).days
+        if gap < DAYS_FROM:
+            continue
+        if gap > DAYS_TO:
+            break
+        c = _channels(gd, d, game, dn, inv)
+        t = tot.get(d) or 0
+        if c >= PEAK_MIN_CH and t and (c / t) >= SHARE_X * s0:
+            return (d, c, t, gap)
+    return None
 
 
 def find(day=None, everything=False):
@@ -131,18 +148,7 @@ def find(day=None, everything=False):
         if c0 >= PICK_MAX_CH or not t0:
             continue
         s0 = max(c0, 1) / t0           # 0チャンネル（記録が2ch未満）の日は1として数える
-        hit = None
-        for d in days:
-            gap = (_d(d) - _d(d0)).days
-            if gap < DAYS_FROM:
-                continue
-            if gap > DAYS_TO:
-                break
-            c = _channels(gd, d, game, dn, inv)
-            t = tot.get(d) or 0
-            if c >= PEAK_MIN_CH and t and (c / t) >= SHARE_X * s0:
-                hit = (d, c, t, gap)
-                break
+        hit = grew(game, d0, s0, gd, tot, days, dn, inv)
         if not hit:
             continue
         d1, c1, t1, gap = hit

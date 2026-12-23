@@ -353,6 +353,7 @@ def section_tweet(out, data, leads, today):
     for d, names in (load("data/紹介ツイート.json", {}) or {}).items():
         if d[:1].isdigit():
             for n in names:
+                n = n.get("g", "") if isinstance(n, dict) else n   # 2026-12-23〜 紹介文つきの形もある
                 done[M.compact(n)] = d
     # 過去の毎日のコラムの主役（data/columns/YYYY-MM-DD.json の game）。2026-12-09 たろちんさん:
     # 紹介ツイートは「毎日のコラムで拾い切れなかったゲームを拾う枠」なので、コラムで取り上げたものは

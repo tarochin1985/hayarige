@@ -504,6 +504,16 @@ footer{font-size:11.5px;color:var(--ink-3);text-align:center;border-top:1px soli
 .rc-h{font-weight:800;line-height:1.45}
 .rc-b{font-size:13px;color:var(--ink-2);line-height:1.6;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .doc.guide h2{margin-top:0}
+.rc.nx{grid-template-columns:132px 1fr;align-items:start}
+.nx-img,.nx-imga{grid-column:1;grid-row:1 / span 4;width:132px;aspect-ratio:460/215;object-fit:cover;border-radius:6px;background:var(--line);display:block}
+.nx-imga .nx-img{width:100%}
+.nx-d{grid-column:2;font-size:12px;color:var(--ink-3);font-weight:700}
+.nx .rc-h,.nx .rc-b{grid-column:2}
+.nx .rc-b{-webkit-line-clamp:4}
+.nx-af{grid-column:2;font-size:12px;color:var(--ink-3)}
+@media (max-width:480px){.rc.nx{grid-template-columns:96px 1fr}.nx-img,.nx-imga{width:96px}}
+.nx-more{display:block;text-align:right;font-size:13px;font-weight:700;color:var(--accent);text-decoration:none;margin-top:2px}
+.doc .rc .rc-h a{color:inherit}
 .mt{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);
  border-radius:var(--r);box-shadow:var(--sh);padding:14px 16px;text-decoration:none;color:inherit;
  position:relative;overflow:hidden}
@@ -613,6 +623,13 @@ footer{font-size:11.5px;color:var(--ink-3);text-align:center;border-top:1px soli
     __SHARE_COL__
   </section>
 
+  <!-- 次に流行るかもしれないゲーム（2026-12-23）。トップは直近3本、日のページはその日に紹介したもの -->
+  <section id="next-sec" style="__NEXTDISP__">
+    <div class="head"><h2>次に流行るかもしれないゲーム</h2>
+      <span class="note">毎日のコラムで書ききれなかった、気になる新作をXで紹介しています</span></div>
+    <div class="rclist">__SSR_NEXT__</div>
+  </section>
+
   <!-- 週・月のまとめの全文。トップだけ、折りたたんで置く（2026-11-27） -->
   <section id="mtfull-sec" style="__MTFULLDISP__">__SSR_MTFULL__</section>
 
@@ -677,6 +694,7 @@ footer{font-size:11.5px;color:var(--ink-3);text-align:center;border-top:1px soli
   <footer>
     __SHARE_SITE__
     <a class="flink" href="__HOME__about/">このサイトについて</a>
+    <a class="flink" href="__HOME__next/">次に流行るかもしれないゲーム</a>
     <a class="flink" href="__HOME__archive/">これまでの記録</a>
     <a class="flink" href="__HOME__privacy/">お問い合わせ・プライバシー</a>
     <a class="flink" href="__HOME__terms/">利用規約</a><a class="flink" href="__HOME__feed.xml">RSS</a>__SNS__<br>
@@ -896,6 +914,7 @@ function render(){
     // ★新作ウォッチ（2026-11-19）。毎日見に来てほしいページなので、まとめより前に置く
     + `<a href="${P.home}new/">新作ウォッチ</a>`
     + `<a href="${P.home}matome/">週・月のまとめ</a>`
+    + `<a href="${P.home}next/">次に流行るかも</a>`
     + `<a href="${P.archive}">これまでの記録</a>`
     + `<a href="${P.home}g/">ゲーム別</a>`
     + `<a href="${P.home}search/">ゲームを探す</a>`

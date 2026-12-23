@@ -788,6 +788,7 @@ def nav_html(data, home):
         # ★新作ウォッチ（2026-11-19）。毎日見に来てほしいページなので先頭に置く
         a.append((home + "new/", "新作ウォッチ"))
         a.append((home + "matome/", "週・月のまとめ"))
+        a.append((home + "next/", "次に流行るかも"))
         a.append((home + "archive/", "これまでの記録"))
         a.append((home + "g/", "ゲーム別"))
         a.append((home + "search/", "ゲームを探す"))
@@ -1465,6 +1466,12 @@ def page_html(path, data, depth, site_url="", home=None):
     # JSONの中に </script> や <!-- があると、HTMLの側が先に反応してしまう。
     # 文字列の中身は変えずに、その並びだけ崩しておく（JSONとしては同じ値になる）。
     blob = json.dumps(d, ensure_ascii=False).replace("</", "<\\/").replace("<!--", "<\\!--")
+    if data.get("mode") == "day" and data.get("view") != "archive" and path == "index.html":
+        _nx = ssr_next(home)
+    elif data.get("view") == "archive" and data.get("mode") == "day":
+        _nx = ssr_next(home, day=str(data.get("date") or ""))
+    else:
+        _nx = ""
     crumb = crumb_html(path, data, home)
     ld = jsonld_html(path, data, site_url)
     return (tpl.replace("__DATA__", blob)
@@ -1530,6 +1537,9 @@ def page_html(path, data, depth, site_url="", home=None):
                              ssr_recent_cols(home, skip=str((col_ or {}).get("date") or "")) if is_top else "")
                     .replace("__GUIDEDISP__", "" if is_top else "display:none")
                     .replace("__SSR_GUIDE__", GUIDE_HTML if is_top else "")
+                    # ★次に流行るかもしれないゲーム（2026-12-23）。トップは直近3本、日のページはその日のぶん
+                    .replace("__SSR_NEXT__", _nx)
+                    .replace("__NEXTDISP__", "" if _nx else "display:none")
                     .replace("__SHARE_COL__", share_col)
                     .replace("__SHARE_SITE__", share_site)
                     .replace("__FOLLOW__", follow_html(read_json(
@@ -1934,6 +1944,124 @@ def ssr_recent_cols(home, skip=None, n=6):
         if len(rows) >= n:
             break
     return "".join(rows)
+
+
+# ---- 次に流行るかもしれないゲーム（2026-12-23 たろちんさん）
+# Xの紹介ツイートで取り上げたゲームを、サイトにも残す。読み出しは scripts/next_picks.py。
+#   トップ … 直近3本／毎日のコラムのページの下 … その日に紹介したもの
+#   /next/ … これまで全部／ゲーム別ページ … 紹介した日
+NEXT_TITLE = "次に流行るかもしれないゲーム"
+NEXT_NOTE = "毎日のコラムで書ききれなかった、気になる新作をXで紹介しています"
+NEXT_MORE = "これまでに紹介したゲームを見る →"
+_NEXT = []
+
+
+def next_picks_all():
+    """紹介したもの（新しい順・「その後」つき）。1回の更新で1度だけ読む。"""
+    if not _NEXT:
+        try:
+            import next_picks
+            _NEXT.append(next_picks.with_after())
+        except Exception as ex:          # 記録が壊れていてもサイトの更新は止めない
+            log(f"次に流行るかもしれないゲーム: 読めませんでした（{ex}）")
+            _NEXT.append([])
+    return _NEXT[0]
+
+
+NEXT_ART = DATA / "next_art.json"
+
+
+def next_art(p):
+    """紹介したゲームの絵（2026-12-23 たろちんさん）:
+      > 基本Steamのヘッダー画像は使ってよいルールにする。パッケージ版オンリーのゲームなどの
+      > 場合もあるのでそのときはいったん配信のサムネイルということにしておきましょう
+    1) data/steam_media.json の header　2) data/steam_ids.json の appid から Steam のヘッダー
+    3) どちらも無ければ、紹介した日〜7日後の記録ページで、そのゲームのいちばん上の配信のサムネイル
+       （記録ページの配信は30日で外れるので、見つけたら data/next_art.json に残す）"""
+    import match as M
+    name = p["game"]
+    media = read_json(DATA / "steam_media.json", {}) or {}
+    h = (media.get(name) or {}).get("header")
+    if h:
+        return h
+    # 記録の url が Steam のページなら、その appid（steam_ids.json は自動の更新が書き換えるので、手で直さない）
+    m = re.search(r"store\.steampowered\.com/app/(\d+)", p.get("url") or "")
+    if m:
+        return f"https://cdn.cloudflare.steamstatic.com/steam/apps/{m.group(1)}/header.jpg"
+    ids = (read_json(DATA / "steam_ids.json", {}) or {}).get("id") or {}
+    c = M.compact(name)
+    for k, v in ids.items():
+        if isinstance(v, int) and M.compact(k) == c:
+            return f"https://cdn.cloudflare.steamstatic.com/steam/apps/{v}/header.jpg"
+    key = f'{p["date"]}/{name}'
+    cache = read_json(NEXT_ART, {}) or {}
+    if cache.get(key):
+        return cache[key]
+    try:
+        d0 = datetime.strptime(p["date"], "%Y-%m-%d")
+    except ValueError:
+        return ""
+    for i in range(0, 8):
+        f = SITE / "d" / (d0 + timedelta(days=i)).strftime("%Y-%m-%d") / "index.html"
+        if not f.is_file():
+            continue
+        try:
+            h = f.read_text(encoding="utf-8")
+            j = h.index("const DATA = ") + len("const DATA = ")
+            obj, _ = json.JSONDecoder().raw_decode(h[j:])
+        except (ValueError, OSError):
+            continue
+        for r in obj.get("ranking", []) + (obj.get("rising") or []):
+            if M.compact(str(r.get("game") or "")) != c:
+                continue
+            for st in r.get("streams") or []:
+                if st.get("th"):
+                    cache[key] = st["th"]
+                    write_json(NEXT_ART, cache)
+                    return st["th"]
+    return ""
+
+
+def _next_item(p, home, show_date=True):
+    slugs = read_json(DATA / "game_slugs.json", {}) or {}
+    sl = slugs.get(p["game"])
+    href = f'{home}g/{urllib.parse.quote(sl)}/' if sl else ""
+    name = f'<a href="{href}">{e(p["game"])}</a>' if sl else e(p["game"])
+    d = p["date"]
+    date_s = (f'<span class="nx-d">{int(d[5:7])}月{int(d[8:10])}日</span>' if show_date else "")
+    txt = f'<span class="rc-b">{e(p["text"])}</span>' if p.get("text") else ""
+    af = p.get("after")
+    after = (f'<span class="nx-af">📈 紹介の{af["何日後"]}日後に{af["チャンネル数"]}チャンネルまで増えました</span>'
+             if af else "")
+    art = next_art(p)
+    img = (f'<img class="nx-img" src="{e(art)}" alt="『{e(p["game"])}』" loading="lazy" '
+           'referrerpolicy="no-referrer">' if art else '<span class="nx-img"></span>')
+    if href and art:
+        img = f'<a class="nx-imga" href="{href}">{img}</a>'
+    return f'<div class="rc nx">{img}{date_s}<span class="rc-h">{name}</span>{txt}{after}</div>'
+
+
+def ssr_next(home, day=None, n=3):
+    """day を渡せばその日に紹介したもの、渡さなければ直近 n 本。無ければ空。"""
+    ps = next_picks_all()
+    ps = [p for p in ps if p["date"] == day] if day else ps[:n]
+    if not ps:
+        return ""
+    return ("".join(_next_item(p, home, show_date=not day) for p in ps)
+            + f'<a class="nx-more" href="{home}next/">{NEXT_MORE}</a>')
+
+
+def next_index_html(home="../"):
+    """/next/ のページの中身。これまで紹介したもの全部を新しい順に。"""
+    ps = next_picks_all()
+    out = [f"<h2>{NEXT_TITLE}</h2>",
+           f'<p class="lead">{NEXT_NOTE}。ここにはこれまで紹介したゲームをすべて残しています（{len(ps)}本）。'
+           "紹介したあとに配信が伸びたものには 📈 を付けています"
+           "（当サイトの集計で、紹介の3〜21日後にその日の配信全体に占める割合が3倍以上・8チャンネル以上になったもの）。</p>",
+           '<div class="rclist">']
+    out += [_next_item(p, home) for p in ps]
+    out.append("</div>")
+    return "\n".join(out)
 
 
 # ★ランキングの見方（2026-11-27）。トップのいちばん下に置く。数字の読み方を、このサイトの言葉で説明する
@@ -3147,6 +3275,16 @@ def game_page_html(name, g, dd, streams, home, plat=None, cfg=None,
             d = dd[c["i"]]
             out.append(f'<li><a href="{home}d/{d}/">{d}</a>　{e(c["h"])}</li>')
         out.append("</ul>")
+
+    # ★「次に流行るかもしれないゲーム」で紹介した日（2026-12-23）。コラムとは別に出す
+    nx = [p for p in next_picks_all() if p["game"] == name]
+    if nx:
+        out.append(f"<h2>「{NEXT_TITLE}」で紹介した日</h2><ul>")
+        for p in nx:
+            d = p["date"]
+            txt = f"　{e(p['text'])}" if p.get("text") else ""
+            out.append(f'<li><a href="{home}d/{d}/">{d}</a>{txt}</li>')
+        out.append(f'</ul><p><a href="{home}next/">{NEXT_MORE}</a></p>')
 
     # 日ごとの数。多い日が一目で分かるように棒を添える
     out.append(f"<h2>日ごとの配信数（直近{GAME_PAGE_DAYS}日）</h2>")
@@ -4469,6 +4607,16 @@ def main():
                          "集計の範囲と、数に入れていないものについて書いています。",
             "page_body": about_html(cfg, watched_channels())}, 1)
 
+    # ★次に流行るかもしれないゲーム（2026-12-23）。紹介ツイートのアーカイブ
+    render("next/index.html",
+           {"mode": "page", "date": today(), "subtitle": NEXT_TITLE,
+            "generated": payload["generated"],
+            "meta_title": f"{NEXT_TITLE} ｜ ハヤリゲー",
+            "meta_og": NEXT_TITLE,
+            "meta_desc": "毎日のコラムで書ききれなかった、気になる新作ゲームの紹介。"
+                         "これまで紹介したゲームと、そのあと配信が伸びたかをまとめています。",
+            "page_body": next_index_html("../")}, 1)
+
     # ---- ゲームを探す ----------------------------------------------------
     # 「このゲーム、前はいつ入ってた？」に答える。記録が増えるほど価値が出る。
     # 表示名 → 正式名。機種（platforms）は正式名で持っているので、
@@ -4515,6 +4663,7 @@ def main():
             _col_games.add(_gn)
             _col_games.add(str(disp.get(_gn) or override.get(_gn) or _gn))
     indexed_slugs = set()
+    _next_games = {p["game"] for p in next_picks_all() if p.get("text")}
     made, index_items = 0, []
     for g in _games:
         # ★日数だけでなく、のべ本数も見る（2026-10-31）。定数のところに理由。
@@ -4542,8 +4691,9 @@ def main():
                              "日ごとの配信数と、取り上げたコラムをまとめています。",
                 "page_body": game_page_html(name, g, _dd, st, "../../",
                                             _plat, cfg, rel),
-                "noindex": name not in _col_games}, 2)
-        if name in _col_games:
+                "noindex": name not in _col_games and name not in _next_games}, 2)
+        # ★紹介ツイートで取り上げたゲームも、紹介文が載るので検索に出す（2026-12-23）
+        if name in _col_games or name in _next_games:
             indexed_slugs.add(slug)
         index_items.append((name, slug, n_days))
         made += 1
@@ -4653,7 +4803,8 @@ def main():
                 (f"{site_url}/terms/", "yearly", "0.3"),
                 (f"{site_url}/archive/", "daily", "0.6"),
                 (f"{site_url}/matome/", "weekly", "0.8"),
-                (f"{site_url}/new/", "daily", "0.8")]
+                (f"{site_url}/new/", "daily", "0.8"),
+                (f"{site_url}/next/", "daily", "0.7")]
         urls += [(f"{site_url}/{x['slug']}/{x['key']}/", "monthly", "0.7")
                  for x in specials]
         urls += [(f"{site_url}/d/{a['date']}/", "monthly", "0.4") for a in archive
