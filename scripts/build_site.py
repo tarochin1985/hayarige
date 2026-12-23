@@ -1971,6 +1971,20 @@ def next_picks_all():
 NEXT_ART = DATA / "next_art.json"
 
 
+def _steam_header(appid):
+    """Steam の appdetails からヘッダー画像の住所。取れなければ空（次の更新でまた聞く）。"""
+    import urllib.request
+    try:
+        with urllib.request.urlopen(urllib.request.Request(
+                f"https://store.steampowered.com/api/appdetails?appids={appid}&filters=basic&l=japanese",
+                headers={"User-Agent": "hayarige"}), timeout=15) as r:
+            d = json.loads(r.read().decode("utf-8"))
+        return ((d.get(str(appid)) or {}).get("data") or {}).get("header_image") or ""
+    except Exception as ex:  # noqa: BLE001
+        log(f"Steam のヘッダーを取れませんでした（{appid}: {ex}）")
+        return None
+
+
 def next_art(p):
     """紹介したゲームの絵（2026-12-23 たろちんさん）:
       > 基本Steamのヘッダー画像は使ってよいルールにする。パッケージ版オンリーのゲームなどの
@@ -1984,17 +1998,31 @@ def next_art(p):
     h = (media.get(name) or {}).get("header")
     if h:
         return h
-    # 記録の url が Steam のページなら、その appid（steam_ids.json は自動の更新が書き換えるので、手で直さない）
+    # appid は、記録の url（Steam のページ）か data/steam_ids.json から
+    # （steam_ids.json は自動の更新が書き換えるので、手で直さない）。
+    # ★ヘッダーの住所は appid から作れない（2026-12-23）。新しいゲームは
+    #   store_item_assets/…/<ハッシュ>/header.jpg の形で、昔の
+    #   cdn.cloudflare.steamstatic.com/steam/apps/<appid>/header.jpg は出なかった。
+    #   Steam の appdetails で本物の住所を聞き、data/next_art.json に残す
+    cache = read_json(NEXT_ART, {}) or {}
+    c = M.compact(name)
+    appid = None
     m = re.search(r"store\.steampowered\.com/app/(\d+)", p.get("url") or "")
     if m:
-        return f"https://cdn.cloudflare.steamstatic.com/steam/apps/{m.group(1)}/header.jpg"
-    ids = (read_json(DATA / "steam_ids.json", {}) or {}).get("id") or {}
-    c = M.compact(name)
-    for k, v in ids.items():
-        if isinstance(v, int) and M.compact(k) == c:
-            return f"https://cdn.cloudflare.steamstatic.com/steam/apps/{v}/header.jpg"
+        appid = int(m.group(1))
+    else:
+        ids = (read_json(DATA / "steam_ids.json", {}) or {}).get("id") or {}
+        appid = next((v for k, v in ids.items() if isinstance(v, int) and M.compact(k) == c), None)
+    if appid:
+        ak = f"app/{appid}"
+        if cache.get(ak) is None:            # まだ聞いていない（聞けなかった日も次にまた聞く）
+            v = _steam_header(appid)
+            if v is not None:
+                cache[ak] = v
+                write_json(NEXT_ART, cache)
+        if cache.get(ak):
+            return cache[ak]
     key = f'{p["date"]}/{name}'
-    cache = read_json(NEXT_ART, {}) or {}
     if cache.get(key):
         return cache[key]
     try:
