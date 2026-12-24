@@ -7180,17 +7180,6 @@
   ]
  },
  {
-  "name": "Blitz Rush Royale",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-27",
-  "g": [
-   "Shooter",
-   "Arcade"
-  ]
- },
- {
   "name": "Blitzpoint",
   "alias": [],
   "pop": 0,
@@ -10625,21 +10614,6 @@
    "pc"
   ],
   "g": [
-   "Indie"
-  ]
- },
- {
-  "name": "Chaos the Devil",
-  "alias": [],
-  "pop": 0,
-  "y": 2027,
-  "d": "2027-03-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Platform",
-   "Adventure",
    "Indie"
   ]
  },
@@ -14775,6 +14749,20 @@
   ]
  },
  {
+  "name": "DOOBAK",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-21",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
   "name": "Dadi Kingdom",
   "alias": [
    "DKgtptest.exe"
@@ -17187,12 +17175,17 @@
  },
  {
   "name": "Dig the World",
-  "alias": [],
+  "alias": [
+   "DigTheWorld.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-07",
   "p": [
    "pc"
+  ],
+  "g": [
+   "Indie"
   ]
  },
  {
@@ -21550,7 +21543,8 @@
  {
   "name": "F-2 Missions: Case One",
   "alias": [
-   "F-2 MISSIONS: CASE ONE"
+   "F-2 MISSIONS: CASE ONE",
+   "f2win.exe"
   ],
   "pop": 0,
   "y": 2026,
@@ -26201,20 +26195,6 @@
   ]
  },
  {
-  "name": "GlobeSkip",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-11-27",
-  "p": [
-   "console"
-  ],
-  "g": [
-   "Puzzle",
-   "Quiz/Trivia"
-  ]
- },
- {
   "name": "Globul",
   "alias": [
    "Globul.exe"
@@ -27229,20 +27209,6 @@
    "Strategy",
    "Adventure",
    "Indie"
-  ]
- },
- {
-  "name": "Graven",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-01",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Point-and-click",
-   "Role-playing (RPG)"
   ]
  },
  {
@@ -28480,6 +28446,20 @@
   ],
   "g": [
    "Role-playing (RPG)",
+   "Simulator",
+   "Indie"
+  ]
+ },
+ {
+  "name": "Hamstrr: Run & Roam",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-14",
+  "p": [
+   "pc"
+  ],
+  "g": [
    "Simulator",
    "Indie"
   ]
@@ -29801,21 +29781,6 @@
   ]
  },
  {
-  "name": "Hextalia",
-  "alias": [],
-  "pop": 0,
-  "y": 2027,
-  "d": "2027-03-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy",
-   "Adventure",
-   "Indie"
-  ]
- },
- {
   "name": "Hexwell",
   "alias": [],
   "pop": 0,
@@ -30028,21 +29993,6 @@
   "g": [
    "Simulator",
    "Indie"
-  ]
- },
- {
-  "name": "Hoa 2",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc",
-   "console"
-  ],
-  "g": [
-   "Puzzle",
-   "Adventure"
   ]
  },
  {
@@ -30518,6 +30468,19 @@
   "d": "2026-12-14",
   "p": [
    "pc"
+  ]
+ },
+ {
+  "name": "Hopsnap",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-23",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Arcade"
   ]
  },
  {
@@ -49289,7 +49252,9 @@
  },
  {
   "name": "Poor Samantha: An Agoraphobic Visual Novel",
-  "alias": [],
+  "alias": [
+   "Poor Samantha.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-11-30",
@@ -49297,6 +49262,7 @@
    "pc"
   ],
   "g": [
+   "Indie",
    "Visual Novel"
   ]
  },
@@ -59389,6 +59355,21 @@
   ]
  },
  {
+  "name": "Sonic Islands",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-23",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Platform",
+   "Adventure",
+   "Indie"
+  ]
+ },
+ {
   "name": "Sonic Pico Park",
   "alias": [
    "SONIC PICO PARK",
@@ -64941,6 +64922,19 @@
   ]
  },
  {
+  "name": "That’s Against Company Policy",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-29",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Visual Novel"
+  ]
+ },
+ {
   "name": "The 4 Masked",
   "alias": [],
   "pop": 0,
@@ -65943,7 +65937,8 @@
  {
   "name": "The First Zombie",
   "alias": [
-   "THE FIRST ZOMBIE"
+   "THE FIRST ZOMBIE",
+   "THE FIRST ZOMBIE.exe"
   ],
   "pop": 0,
   "y": 2026,
@@ -67808,6 +67803,20 @@
   ],
   "g": [
    "Role-playing (RPG)",
+   "Indie"
+  ]
+ },
+ {
+  "name": "The Strangers We Trust",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-23",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Adventure",
    "Indie"
   ]
  },
@@ -71871,7 +71880,9 @@
  },
  {
   "name": "Undivided",
-  "alias": [],
+  "alias": [
+   "Undivided.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-12",
@@ -71879,6 +71890,8 @@
    "pc"
   ],
   "g": [
+   "Adventure",
+   "Indie",
    "Visual Novel"
   ]
  },
