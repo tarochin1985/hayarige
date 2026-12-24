@@ -788,7 +788,7 @@ def nav_html(data, home):
         # ★新作ウォッチ（2026-11-19）。毎日見に来てほしいページなので先頭に置く
         a.append((home + "new/", "新作ウォッチ"))
         a.append((home + "matome/", "週・月のまとめ"))
-        a.append((home + "next/", "次に流行るかも"))
+        a.append((home + "next/", NEXT_TITLE))
         a.append((home + "archive/", "これまでの記録"))
         a.append((home + "g/", "ゲーム別"))
         a.append((home + "search/", "ゲームを探す"))
@@ -1950,8 +1950,8 @@ def ssr_recent_cols(home, skip=None, n=6):
 # Xの紹介ツイートで取り上げたゲームを、サイトにも残す。読み出しは scripts/next_picks.py。
 #   トップ … 直近3本／毎日のコラムのページの下 … その日に紹介したもの
 #   /next/ … これまで全部／ゲーム別ページ … 紹介した日
-NEXT_TITLE = "次に流行るかもしれないゲーム"
-NEXT_NOTE = "毎日のコラムで書ききれなかった、気になる新作をXで紹介しています"
+NEXT_TITLE = "ツギクルゲーム"          # 2026-12-23 たろちんさんが名付けた（前は「次に流行るかもしれないゲーム」）
+NEXT_NOTE = "気になる新作や次に流行るかもしれないゲームを毎日Xで紹介しています"
 NEXT_MORE = "これまでに紹介したゲームを見る →"
 _NEXT = []
 
@@ -2050,6 +2050,23 @@ def next_art(p):
     return ""
 
 
+def next_store(p):
+    """(住所, ボタンの文字)。記録の url → steam_media の Steam のページ → steam_ids の appid。無ければ None。"""
+    import match as M
+    u = p.get("url") or ""
+    if not u:
+        u = ((read_json(DATA / "steam_media.json", {}) or {}).get(p["game"]) or {}).get("store") or ""
+    if not u:
+        ids = (read_json(DATA / "steam_ids.json", {}) or {}).get("id") or {}
+        c = M.compact(p["game"])
+        v = next((v for k, v in ids.items() if isinstance(v, int) and M.compact(k) == c), None)
+        if v:
+            u = f"https://store.steampowered.com/app/{v}/"
+    if not u.startswith("http"):
+        return None
+    return u, ("Steamで見る" if "store.steampowered.com" in u else "公式ページを見る")
+
+
 def _next_item(p, home, show_date=True):
     slugs = read_json(DATA / "game_slugs.json", {}) or {}
     sl = slugs.get(p["game"])
@@ -2066,7 +2083,11 @@ def _next_item(p, home, show_date=True):
            'referrerpolicy="no-referrer">' if art else '<span class="nx-img"></span>')
     if href and art:
         img = f'<a class="nx-imga" href="{href}">{img}</a>'
-    return f'<div class="rc nx">{img}{date_s}<span class="rc-h">{name}</span>{txt}{after}</div>'
+    # ★売り場へのリンク（2026-12-23 たろちんさん「この紹介からSteamに飛べないの普通に不親切かも」）
+    st = next_store(p)
+    store = (f'<a class="nx-st" href="{e(st[0])}" target="_blank" rel="noopener">{st[1]} →</a>'
+             if st else "")
+    return f'<div class="rc nx">{img}{date_s}<span class="rc-h">{name}</span>{txt}{after}{store}</div>'
 
 
 def ssr_next(home, day=None, n=3):
@@ -4641,7 +4662,7 @@ def main():
             "generated": payload["generated"],
             "meta_title": f"{NEXT_TITLE} ｜ ハヤリゲー",
             "meta_og": NEXT_TITLE,
-            "meta_desc": "毎日のコラムで書ききれなかった、気になる新作ゲームの紹介。"
+            "meta_desc": "ツギクルゲーム：気になる新作や次に流行るかもしれないゲームの紹介。"
                          "これまで紹介したゲームと、そのあと配信が伸びたかをまとめています。",
             "page_body": next_index_html("../")}, 1)
 
