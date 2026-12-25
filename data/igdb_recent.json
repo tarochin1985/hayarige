@@ -7259,7 +7259,9 @@
  },
  {
   "name": "Blood Axe",
-  "alias": [],
+  "alias": [
+   "BloodAxeLoA.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-25",
@@ -18774,7 +18776,8 @@
  {
   "name": "Dramatical Murder Re:code - Nitro Archive",
   "alias": [
-   "DRAMAtical Murder re:code NITRO ARCHIVE"
+   "DRAMAtical Murder re:code NITRO ARCHIVE",
+   "dmmd_re.exe"
   ],
   "pop": 0,
   "y": 2026,
@@ -21769,19 +21772,6 @@
    "Role-playing (RPG)",
    "Adventure",
    "Indie"
-  ]
- },
- {
-  "name": "Eye of Khaos",
-  "alias": [],
-  "pop": 0,
-  "y": 2027,
-  "d": "2027-03-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)"
   ]
  },
  {
@@ -24987,6 +24977,19 @@
   ]
  },
  {
+  "name": "Friendship Breakers",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-01",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Indie"
+  ]
+ },
+ {
   "name": "Friendship vs The World",
   "alias": [],
   "pop": 0,
@@ -26883,6 +26886,20 @@
   ]
  },
  {
+  "name": "Gold Laundering",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-22",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Indie"
+  ]
+ },
+ {
   "name": "Golden Trivia Show",
   "alias": [
    "Golden Trivia Show.exe"
@@ -27054,7 +27071,9 @@
  },
  {
   "name": "Gorilla vs. 100 Humans",
-  "alias": [],
+  "alias": [
+   "GorillaVs100.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-10",
@@ -28398,24 +28417,6 @@
    "pc"
   ],
   "g": [
-   "Adventure",
-   "Indie"
-  ]
- },
- {
-  "name": "Hack Fate",
-  "alias": [
-   "Ghost: Reborn",
-   "偷天换命"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Role-playing (RPG)",
    "Adventure",
    "Indie"
   ]
@@ -40029,6 +40030,21 @@
   ]
  },
  {
+  "name": "Metropolia",
+  "alias": [],
+  "pop": 0,
+  "y": 2027,
+  "d": "2027-01-06",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Simulator",
+   "Strategy",
+   "Indie"
+  ]
+ },
+ {
   "name": "Miam24",
   "alias": [],
   "pop": 0,
@@ -47175,7 +47191,7 @@
    "PoE2",
    "PathOfExileSteam.exe"
   ],
-  "pop": 245,
+  "pop": 246,
   "y": 2026,
   "d": "2026-12-11",
   "p": [
@@ -54370,23 +54386,6 @@
   ],
   "g": [
    "Simulator"
-  ]
- },
- {
-  "name": "Ruin: Beast City",
-  "alias": [
-   "RUIN: Beast City",
-   "RUIN"
-  ],
-  "pop": 0,
-  "y": 2027,
-  "d": "2027-03-31",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Hack and slash/Beat 'em up",
-   "Indie"
   ]
  },
  {
@@ -70905,7 +70904,9 @@
  },
  {
   "name": "Treug Dispute: Tabletop Interpretation",
-  "alias": [],
+  "alias": [
+   "treug.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-31",
