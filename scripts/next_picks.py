@@ -40,7 +40,32 @@ def load():
             if g:
                 out.append({"date": str(d), "game": g, "text": t, "url": u})
     out.sort(key=lambda x: x["date"], reverse=True)
+    _site_names(out)
     return out
+
+
+def _site_names(picks):
+    """記録の名前（ツイートで書いた名前）を、サイトのゲーム名にそろえる（2026-12-27）。
+    例: 記録「ドパガキファイナルフラッシュ」→ サイト「Dopagaki Final Flash」。
+    そろえないとゲーム別ページとつながらない。記録そのものは書き換えない
+    （Bluesky の投稿済みの鍵が記録の名前なので、書き換えると同じものをもう一度投稿してしまう）。"""
+    slugs = read_json(DATA / "game_slugs.json", {}) or {}
+    todo = [p for p in picks if p["game"] not in slugs]
+    if not todo:
+        return
+    try:
+        import match as M
+        idx, disp = M.build_index(), M.load_display()
+    except Exception:  # noqa: BLE001
+        return
+    for p in todo:
+        g = M.extract(f"【{p['game']}】", idx, fallback=False)
+        g = g[0] if isinstance(g, tuple) else g
+        if g:
+            name = disp.get(g, g)
+            if name != p["game"]:
+                p["record"] = p["game"]
+                p["game"] = name
 
 
 def with_after(picks=None):

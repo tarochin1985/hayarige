@@ -44,7 +44,11 @@ def release_dates():
     """{名前: "YYYY-MM-DD" または "未発売"}。名前は正式名・表示名のどちらでも引ける。"""
     out = {}
     for r in read_json(DATA / "igdb_recent.json", []) or []:
-        if r.get("d"):
+        # ★IGDB は「年だけ・四半期・未定」の発売日を、その年の 12月31日 として返す
+        #   （2026-12-27 QUIET：IGDB は 2026-12-31、Steam は「2027年第2四半期」。
+        #   igdb_recent.json の 5,083本のうち 1,702本が 12-31）。日が分かっていないので使わない。
+        #   本当に 12月31日に出るゲームは release_dates.json に手で書けば載る
+        if r.get("d") and not str(r["d"]).endswith("-12-31"):
             out[r["name"]] = r["d"]
     man = read_json(DATA / "release_dates.json", {}) or {}
     for k, v in man.items():
