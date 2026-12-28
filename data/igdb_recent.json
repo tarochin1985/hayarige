@@ -14170,20 +14170,6 @@
   ]
  },
  {
-  "name": "Cthulhu Go Teaching",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-01",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy",
-   "Indie"
-  ]
- },
- {
   "name": "Ctrl+Alt+Burn",
   "alias": [],
   "pop": 0,
@@ -14651,20 +14637,6 @@
   "d": "2026-12-31",
   "p": [
    "pc"
-  ]
- },
- {
-  "name": "D-Extinction",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-01",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Adventure",
-   "Indie"
   ]
  },
  {
@@ -17920,6 +17892,16 @@
    "Platform",
    "Adventure",
    "Indie"
+  ]
+ },
+ {
+  "name": "Don't Mess With Iggy",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-25",
+  "p": [
+   "console"
   ]
  },
  {
@@ -27447,6 +27429,20 @@
   ]
  },
  {
+  "name": "GreedLands",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-28",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Role-playing (RPG)",
+   "Adventure"
+  ]
+ },
+ {
   "name": "Greedy Getaways",
   "alias": [
    "GreedyGetaways.exe"
@@ -28184,6 +28180,7 @@
    "pc"
   ],
   "g": [
+   "Indie",
    "Arcade"
   ]
  },
@@ -30382,6 +30379,19 @@
   ]
  },
  {
+  "name": "Hoof Trimming",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-01",
+  "p": [
+   "console"
+  ],
+  "g": [
+   "Simulator"
+  ]
+ },
+ {
   "name": "Hook & Loot",
   "alias": [
    "HookAndLoot.exe"
@@ -31680,7 +31690,9 @@
  },
  {
   "name": "Ikki",
-  "alias": [],
+  "alias": [
+   "Ikki.exe"
+  ],
   "pop": 0,
   "y": 2026,
   "d": "2026-12-16",
@@ -33617,23 +33629,6 @@
   ],
   "g": [
    "Simulator",
-   "Indie"
-  ]
- },
- {
-  "name": "Joey's Nightmare II",
-  "alias": [
-   "JoeysNightmare2-KeyPath.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-01",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Strategy",
-   "Adventure",
    "Indie"
   ]
  },
@@ -40364,23 +40359,6 @@
    "pc"
   ],
   "g": [
-   "Indie"
-  ]
- },
- {
-  "name": "Mini Pond Farm: Frogs & Lilypads",
-  "alias": [
-   "MiniPondFarm.exe"
-  ],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-01",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Simulator",
-   "Adventure",
    "Indie"
   ]
  },
@@ -48575,6 +48553,19 @@
   ]
  },
  {
+  "name": "Pledged to a Princess",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-24",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Visual Novel"
+  ]
+ },
+ {
   "name": "Plink Lab",
   "alias": [],
   "pop": 0,
@@ -52347,17 +52338,6 @@
   "keep": 1
  },
  {
-  "name": "Resident Evil Requiem: Anniversary Edition",
-  "alias": [],
-  "pop": 0,
-  "y": 2027,
-  "d": "2027-03-18",
-  "p": [
-   "pc",
-   "console"
-  ]
- },
- {
   "name": "Resident Evil Requiem: Anniversary Kit",
   "alias": [],
   "pop": 0,
@@ -54122,8 +54102,8 @@
   "name": "Ruff Day",
   "alias": [],
   "pop": 0,
-  "y": 2026,
-  "d": "2026-12-10",
+  "y": 2027,
+  "d": "2027-01-15",
   "p": [
    "pc"
   ],
@@ -57355,7 +57335,7 @@
    "Silver Palace 1.0",
    "Silver Palace: Burned to Cinders"
   ],
-  "pop": 9,
+  "pop": 10,
   "y": 2026,
   "d": "2026-12-14",
   "jp": "はくぎんのしろ",
@@ -57557,20 +57537,6 @@
    "Strategy",
    "Turn-based strategy (TBS)",
    "Indie"
-  ]
- },
- {
-  "name": "Skate Mates",
-  "alias": [],
-  "pop": 0,
-  "y": 2026,
-  "d": "2026-12-01",
-  "p": [
-   "pc"
-  ],
-  "g": [
-   "Platform",
-   "Adventure"
   ]
  },
  {
@@ -59321,6 +59287,7 @@
    "pc"
   ],
   "g": [
+   "Simulator",
    "Indie"
   ]
  },
@@ -74090,6 +74057,24 @@
   ]
  },
  {
+  "name": "Warship Arsenal",
+  "alias": [
+   "舰炮战线"
+  ],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-28",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Shooter",
+   "Simulator",
+   "Strategy",
+   "Indie"
+  ]
+ },
+ {
   "name": "Wartales: Knights of Fardensa",
   "alias": [],
   "pop": 0,
@@ -74463,6 +74448,20 @@
   "g": [
    "Puzzle",
    "Adventure",
+   "Indie"
+  ]
+ },
+ {
+  "name": "What the Boom Am I?",
+  "alias": [],
+  "pop": 0,
+  "y": 2026,
+  "d": "2026-12-28",
+  "p": [
+   "pc"
+  ],
+  "g": [
+   "Quiz/Trivia",
    "Indie"
   ]
  },
