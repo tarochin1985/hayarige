@@ -153,7 +153,11 @@ def in_stock(word):
     if not p.exists():
         return False
     s = p.read_text(encoding="utf-8")
-    return f"『{word}』" in s or f"`{word}`" in s or f"語: {word}" in s
+    # 頭の # はあってもなくても同じ語として見る（2026-12-29『#波乱水世界』と「波乱水世界」が別に見えた）
+    for w in {word, word.lstrip("#＃"), "#" + word.lstrip("#＃")}:
+        if f"『{w}』" in s or f"`{w}`" in s or f"語: {w}" in s:
+            return True
+    return False
 
 
 # ---------------------------------------------------------------- 1. 状態
@@ -355,6 +359,14 @@ def section_tweet(out, data, leads, today):
             for n in names:
                 n = n.get("g", "") if isinstance(n, dict) else n   # 2026-12-23〜 紹介文つきの形もある
                 done[M.compact(n)] = d
+    # 記録の名前（ツイートで書いた名前）とサイトのゲーム名が違うときも紹介済みと分かるように
+    # （2026-12-29: 記録「ドパガキファイナルフラッシュ」／サイト「Dopagaki Final Flash」を見落とした）
+    try:
+        import next_picks
+        for p in next_picks.load():
+            done.setdefault(M.compact(p["game"]), p["date"])
+    except Exception:  # noqa: BLE001
+        pass
     # 過去の毎日のコラムの主役（data/columns/YYYY-MM-DD.json の game）。2026-12-09 たろちんさん:
     # 紹介ツイートは「毎日のコラムで拾い切れなかったゲームを拾う枠」なので、コラムで取り上げたものは
     # 基本出さない。ただし人気が再燃して急上昇に入った・再度取り上げる理由があるときは候補にしてよい
