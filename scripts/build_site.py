@@ -2149,6 +2149,7 @@ def special_html(item):
             if para.strip():
                 out.append(f"<p>{rich(para.strip())}</p>")
     out.append(records_html(c.get("records")))
+    out.append(week_columns_html(item))
     srcs = c.get("sources") or []
     if srcs:
         out.append("<h2>出典</h2><ul>")
@@ -2156,6 +2157,35 @@ def special_html(item):
                 f'rel="noopener">{e(s.get("t") or s.get("u"))}</a></li>' for s in srcs]
         out.append("</ul>")
     return "\n".join(x for x in out if x)
+
+
+def week_columns_html(item):
+    """週まとめの下に、その週の毎日のコラムを全文で載せる（2026-12-31）。
+    AdSense 2回目も「有用性の低いコンテンツ」だったので、記録のページ（/d/）は検索から外し、
+    コラムは週まとめにまとめて1本の読みものにする（Gemini の見立てとも合わせた）。"""
+    if item.get("slug") != "w":
+        return ""
+    try:
+        d0 = datetime.strptime(str(item.get("key")), "%Y-%m-%d")
+    except ValueError:
+        return ""
+    out = []
+    for i in range(7):
+        d = (d0 + timedelta(days=i)).strftime("%Y-%m-%d")
+        cj = read_json(DATA / "columns" / f"{d}.json", None)
+        if not isinstance(cj, dict) or not str(cj.get("body") or "").strip():
+            continue
+        w = "月火水木金土日"[i]
+        out.append(f'<h3>{int(d[5:7])}月{int(d[8:10])}日（{w}）『{e(plain(str(cj.get("game") or "")))}』</h3>')
+        if str(cj.get("headline") or "").strip():
+            out.append(f'<p><b>{e(plain(str(cj["headline"])))}</b></p>')
+        for para in str(cj["body"]).split("\n"):
+            if para.strip():
+                out.append(f"<p>{e(para.strip())}</p>")
+        out.append(f'<p class="note"><a href="../../d/{d}/">この日のランキングを見る →</a></p>')
+    if not out:
+        return ""
+    return "<h2>この週の毎日のコラム</h2>\n" + "\n".join(out)
 
 
 def records_html(rec):
@@ -2202,6 +2232,9 @@ def records_html(rec):
     for t in tables:
         if str(t.get("h") or "").strip():
             out.append(f'<h3 class="rech">{e(plain(t["h"]))}</h3>')
+        # ★表の読み方（2026-12-31）。その表から分かることを一文、表の上に
+        if str(t.get("lead") or "").strip():
+            out.append(f'<p class="reclead">{rich(str(t["lead"]))}</p>')
         # 横に長い表は、せまい画面で枠ごと横に送る（本文は送らない）
         out.append('<div class="recwrap"><table class="rec">')
         cols = [str(x) for x in (t.get("cols") or [])]
@@ -3319,11 +3352,15 @@ def game_page_html(name, g, dd, streams, home, plat=None, cfg=None,
     # コラムで取り上げた日。こちらが書いた文章なので、全期間残っている
     cols = g.get("col") or []
     if cols:
-        out.append("<h2>コラムで取り上げた日</h2><ul>")
+        # ★2026-12-31: 日付と見出しだけでなく、コラムの本文も載せる（人の文が主役のページにする）
+        out.append("<h2>コラムで取り上げた日</h2>")
         for c in cols[-8:][::-1]:
             d = dd[c["i"]]
-            out.append(f'<li><a href="{home}d/{d}/">{d}</a>　{e(c["h"])}</li>')
-        out.append("</ul>")
+            cj = read_json(DATA / "columns" / f"{d}.json", {}) or {}
+            out.append(f'<h3><a href="{home}d/{d}/">{d}</a>　{e(c["h"])}</h3>')
+            for para in str(cj.get("body") or "").split("\n"):
+                if para.strip():
+                    out.append(f"<p>{e(para.strip())}</p>")
 
     # ★「次に流行るかもしれないゲーム」で紹介した日（2026-12-23）。コラムとは別に出す
     nx = [p for p in next_picks_all() if p["game"] == name]
@@ -4557,7 +4594,10 @@ def main():
                 "adj": day_neighbors(day),
                 "ranking": past_rows[:30],
                 # コラムの無い日は検索に出さない（2026-11-27。ゲーム別ページと同じ理由）
-                "noindex": not col}, 2)
+                # ★2026-12-31: コラムのある日も検索に出さない（AdSense 2回目も「有用性の低いコンテンツ」）。
+                #   記録のページは約3,000字のうちコラムが約330字で、9割が自動の表。コラムは週まとめ（/w/）に
+                #   7本まとめて載せ、そちらを検索に出す。ページは今までどおり見られる（noindex,follow）
+                "noindex": True}, 2)
         gdays[day] = day_games(past_rows)
         added += 1
     if added:
@@ -4705,14 +4745,20 @@ def main():
     #   そこで **ページは全部作る（読む人には見える・404を作らない）が、コラムの無いものは
     #   noindex にして、サイトマップにも載せない。** Googleに見せるのは、人が書いた文のあるページだけ。
     _col_games = set()
+    _col_count = {}
     for _f in (DATA / "columns").glob("20??-??-??.json"):
         _c = read_json(_f, None) or {}
         _gn = str(_c.get("game") or "").strip()
         if _gn:
+            _col_count[_gn] = _col_count.get(_gn, 0) + 1
             _col_games.add(_gn)
             _col_games.add(str(disp.get(_gn) or override.get(_gn) or _gn))
     indexed_slugs = set()
-    _next_games = {p["game"] for p in next_picks_all() if p.get("text")}
+    _multi_col = set()
+    for _gn, _n in _col_count.items():
+        if _n >= 2:
+            _multi_col.add(_gn)
+            _multi_col.add(str(disp.get(_gn) or override.get(_gn) or _gn))
     made, index_items = 0, []
     for g in _games:
         # ★日数だけでなく、のべ本数も見る（2026-10-31）。定数のところに理由。
@@ -4740,9 +4786,11 @@ def main():
                              "日ごとの配信数と、取り上げたコラムをまとめています。",
                 "page_body": game_page_html(name, g, _dd, st, "../../",
                                             _plat, cfg, rel),
-                "noindex": name not in _col_games and name not in _next_games}, 2)
-        # ★紹介ツイートで取り上げたゲームも、紹介文が載るので検索に出す（2026-12-23）
-        if name in _col_games or name in _next_games:
+                "noindex": name not in _multi_col}, 2)
+        # ★2026-12-31: 検索に出すのは、コラムで2回以上取り上げたゲームだけ（本文を載せるので人の文が主役になる）。
+        #   1回だけのゲームは本文が約350字で残りは自動の表、ツギクルだけのゲームは紹介文60字ほどなので出さない
+        #   （12-23 に「ツギクルのゲームも出す」としたのは戻した）。加筆して濃くしたら昇格させる
+        if name in _multi_col:
             indexed_slugs.add(slug)
         index_items.append((name, slug, n_days))
         made += 1
@@ -4758,7 +4806,7 @@ def main():
             "meta_desc": "VTuber・ゲーム実況者がどのゲームを何日配信したか。"
                          "ゲームごとのページを一覧にしています。",
             "page_body": games_index_html(index_items, "../")}, 1)
-    log(f"ゲーム別のページのうち検索に出すもの（コラムあり）: {len(indexed_slugs)} 枚。ほかは noindex")
+    log(f"ゲーム別のページのうち検索に出すもの（コラム2回以上）: {len(indexed_slugs)} 枚。ほかは noindex")
     log(f"ゲーム別のページを {made} 枚書き出しました"
         f"（{GAME_PAGE_MIN}日以上・のべ{GAME_PAGE_MIN_VIDEOS}本以上）")
 
@@ -4783,7 +4831,9 @@ def main():
             "meta_og": "新作ウォッチ ── いま配信されている新作ゲーム",
             "meta_desc": "発売から60日以内の新作ゲームだけを、VTuber・ゲーム実況者の"
                          "配信チャンネル数の多い順に並べています。毎日更新。",
-            "page_body": _nw_html}, 1)
+            "page_body": _nw_html,
+            # ★2026-12-31: 自動のランキングだけのページなので検索には出さない（AdSense の見直し）
+            "noindex": True}, 1)
     log(f"新作ウォッチ: 発売後 {len(_nw_new)} 本 ／ 発売前 {len(_nw_soon)} 本")
     # 朝の窓と steam_media.py（紹介ツイートの画像の候補）が読む（2026-11-19）
     _ld = read_json(SITE / "leads.json", {}) or {}
@@ -4852,12 +4902,10 @@ def main():
                 (f"{site_url}/terms/", "yearly", "0.3"),
                 (f"{site_url}/archive/", "daily", "0.6"),
                 (f"{site_url}/matome/", "weekly", "0.8"),
-                (f"{site_url}/new/", "daily", "0.8"),
                 (f"{site_url}/next/", "daily", "0.7")]
         urls += [(f"{site_url}/{x['slug']}/{x['key']}/", "monthly", "0.7")
                  for x in specials]
-        urls += [(f"{site_url}/d/{a['date']}/", "monthly", "0.4") for a in archive
-                 if a.get("column")]      # コラムの無い日は載せない（2026-11-27）
+        # 記録のページ（/d/）は載せない（2026-12-31。週まとめにコラムを載せて、そちらを出す）
         # ゲーム別ページ。日本語のURLはそのままだと読めないので符号化する
         urls += [(f"{site_url}/g/", "weekly", "0.7")]
         urls += [(f"{site_url}/g/{quote(sl)}/", "weekly", "0.6")

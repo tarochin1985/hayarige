@@ -160,10 +160,11 @@ def tally_period(videos, idx, disp, override, a=None, b=None):
     for name, e in g.items():
         uch = len(e["ch"])
         rep = sum(1 for c in e["ch"].values() if c >= 3)
+        one = sum(1 for c in e["ch"].values() if c == 1)
         out.append({
             "game": choose_name(name, disp.get(name), e["titles"], override),
             "key": name, "uch": uch, "n": e["n"], "days": len(e["days"]),
-            "rep3": rep, "views": e["views"],
+            "rep3": rep, "one": one, "views": e["views"],
             "per_ch": round(e["n"] / uch, 2) if uch else 0,
             "rep3_pct": round(100 * rep / uch, 1) if uch else 0,
             "first": sorted(e["first"].values()),
@@ -383,6 +384,64 @@ def main():
                          r["pk_day"][5:].replace("-", "/"), r["usual"],
                          r["gain"], r["h1"], r["h2"]))
 
+    # ---- ハマり度と一撃力（2026-12-31 たろちんさん）-----------------------
+    # > 単発で終わる短いゲームなどはこのサイトで強く扱いたい部分なので
+    # > ハマり度の対となる指標もほしい。一発ネタとして強烈だったものを高く評価する指標
+    # ハマり度 … 配信した人のうち3本以上出した人の割合。人数が少ないと割合が
+    #            ぶれるので HAMARI_MIN 人以上だけ。割合の高い順
+    # 一撃力   … ほぼ全員（ICHIGEKI_PCT 以上）が1本だけで終わったゲームを、
+    #            その1本だけの人数で並べる。割合で並べると「18人が1本ずつ」の
+    #            小さいゲームが上に来るので、人数（どれだけ一斉に触られたか）で比べる
+    # ★ハマり度は新作だけ（2026-12-31 たろちんさん）
+    # > ハマり度はどうしても定番ゲームばかりになりそう。旬のゲームを拾いたいという
+    # > サイトのコンセプトからいくと…発売から60日以内のゲーム（新作ウォッチと同じ基準）の中で
+    # 期間のどこかで「発売から60日以内」だったゲーム＝発売日が「期間の初日の60日前」から
+    # 期間の最終日まで。発売日は新作ウォッチと同じもの（new_watch.release_dates）
+    HAMARI_MIN, ICHIGEKI_PCT = 10, 90
+    from new_watch import release_dates, NEW_DAYS
+    _rd = release_dates()
+    _lo = (datetime.datetime.strptime(a, "%Y-%m-%d")
+           - datetime.timedelta(days=NEW_DAYS)).strftime("%Y-%m-%d")
+
+    def _is_new(r):
+        d = str(_rd.get(r["key"]) or _rd.get(r["game"]) or "")[:10]
+        return len(d) == 10 and _lo <= d <= b
+    ham = sorted([r for r in rows if r["uch"] >= HAMARI_MIN and _is_new(r)],
+                 key=lambda r: (-r["rep3_pct"], -r["uch"]))
+    ich = sorted([r for r in rows if r["uch"] >= 15
+                  and 100 * r["one"] / r["uch"] >= ICHIGEKI_PCT],
+                 key=lambda r: (-r["one"], -r["uch"]))
+    top = min(o.top, 10)
+    print()
+    print(f"=== {a}〜{b} ハマり度（発売から{NEW_DAYS}日以内の新作で{HAMARI_MIN}人以上。3本以上出した人の割合）===")
+    if o.md:
+        print()
+        print("| ゲーム | ハマり度 | 3本以上の人 | 配信した人 | 1人あたり | 発売日 |")
+        print("|---|---|---|---|---|---|")
+        for r in ham[:top]:
+            d = str(_rd.get(r["key"]) or _rd.get(r["game"]))[:10]
+            print("| %s | **%.0f%%** | %d人 | %d人 | %.1f本 | %s |"
+                  % (r["game"], r["rep3_pct"], r["rep3"], r["uch"], r["per_ch"],
+                     d[5:].replace("-", "/")))
+    else:
+        for i2, r in enumerate(ham[:top], 1):
+            print("%3d %-32s %5.0f%% %4d/%-4d人 %6.1f本"
+                  % (i2, r["game"][:30], r["rep3_pct"], r["rep3"], r["uch"], r["per_ch"]))
+    print()
+    print(f"=== {a}〜{b} 一撃力（{ICHIGEKI_PCT}%以上の人が1本だけ。その人数の多い順）===")
+    if o.md:
+        print()
+        print("| ゲーム | 一撃力 | 配信した人 | 1本だけの割合 | 出た日数 |")
+        print("|---|---|---|---|---|")
+        for r in ich[:top]:
+            print("| %s | **%d人** | %d人 | %.0f%% | %d日 |"
+                  % (r["game"], r["one"], r["uch"], 100 * r["one"] / r["uch"], r["days"]))
+    else:
+        for i2, r in enumerate(ich[:top], 1):
+            print("%3d %-32s %5d人 %5d人中 %4.0f%% %3d日"
+                  % (i2, r["game"][:30], r["one"], r["uch"],
+                     100 * r["one"] / r["uch"], r["days"]))
+
     if o.save:
         led = read_json(LEDGER, {}) or {}
         if label in led and led[label].get("full") and not o.force:
@@ -398,9 +457,10 @@ def main():
                 # 監視チャンネルが増え続けているので、人数をそのまま
                 # 引き算・割り算すると何もしていないゲームまで伸びて見える。
                 "channels_total": ch_total,
-                # [実人数, 本数, 日数, 3本以上, 前半の人数, 後半の人数]
+                # [実人数, 本数, 日数, 3本以上, 前半の人数, 後半の人数, 1本だけ]
+                # （7つ目の「1本だけ」は 2026-12 から。一撃力に使う）
                 "games": {r["key"]: [r["uch"], r["n"], r["days"], r["rep3"],
-                                     r["h1"], r["h2"]]
+                                     r["h1"], r["h2"], r["one"]]
                           for r in rows},
             }
             write_json(LEDGER, dict(sorted(led.items())))
