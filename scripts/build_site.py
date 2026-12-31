@@ -2243,11 +2243,28 @@ def records_html(rec):
                        + "".join(f"<th>{e(x)}</th>" for x in cols)
                        + "</tr></thead>")
         out.append("<tbody>")
-        for row in t.get("rows") or []:
-            cells = row if isinstance(row, (list, tuple)) else [row]
-            out.append("<tr>" + "".join(
-                f'<td>{e(str("" if x is None else x))}</td>' for x in cells)
-                + "</tr>")
+        # ★棒（2026-12-31）。"bar": 列の番号（0から）を書くと、その列の数の大きさを
+        #   横棒で見せる。文字ばかりのページを少しでも絵で読めるように（AdSense の見直し）
+        bar = t.get("bar")
+        rows_ = [r if isinstance(r, (list, tuple)) else [r] for r in (t.get("rows") or [])]
+
+        def _num(x):
+            m = re.search(r"-?\d+(?:\.\d+)?", str(x or "").replace(",", ""))
+            return float(m.group()) if m else None
+        top = 0.0
+        if isinstance(bar, int) and not isinstance(bar, bool):
+            top = max([_num(r[bar]) or 0 for r in rows_ if len(r) > bar] or [0])
+        for cells in rows_:
+            tds = []
+            for ci, x in enumerate(cells):
+                v = e(str("" if x is None else x))
+                n = _num(x) if (ci == bar and top > 0) else None
+                if n is not None and n > 0:
+                    tds.append(f'<td class="barc"><span class="bar" style="width:{max(3, round(100 * n / top))}%"></span>'
+                               f'<span class="barv">{v}</span></td>')
+                else:
+                    tds.append(f"<td>{v}</td>")
+            out.append("<tr>" + "".join(tds) + "</tr>")
         out.append("</tbody></table></div>")
         if str(t.get("note") or "").strip():
             out.append(f'<p class="recnote">{rich(str(t["note"]))}</p>')
