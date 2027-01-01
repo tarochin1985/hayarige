@@ -84,7 +84,7 @@ def print_records(a, b, out, weekly):
     out.append(f"## 記録（{a}〜{b}。{len(have)}日分を集計／期間は{n}日"
                + (f"。欠け: {', '.join(str(d) for d in days_of(a, b) if d not in have)}" if len(have) < n else "") + "）")
     out.append("※ 各日の記録には上位30ゲームしか残っていない。「0本」は「その日30位以内に入らなかった」という意味で、1本も無かったとは限らない")
-    out.append("上位10（延べ配信数・のべチャンネル数）:")
+    out.append("上位10（延べ配信数・のべチャンネル数。★各日の上位30だけを足した数。下の (b)(c)(d) の台帳の数とは合わない）:")
     for k, (g, v) in enumerate(vids.most_common(10), 1):
         out.append(f"  {k}. {g} … {v}本・のべ{chs[g]}ch")
     if weekly:
@@ -147,7 +147,7 @@ def series(a, b, vids, out):
     names = [g for g, _ in tot.most_common(25)]
     out.append(f"## 候補探し (b)(c)(d) 日ごとのチャンネル数（{ds[0]:%m/%d}〜{ds[-1]:%m/%d}。増え続けた／跳ねて消えた／戻ってきた、を読むのは窓）")
     if len(ds) > 14:
-        out.append("  （期間が長いので週ごとの合計）")
+        out.append("  （期間が長いので週ごとの合計。★台帳＝全ゲームから数えた数で、上の「上位10」とは単位が違う。本文では混ぜず、書くならどちらの数か書き分ける）")
     for g in names:
         vals = []
         for d in ds:
@@ -188,14 +188,14 @@ def steam_voices(vids, out):
 
 
 def kinds_for_month(today):
-    """月まとめの手順書「今日どのまとめを作るか」と同じ。"""
+    """月まとめの手順書「今日どのまとめを作るか」と同じ。
+    ★2027-01-01 たろちんさん: 四半期・下半期は作らない（月まとめ・年間と中身が重なる）。
+      上半期・年間は1日には作らず、数日後に別の窓（年間・上半期まとめ）で作る"""
     k = ["先月のまとめ"]
-    if today.month in (1, 4, 7, 10):
-        k.append("前の四半期のまとめ")
     if today.month == 7:
-        k.append("上半期（1〜6月）のまとめ")
+        k.append("（上半期のまとめは今日ではなく、7月4日ごろに別の窓で作る）")
     if today.month == 1:
-        k.append("前年の年間まとめ")
+        k.append("（前年の年間まとめは今日ではなく、1月4日ごろに別の窓で作る）")
     return k
 
 

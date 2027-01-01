@@ -1093,7 +1093,8 @@ def warn_bad_column_names():
     """
     pats = (("columns", r"\d{4}-\d{2}-\d{2}", "<その日>.json（例 2026-10-15.json）"),
             ("columns/weekly", r"\d{4}-\d{2}-\d{2}", "<その週の月曜>.json"),
-            ("columns/monthly", r"\d{4}-\d{2}", "<その月>.json（例 2026-10.json）"))
+            ("columns/monthly", r"\d{4}-\d{2}", "<その月>.json（例 2026-10.json）"),
+            ("columns/yearly", YEARLY_KEY, "<年>.json か <年>-H1.json（例 2026.json）"))
     for sub, pat, how in pats:
         d = DATA / sub
         if not d.is_dir():
@@ -1249,7 +1250,8 @@ def purge_old(site_url):
         key = k.split("/")[-1]
         try:
             end = special_period_end(
-                {"kind": "monthly" if len(key) == 7 else "weekly", "key": key})
+                {"kind": "monthly" if len(key) == 7
+                 else "yearly" if re.fullmatch(YEARLY_KEY, key) else "weekly", "key": key})
         except (ValueError, IndexError):
             continue
         if (datetime.now(JST).replace(tzinfo=None) - end).days > KEEP_DAYS:
@@ -1587,13 +1589,29 @@ def watched_channels():
 #   {"title": "見出し", "lead": "リード（任意）",
 #    "sections": [{"h": "小見出し（任意）", "body": "本文"}],
 #    "sources": [{"t": "見出し", "u": "https://..."}]}
-SPECIALS = [("weekly", "w", "週まとめ"), ("monthly", "m", "月まとめ")]
+SPECIALS = [("weekly", "w", "週まとめ"), ("monthly", "m", "月まとめ"),
+            ("yearly", "y", "年間・上半期まとめ")]
+# ★年間・上半期（2027-01-01 たろちんさん）。四半期・下半期は作らない（月まとめ・年間と中身が重なるので）。
+#   data/columns/yearly/2026.json    … 年間（1〜12月。2026年はサイトが始まった8月末から）  → /y/2026/
+#   data/columns/yearly/2027-H1.json … 上半期（1〜6月）                                     → /y/2027-H1/
+YEARLY_KEY = r"\d{4}(?:-H1)?"
+
+
+def yearly_span(key):
+    """年間・上半期のファイル名から (始まり, 終わり)。"""
+    y = int(key[:4])
+    if key.endswith("-H1"):
+        return datetime(y, 1, 1), datetime(y, 6, 30)
+    return datetime(y, 1, 1), datetime(y, 12, 31)
 
 
 def special_key_label(kind, key):
     """ファイル名から、人が読む見出しを作る。"""
     if kind == "monthly":
         return f"{int(key[:4])}年{int(key[5:7])}月のまとめ"
+    if kind == "yearly":
+        return (f"{int(key[:4])}年上半期のまとめ" if key.endswith("-H1")
+                else f"{int(key[:4])}年のまとめ")
     d = datetime.strptime(key, "%Y-%m-%d")
     end = d + timedelta(days=6)
     return (f"{d.year}年{d.month}月{d.day}日〜{end.month}月{end.day}日の週まとめ")
@@ -1607,6 +1625,9 @@ def load_specials():
         if not d.is_dir():
             continue
         for f in sorted(d.glob("*.json")):
+            if kind == "yearly" and not re.fullmatch(YEARLY_KEY, f.stem):
+                log(f"まとめを載せません（{kind}/{f.name}）: 名前は 2026.json か 2027-H1.json の形")
+                continue
             c = read_json(f, None)
             bad = check_special(c)
             if bad:
@@ -1707,6 +1728,7 @@ def game_art(item):
         end = special_period_end(item)
         start = (datetime(int(item["key"][:4]), int(item["key"][5:7]), 1)
                  if item["kind"] == "monthly"
+                 else yearly_span(item["key"])[0] if item["kind"] == "yearly"
                  else datetime.strptime(item["key"], "%Y-%m-%d"))
         want = M.compact(name)
         best = None
@@ -1792,7 +1814,7 @@ def special_thumb(c, item=None, home=""):
         if m:
             return {"th": f"https://i.ytimg.com/vi/{m.group(1)}/mqdefault.jpg",
                     "by": str(hero.get("by", "")), "own": False}
-        if item and item["kind"] == "monthly":
+        if item and item["kind"] in ("monthly", "yearly"):
             art = game_art(item)
             if art.get("th"):
                 return {"th": art["th"], "by": art.get("by", ""), "own": False}
@@ -1809,6 +1831,8 @@ def special_thumb(c, item=None, home=""):
 
 def special_period_end(item):
     """その まとめ が扱っている期間の最終日。"""
+    if item["kind"] == "yearly":
+        return yearly_span(item["key"])[1]
     if item["kind"] == "monthly":
         y, m = int(item["key"][:4]), int(item["key"][5:7])
         nxt = datetime(y + (m == 12), (m % 12) + 1, 1)
@@ -1827,7 +1851,7 @@ def special_period_end(item):
 # 週まとめがトップから消えていた。種類ごとに新しい1本を選ぶ形にした。
 # 月のほうが長いのは、1か月に1本しか出ないため。次が出るまで置いておきたい
 # （次が出れば、新しいほうが選ばれて自動的に入れ替わる）。
-SHOW_DAYS = {"weekly": 14, "monthly": 40}
+SHOW_DAYS = {"weekly": 14, "monthly": 40, "yearly": 40}
 # ★更新から何日「NEW」を付けるか（2026-11-27 たろちんさん「週まとめ、月まとめが更新されたことも
 #   現状だとわかりにくいので更新から数日は『New』マークをつけるとか」）。期間の最終日の翌日に出るので、
 #   最終日から数える
@@ -3557,7 +3581,9 @@ def rss_xml(site_url, specials):
         for sec in (c.get("sections") or [])[:1]:
             if isinstance(sec, dict) and sec.get("body"):
                 body = (body + "\n\n" + plain(sec["body"])).strip()
-        day = x["key"] if x["kind"] == "weekly" else x["key"] + "-01"
+        day = (x["key"] if x["kind"] == "weekly"
+               else special_period_end(x).strftime("%Y-%m-%d") if x["kind"] == "yearly"
+               else x["key"] + "-01")
         items.append({"t": f"【{x['label']}】{x['title']}",
                       "u": f"{site_url}/{x['slug']}/{x['key']}/",
                       "d": _rfc822(day, 9), "b": body, "k": day})
@@ -4523,6 +4549,25 @@ def main():
     # それより前は元データを消してある（YouTubeの規約）ので直せない。
     # だから、辞書に足すのは早いほうがよい。
     gdays = read_json(DATA / "game_days.json", {}) or {}
+    # ★名前の付け替え（2027-01-01）。辞書の正式名が替わると、台帳はその日から新しい名前で
+    #   記録され、同じゲームが2つの名前に割れる（「フォートナイト」8/26〜11/22 と「Fortnite」11/23〜。
+    #   月まとめの窓が「+1.28ポイント伸びた」と誤って出た）。data/名前の付け替え.json の
+    #   {"古い名前": "今の名前"} に従って、古い日の記録を今の名前に寄せる（同じ日に両方あれば足す）
+    _ren = {k: v for k, v in (read_json(DATA / "名前の付け替え.json", {}) or {}).items()
+            if not str(k).startswith("_") and isinstance(v, str) and v}
+    if _ren:
+        _moved = 0
+        for _d, _gs in gdays.items():
+            for _old, _new in _ren.items():
+                if _old in _gs and _old != _new:
+                    _v = _gs.pop(_old)
+                    if _new in _gs and isinstance(_v, list) and isinstance(_gs[_new], list):
+                        _gs[_new] = [a + b for a, b in zip(_gs[_new], _v)]
+                    else:
+                        _gs[_new] = _v
+                    _moved += 1
+        if _moved:
+            log(f"台帳の名前を付け替えました: {_moved}件（data/名前の付け替え.json）")
     state = read_json(DATA / "build_state.json", {}) or {}
     fingerprint = matcher_fingerprint()
     remake_all = state.get("fingerprint") != fingerprint

@@ -432,12 +432,30 @@ STEPS_MONTH = [[".nw .nm", [23, 21, 19, 18, 17]],
                [".g1", [74, 66, 59, 53, 47, 42, 38]]]
 
 
+RANKED = ("月まとめ", "年間まとめ", "上半期まとめ")   # 札が「ベスト3」の順位表になるもの
+
+
+def span_word(a, label):
+    """投稿文・札に出す期間の言い方。"""
+    if label == "年間まとめ":
+        return f"{a.year}年"
+    if label == "上半期まとめ":
+        return f"{a.year}年上半期"
+    return f"{a.month}月"
+
+
 def period(key):
     """ファイル名から (始まり, 終わり, 見出しの札, URLの一文字) を返す。
 
       2026-09-14 … 週まとめ。その月曜から日曜まで
       2026-09    … 月まとめ。その月の1日から末日まで
     """
+    # ★年間・上半期（2027-01-01）。data/columns/yearly/2026.json・2027-H1.json。札は月まとめと同じ順位表
+    if re.fullmatch(r"\d{4}", key):
+        return datetime(int(key), 1, 1), datetime(int(key), 12, 31), "年間まとめ", "y"
+    if re.fullmatch(r"\d{4}-H1", key):
+        y = int(key[:4])
+        return datetime(y, 1, 1), datetime(y, 6, 30), "上半期まとめ", "y"
     if re.fullmatch(r"\d{4}-\d{2}", key):
         a = datetime.strptime(key + "-01", "%Y-%m-%d")
         nxt = datetime(a.year + (a.month == 12), (a.month % 12) + 1, 1)
@@ -549,7 +567,7 @@ def pics_parts(col, key=""):
     for src in (col.get("sources") or []):
         if isinstance(src, dict):
             add(src.get("u"), channel_of(src.get("t")))
-    if len(out) < 3 and key and period(key)[2] == "月まとめ":
+    if len(out) < 3 and key and period(key)[2] in RANKED:
         for x in best_pics(col, key):
             if x["th"] not in {y["th"] for y in out}:
                 out.append(x)
@@ -764,7 +782,7 @@ def new_html(names):
     return f'<div class="colR"><ul class="nw">{lis}</ul></div>'
 
 
-def best_html(col, title, pics=""):
+def best_html(col, title, pics="", eye=BEST_LABEL):
     """月まとめの札の中身。1位が取れなければ None（週と同じ形に戻る）。
 
     2026-11-01 から2段組み（たろちんさん）。
@@ -795,9 +813,9 @@ def best_html(col, title, pics=""):
                if hd else "")
             + f"</div></div>{rest}{pics}</div>")
     heads = (f'<div class="heads"><div class="hl">'
-             f'<span class="eye">{BOLT}{e(BEST_LABEL)}</span></div>'
+             f'<span class="eye">{BOLT}{e(eye)}</span></div>'
              + (f'<div class="hr"><span class="eye nwl">{PLUS}'
-                f'{e(NEW_LABEL)}</span></div>' if fresh else "")
+                f'{e(NEW_LABEL if eye == BEST_LABEL else "今年の新顔" if "上半期" not in eye else "上半期の新顔")}</span></div>' if fresh else "")
              + "</div>")
     return (f'<section class="card best{"" if rest else " solo"}">'
             f'{heads}<div class="cols">{left}{new_html(fresh)}</div></section>')
@@ -837,13 +855,17 @@ def build(col, key, theme="dark", pics=False):
                  "textfont": th["textfont"], "titleweight": th["titleweight"],
                  "gamestroke": th["gamestroke"]}
     # 月まとめの札に `sub` は渡さない（2026-11-01。投稿文のほうには載る）
-    card = best_html(col, title, ph) if label == "月まとめ" else None
+    eye = {"年間まとめ": f"{a.year}年のハヤリゲー ベスト3",
+           "上半期まとめ": f"{a.year}年上半期のハヤリゲー ベスト3"}.get(label, BEST_LABEL)
+    card = best_html(col, title, ph, eye) if label in RANKED else None
     steps = STEPS_MONTH if card else STEPS_WEEK
     if card is None:
         card = week_html(label, title, sub, also, ph)
     return PAGE % {
         "css": css, "vars": th["vars"], "fontlink": font_link(th["fontq"]),
-        "range": (a.strftime("%Y.%m") if label == "月まとめ"
+        "range": (a.strftime("%Y") if label == "年間まとめ"
+                  else a.strftime("%Y.01–06") if label == "上半期まとめ"
+                  else a.strftime("%Y.%m") if label in RANKED
                   else f"{a.strftime('%Y.%m.%d')} – {b.strftime('%m.%d')}"),
         "counts": e(week_counts(a, b)),
         "card": card,
@@ -908,14 +930,14 @@ def tweet_text(col, key):
     #   50〜100字の説明はどうやっても入らない。見出しの★行が「何が起きたか」を
     #   受け持っているので、無くても投稿文は成立している。
     #     > 投稿文からも省く
-    if label == "月まとめ":
+    if label in RANKED:
         sub = ""
     head = title if title.startswith("★") else "★" + title
     url = f"{CTA}\nhttps://{site_url()}/{slug}/{key}/"
-    best = best_parts(col) if label == "月まとめ" else []
-    if label == "月まとめ":
+    best = best_parts(col) if label in RANKED else []
+    if label in RANKED:
         kind = "ベスト3" if best else "まとめ"
-        top = f"{a.month}月の #ハヤリゲー {kind}🎮\n\n{head}"
+        top = f"{span_word(a, label)}の #ハヤリゲー {kind}🎮\n\n{head}"
     else:
         span = f"{a.month}/{a.day}〜{b.month}/{b.day}"
         top = f"先週の #ハヤリゲー（{span}）🎮\n\n{head}"
@@ -1009,7 +1031,7 @@ def shoot(pages, theme):
 def all_columns():
     """まとめのJSONを全部。[(種類, URLの一文字, Path), …]"""
     out = []
-    for kind, slug in (("weekly", "w"), ("monthly", "m")):
+    for kind, slug in (("weekly", "w"), ("monthly", "m"), ("yearly", "y")):
         d = DATA / "columns" / kind
         if d.is_dir():
             out += [(kind, slug, f) for f in sorted(d.glob("*.json"))]
@@ -1091,6 +1113,19 @@ def for_site(theme, force=False):
         tag = f"{slug}/{key}"
         now = digest(f)
         seen_pages.add(tag)
+        # ★Muse が作ったサムネ（2026-12-31 たろちんさん「月まとめのサムネとかも文字だけのやつ弱いので
+        #   Museとかに頼んで作ってもらう」）。data/thumbs/<m か w>/<key>.png があれば、
+        #   作ったカードの代わりにそれをページの画像（Xやnoteに貼ったときの絵）にする。
+        #   投稿用の card_m.png（配信のサムネ入り）はこれまでどおり作る
+        muse = DATA / "thumbs" / slug / f"{key}.png"
+        if muse.is_file():
+            data_ = muse.read_bytes()
+            if not png.is_file() or png.read_bytes() != data_:
+                png.parent.mkdir(parents=True, exist_ok=True)
+                png.write_bytes(data_)
+                made.append(f"{slug}/{key}/card.png（Muse のサムネ）")
+            marks[tag] = "muse:" + hashlib.sha1(data_).hexdigest()[:12]
+            continue
         if not force and png.is_file():
             if marks.get(tag) == now:
                 continue
@@ -1263,7 +1298,7 @@ def main():
     log(f"見出し: {title}（{len(title)}字）")
     # 月まとめは2026-11-01から、説明をどこにも使わない（札からも投稿文からも
     # 外した。理由は tweet_text のコメント）。字数の見張りも月では出さない。
-    if kind == "月まとめ":
+    if kind in RANKED:
         if (col.get("card") or {}).get("sub"):
             log("※ 月まとめでは card.sub を使っていません"
                 "（札にも投稿文にも出ません）。書かなくて構いません")
@@ -1276,8 +1311,8 @@ def main():
             log("※ 説明が短めです（目安は50〜100字）。"
                 "何が起きたのかがここだけで分かる長さにしてください")
 
-    best = best_parts(col) if kind == "月まとめ" else []
-    if kind == "月まとめ":
+    best = best_parts(col) if kind in RANKED else []
+    if kind in RANKED:
         if not best:
             log("⚠️ 1位〜3位が見つかりません（card.best も、sections の"
                 "「1位 ◯◯」もありません）。週まとめと同じ形で出します")
@@ -1339,11 +1374,11 @@ def main():
         # 何字詰めればいいのかが分からず、何度も作り直すことになる。
         # 日本語は1字で2文字ぶん数えるので、超過の半分が削る字数の目安。
         over = n - 280
-        where = ("1位〜3位のゲーム名を通称に縮めて" if kind == "月まとめ"
+        where = ("1位〜3位のゲーム名を通称に縮めて" if kind in RANKED
                  else "「こんなこともありました」の2行を詰めて")
         log(f"⚠️ Xの上限を {over} 文字ぶん超えています（約{-(-over // 2)}字）。"
             f"見出しを短くするか、{where}ください。")
-        if kind == "月まとめ":
+        if kind in RANKED:
             log("   『トルネコの大冒険 ちょっとステキなリマスター』のような長い名前は"
                 "card.best に通称を書いてください（本文の小見出しはそのままでよい）。")
         else:
