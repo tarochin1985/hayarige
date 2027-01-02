@@ -121,6 +121,62 @@ a{color:inherit}
   .hotcard .hbuy{padding:0 10px 10px;gap:5px}
   .hotcard .hbuy a{font-size:10.5px;padding:4px 8px}
 }
+/* ★いま伸びてるゲーム（2027-01-02）。トップだけ #hot に v2grid が付く。札は4つ＋急上昇 */
+#hot.v2grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#hot.v2grid .hotcard.big{grid-column:span 2;grid-row:span 2}
+#hot.v2grid .hotcard.big .hth img,#hot.v2grid .hotcard.big .hth .ph{aspect-ratio:16/9}
+.kb{display:inline-block;font-size:11.5px;font-weight:700;line-height:1.4;padding:2px 9px;border-radius:99px;color:#fff;background:#666}
+.kb.new{background:#0B6B70}.kb.soon{background:#7a4cc2}.kb.jiwa{background:#2b8a3e}.kb.up{background:#d9480f}.kb.back{background:#6b7280}
+.hotcard .hth .kb{position:absolute;left:9px;top:9px}
+.v2m{display:flex;align-items:baseline;gap:5px}
+.v2m b{font-family:"Roboto Mono",monospace;font-size:24px;font-weight:900;color:var(--hot);line-height:1.1}
+.v2m span{font-size:11.5px;color:var(--ink-3)}
+.hotcard.big .n{font-size:21px}
+.hotcard.big .v2m b{font-size:38px}
+.v2t{font-size:11.5px;color:var(--ink-3);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.v2more{text-align:right;margin-top:8px;font-size:13.5px}
+.v2more a{color:var(--accent);font-weight:700}
+/* いま盛り上がってる企画 */
+.kkl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kk{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;background:var(--card);box-shadow:var(--sh)}
+.kk b{font-size:16.5px;font-family:"Zen Kaku Gothic New",sans-serif}
+.kk .kc{align-self:flex-start;font-size:11px;font-weight:700;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--accent)}
+.kk .kn{font-size:12.5px;color:var(--ink-2)}
+.kk .kw{font-size:13px;line-height:1.7}
+.kk .kg{font-size:12px;color:var(--ink-3)}
+.kk .kg span{display:inline-block;margin:3px 6px 0 0;padding:1px 8px;border:1px solid var(--line);border-radius:99px}
+/* みんなが遊んでるゲーム（トップ）: 10位まで。11〜30位は押すと開く */
+#rows .lrow.more-row{display:none}
+#rank-sec.open #rows .lrow.more-row{display:flex}
+.rkmore{display:block;margin:10px auto 0;font:inherit;font-size:13.5px;font-weight:700;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:7px 18px;cursor:pointer}
+#rank-sec.open .rkmore{display:none}
+/* トップのまとめは、コラムの下の小さいカード（2027-01-02） */
+.is-top #mt-sec .mt{padding:9px 12px;min-height:0}
+.is-top #mt-sec .mt img{width:104px;height:58px;object-fit:cover}
+.is-top #mt-sec .mt .tt{font-size:14px}
+.is-top #mt-sec .mt .sub{display:none}
+/* コラムの「続きを読む」はスマホだけ */
+.pick .more{display:none}
+@media(max-width:720px){
+  #hot.v2grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  #hot.v2grid .hotcard.big{grid-row:auto}
+  .hotcard.big .n{font-size:17px}
+  .v2m b{font-size:20px}.hotcard.big .v2m b{font-size:28px}
+  #hot.v2grid .hotcard:not(.big) .v2t{display:none}
+  .kkl{grid-template-columns:1fr}
+  .nav{flex-wrap:nowrap!important;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+  .nav a{flex:0 0 auto;white-space:nowrap}
+  .is-top .follow{display:none}
+  .is-top #pick .heroimg{width:100%;height:150px;object-fit:cover}
+  .is-top #pick .ptxt p{display:none}
+  .is-top #pick .ptxt p:first-of-type{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .is-top #pick .who,.is-top #pick .src,.is-top #pick .buy{display:none}
+  .is-top .pick .more{display:inline-block;margin:4px 0 0;color:var(--accent);font-weight:700;font-size:14px;cursor:pointer}
+  #colmore:checked + .pick .ptxt p{display:block!important;-webkit-line-clamp:unset}
+  #colmore:checked + .pick .who,#colmore:checked + .pick .src{display:flex!important}
+  #colmore:checked + .pick .buy{display:flex!important}
+  #colmore:checked + .pick .more{display:none!important}
+}
 /* 倍率だけでは大きさが伝わらない（1件が3件でも ×3）。実数の変化も並べる */
 .hotcard .delta{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--ink-3)}
 .hotcard .delta{flex-wrap:wrap}
@@ -477,6 +533,9 @@ footer{font-size:11.5px;color:var(--ink-3);text-align:center;border-top:1px soli
 .pick .badge.oshi{background:var(--accent);color:var(--card);
  font-family:"Zen Kaku Gothic New",sans-serif;letter-spacing:.06em;font-size:11px}
 .pick.oshi::before{background:var(--accent)}
+.pick .badge.kb{font-family:"Zen Kaku Gothic New",sans-serif;letter-spacing:.04em;font-size:11.5px;border-radius:99px;padding:3px 10px}
+.pick .badge.kb.new{background:#0B6B70}.pick .badge.kb.soon{background:#7a4cc2}.pick .badge.kb.jiwa{background:#2b8a3e}
+.pick .badge.kb.up{background:#d9480f}.pick .badge.kb.back{background:#6b7280}
 .pick .g{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:21px;line-height:1.3}
 /* まとめのカード。週と月の2枚が並ぶ（2026-10-01 たろちんさん）。
    前は「期間の終わりが新しいほう1本だけ」だったので、月まとめが出た日に
@@ -620,13 +679,23 @@ footer{font-size:11.5px;color:var(--ink-3);text-align:center;border-top:1px soli
   <!-- __SSR_ から始まる場所には、build_site が中身をHTMLとして書き込む。
        JavaScriptが動く環境では、同じ内容で描き直される。
        検索エンジンやJSを実行しない読み手には、この静的な中身が渡る。 -->
-  <section class="mtlist" id="mt-sec" style="display:none"></section>
-
   <section id="pick-sec" style="">
     <div class="head"><h2 id="pick-title">この日の注目ゲーム</h2>
       <span class="note" id="pick-note">この日、数字が動いた理由</span></div>
-    <article class="pick" id="pick"><img class="heroimg" src="https://i.ytimg.com/vi/7b9T9La0RPg/mqdefault.jpg" alt="" loading="lazy"><div class="ptxt"><span class="badge">PICK UP</span><div class="g">GUILTY GEAR -STRIVE-</div><div class="hl"><svg class="pt" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.8.8-5 4.6 1.4 6.7L12 17.5 5.9 20.9l1.4-6.7-5-4.6 6.8-.8z"/></svg>「ブレイブルー原人と化してしまう」</div><p>別シリーズ『ブレイブルー』の主人公ラグナ＝ザ＝ブラッドエッジが、12月11日のアップデートで参戦した。アークシステムワークスの対戦格闘ゲームに、体力を奪うソウルイーターも、とどめのブラック・オンスロートもそのまま持ち込まれていて、Xでは「ラグナコンボカッチョイイー‼」と原作再現を喜ぶ声が並んだ。どぐらは懐かしさのあまり「ブレイブルー原人と化してしまう」と白状し、「放心状態になるぐらい感動する」と震えている人もいる。</p><p>同じ更新では、ボタン連打で状況に合った連続技が出る新しい操作タイプのNEXUSも入った。「格ゲー歴14日目」を名乗る人が連日ランクマッチに潜り、復帰勢が初心者にネクサスを薦める枠も立っている。懐かしさで戻ってきた人と、いま初めて握った人が、同じ更新で同時に増えているらしい。追加された曲のうち5曲はYouTubeのContent IDの対象で、公式が配信者向けの注意を添えている。</p><div class="who"><span>どぐら 生駒デビル</span><span>りゅうせい</span><span>錦なか-Nishiki Naka- Ch</span><span>げこりんちゃん🐸Gekorinchan Ch</span></div><div class="src"><a href="https://www.guiltygear.com/ggst/jp/news/post-8579/" target="_blank" rel="noopener">GUILTY GEAR -STRIVE- 公式 — [Ver.2.04] アップデート内容について（2026/12/11）</a><a href="https://www.4gamer.net/games/527/G052700/20261211004/" target="_blank" rel="noopener">4Gamer — 「GUILTY GEAR -STRIVE-」に「BLAZBLUE」のラグナ＝ザ＝ブラッドエッジが参戦。本日12月11日に配信開始</a><a href="https://www.youtube.com/watch?v=QuTi41cKUJU" target="_blank" rel="noopener">どぐら 生駒デビル — 【GGST】まさかの『ラグナ』衝撃参戦！ あまりの懐かしさにブレイブルー原人と化してしまうどぐら</a><a href="https://www.youtube.com/watch?v=uABohiMLGOg" target="_blank" rel="noopener">りゅうせい — GGSTにラグナ参戦で放心状態になるぐらい感動するりゅうせい【ブレイブルー】</a><a href="https://www.youtube.com/watch?v=S4gzikiC9PU" target="_blank" rel="noopener">錦なか-Nishiki Naka- Ch — 【GGST/アドバイス歓迎】格ゲー歴14日目！！レバーレス購入したのでランクとコンボ練習！テスタメントで頑張るぞ！</a><a href="https://www.youtube.com/watch?v=KX8hZMzSHpY" target="_blank" rel="noopener">げこりんちゃん🐸Gekorinchan Ch — 【GGST/ネクサス】初心者に超オススメのネクサスラグナでランクマ！　昔天上界で復帰勢</a></div></div></article>
+    <input type="checkbox" id="colmore" hidden><article class="pick" id="pick"><img class="heroimg" src="https://i.ytimg.com/vi/7b9T9La0RPg/mqdefault.jpg" alt="" loading="lazy"><div class="ptxt"><span class="badge">PICK UP</span><div class="g">GUILTY GEAR -STRIVE-</div><div class="hl"><svg class="pt" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.8.8-5 4.6 1.4 6.7L12 17.5 5.9 20.9l1.4-6.7-5-4.6 6.8-.8z"/></svg>「ブレイブルー原人と化してしまう」</div><p>別シリーズ『ブレイブルー』の主人公ラグナ＝ザ＝ブラッドエッジが、12月11日のアップデートで参戦した。アークシステムワークスの対戦格闘ゲームに、体力を奪うソウルイーターも、とどめのブラック・オンスロートもそのまま持ち込まれていて、Xでは「ラグナコンボカッチョイイー‼」と原作再現を喜ぶ声が並んだ。どぐらは懐かしさのあまり「ブレイブルー原人と化してしまう」と白状し、「放心状態になるぐらい感動する」と震えている人もいる。</p><p>同じ更新では、ボタン連打で状況に合った連続技が出る新しい操作タイプのNEXUSも入った。「格ゲー歴14日目」を名乗る人が連日ランクマッチに潜り、復帰勢が初心者にネクサスを薦める枠も立っている。懐かしさで戻ってきた人と、いま初めて握った人が、同じ更新で同時に増えているらしい。追加された曲のうち5曲はYouTubeのContent IDの対象で、公式が配信者向けの注意を添えている。</p><label for="colmore" class="more">続きを読む</label><div class="who"><span>どぐら 生駒デビル</span><span>りゅうせい</span><span>錦なか-Nishiki Naka- Ch</span><span>げこりんちゃん🐸Gekorinchan Ch</span></div><div class="src"><a href="https://www.guiltygear.com/ggst/jp/news/post-8579/" target="_blank" rel="noopener">GUILTY GEAR -STRIVE- 公式 — [Ver.2.04] アップデート内容について（2026/12/11）</a><a href="https://www.4gamer.net/games/527/G052700/20261211004/" target="_blank" rel="noopener">4Gamer — 「GUILTY GEAR -STRIVE-」に「BLAZBLUE」のラグナ＝ザ＝ブラッドエッジが参戦。本日12月11日に配信開始</a><a href="https://www.youtube.com/watch?v=QuTi41cKUJU" target="_blank" rel="noopener">どぐら 生駒デビル — 【GGST】まさかの『ラグナ』衝撃参戦！ あまりの懐かしさにブレイブルー原人と化してしまうどぐら</a><a href="https://www.youtube.com/watch?v=uABohiMLGOg" target="_blank" rel="noopener">りゅうせい — GGSTにラグナ参戦で放心状態になるぐらい感動するりゅうせい【ブレイブルー】</a><a href="https://www.youtube.com/watch?v=S4gzikiC9PU" target="_blank" rel="noopener">錦なか-Nishiki Naka- Ch — 【GGST/アドバイス歓迎】格ゲー歴14日目！！レバーレス購入したのでランクとコンボ練習！テスタメントで頑張るぞ！</a><a href="https://www.youtube.com/watch?v=KX8hZMzSHpY" target="_blank" rel="noopener">げこりんちゃん🐸Gekorinchan Ch — 【GGST/ネクサス】初心者に超オススメのネクサスラグナでランクマ！　昔天上界で復帰勢</a></div></div></article>
     <div class="share"><span class="sh-l">このコラムを共有</span><a class="sh sh-x" href="https://x.com/intent/post?text=%E3%80%8C%E3%83%96%E3%83%AC%E3%82%A4%E3%83%96%E3%83%AB%E3%83%BC%E5%8E%9F%E4%BA%BA%E3%81%A8%E5%8C%96%E3%81%97%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86%E3%80%8D%EF%BD%9C%E3%80%8EGUILTY%20GEAR%20-STRIVE-%E3%80%8F%20%23%E3%83%8F%E3%83%A4%E3%83%AA%E3%82%B2%E3%83%BC&amp;url=https%3A%2F%2Fhayarige.com%2Fd%2F2026-12-13%2F" target="_blank" rel="noopener nofollow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>X</a><a class="sh sh-bs" href="https://bsky.app/intent/compose?text=%E3%80%8C%E3%83%96%E3%83%AC%E3%82%A4%E3%83%96%E3%83%AB%E3%83%BC%E5%8E%9F%E4%BA%BA%E3%81%A8%E5%8C%96%E3%81%97%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86%E3%80%8D%EF%BD%9C%E3%80%8EGUILTY%20GEAR%20-STRIVE-%E3%80%8F%20%23%E3%83%8F%E3%83%A4%E3%83%AA%E3%82%B2%E3%83%BC%0Ahttps%3A%2F%2Fhayarige.com%2Fd%2F2026-12-13%2F" target="_blank" rel="noopener nofollow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.77 3.44C8.34 5.37 11.1 9.28 12 11.38c.9-2.1 3.66-6.01 6.23-7.94C20.08 2.05 23 .96 23 4.29c0 .67-.38 5.6-.6 6.4-.78 2.78-3.62 3.49-6.14 3.06 4.41.75 5.53 3.23 3.11 5.72-4.6 4.72-6.61-1.19-7.13-2.7-.09-.28-.14-.41-.14-.3 0-.11-.05.02-.14.3-.52 1.51-2.53 7.42-7.13 2.7-2.42-2.49-1.3-4.97 3.11-5.72-2.52.43-5.36-.28-6.14-3.06C.98 9.89.6 4.96.6 4.29.6.96 3.52 2.05 5.37 3.44Z"/></svg>Bluesky</a><a class="sh sh-ln" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fhayarige.com%2Fd%2F2026-12-13%2F&amp;text=%E3%80%8C%E3%83%96%E3%83%AC%E3%82%A4%E3%83%96%E3%83%AB%E3%83%BC%E5%8E%9F%E4%BA%BA%E3%81%A8%E5%8C%96%E3%81%97%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86%E3%80%8D%EF%BD%9C%E3%80%8EGUILTY%20GEAR%20-STRIVE-%E3%80%8F%20%23%E3%83%8F%E3%83%A4%E3%83%AA%E3%82%B2%E3%83%BC" target="_blank" rel="noopener nofollow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.4c5.51 0 10 3.63 10 8.1 0 1.78-.7 3.39-2.22 4.98-2.2 2.53-7.12 5.62-8.24 6.09-1.07.45-.94-.29-.9-.55l.15-.88c.03-.27.07-.68-.03-.94-.11-.29-.57-.44-.9-.51C5 18.03 1.99 14.8 1.99 10.5c0-4.47 4.5-8.1 10.01-8.1ZM8.2 8.2H6.78c-.22 0-.4.18-.4.39v4.8c0 .22.18.39.4.39h2.96c.22 0 .4-.17.4-.39v-.72c0-.21-.18-.39-.4-.39H7.97V8.59c0-.21-.17-.39-.39-.39Zm3.24 0h-.72c-.22 0-.39.18-.39.39v4.8c0 .22.17.39.39.39h.72c.22 0 .4-.17.4-.39v-4.8c0-.21-.18-.39-.4-.39Zm5.35 0h-.72c-.22 0-.4.18-.4.39v2.85L13.47 8.4a.4.4 0 0 0-.32-.2h-.76c-.22 0-.4.18-.4.39v4.8c0 .22.18.39.4.39h.72c.22 0 .4-.17.4-.39v-2.85l2.2 2.97c.07.1.19.16.31.16h.77c.22 0 .39-.17.39-.39v-4.8c0-.21-.17-.39-.39-.39Zm4.02 0h-2.96c-.22 0-.4.18-.4.39v4.8c0 .22.18.39.4.39h2.96c.22 0 .39-.17.39-.39v-.72c0-.21-.17-.39-.39-.39h-1.85v-.72h1.85c.22 0 .39-.17.39-.39v-.72c0-.22-.17-.39-.39-.39h-1.85V9.7h1.85c.22 0 .39-.17.39-.39v-.72c0-.21-.17-.39-.39-.39Z"/></svg>LINE</a><a class="sh sh-hb" href="https://b.hatena.ne.jp/entry/https://hayarige.com/d/2026-12-13/" target="_blank" rel="noopener nofollow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.6 3.2h3.6c1.7 0 2.9.3 3.7.9.8.6 1.2 1.5 1.2 2.7 0 .7-.2 1.3-.5 1.8-.3.5-.8.9-1.4 1.1.8.2 1.4.6 1.8 1.2.4.6.6 1.3.6 2.2 0 1.3-.4 2.3-1.3 3-.9.7-2.1 1-3.7 1H4.6V3.2Zm3.4 5.6c.7 0 1.2-.1 1.5-.4.3-.3.5-.7.5-1.2s-.2-.9-.5-1.2c-.4-.2-.9-.4-1.6-.4h-.8v3.2h.9Zm.2 5.9c.8 0 1.3-.1 1.7-.4.4-.3.6-.8.6-1.4 0-.6-.2-1-.6-1.3-.4-.3-1-.4-1.8-.4h-1v3.5h1.1ZM17.5 14.1c.6 0 1.1.2 1.5.6.4.4.6.9.6 1.5s-.2 1.1-.6 1.5c-.4.4-.9.6-1.5.6s-1.1-.2-1.5-.6a2 2 0 0 1-.6-1.5c0-.6.2-1.1.6-1.5.4-.4.9-.6 1.5-.6Zm1.3-1.4h-2.5V3.2h2.5v9.5Z"/></svg>はてブ</a><button type="button" class="sh sh-cp" data-copy="「ブレイブルー原人と化してしまう」｜『GUILTY GEAR -STRIVE-』 #ハヤリゲー&#10;https://hayarige.com/d/2026-12-13/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 1.6h9.4A3 3 0 0 1 21.4 4.6V16h-2.2V4.6a.8.8 0 0 0-.8-.8H9z"/><path d="M5.6 6h9.2a3 3 0 0 1 3 3v10.4a3 3 0 0 1-3 3H5.6a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3zm0 2.2a.8.8 0 0 0-.8.8v10.4c0 .44.36.8.8.8h9.2a.8.8 0 0 0 .8-.8V9a.8.8 0 0 0-.8-.8z"/></svg><span class="sh-cp-t">リンクをコピー</span></button></div>
+  </section>
+
+  <section class="mtlist" id="mt-sec" style="display:none"></section>
+
+  <section id="hot-sec" style="">
+    <div class="head">
+      <h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="var(--hot)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg><span id="hot-title">この日アツかったゲーム</span></h2>
+      <span class="note" id="hot-note">ふだんの何倍に増えたかで並べています。まだ知られていないゲームほど上に来ます</span>
+    </div>
+    <ul class="hnotes" id="hotnotes"><li>白銀の城は12月14日発売で、並んでいるのは発売前の先行プレイと直前生放送のミラー。電ファミ公式チャンネルも入っている</li><li>Path of Exile 2 は2024年から早期アクセスだったタイトルで、今回が1.0の正式リリース。にじさんじから複数人が同じ日に枠を取っている</li><li>ポケットモンスター エメラルドは、ほとんどが同じチャンネルの朝活配信。バトルタワー1000連勝を狙っている</li><li>Big Walk は4人で歩く協力ゲームで、当サイトの集計に入った日数は37日。急上昇の中ではいちばんの古株</li></ul>
+    <div class="hot-grid" id="hot"><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/eJoxOiebXus/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×8.8</span></span><span class="hbody"><span class="n">NowLoadingが終わらない</span><span class="delta"><span>ふだん 0.8件</span><b>この日 7件</b></span><span class="f"><span>7チャンネルが配信</span><span>22万回 視聴</span></span></span></span></article><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/dkr2TtFFY7I/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×6.3</span></span><span class="hbody"><span class="n">Enshrouded</span><span class="delta"><span>ふだん 0.7件</span><b>この日 5件</b></span><span class="f"><span>5チャンネルが配信</span><span>2,387回 視聴</span></span></span></span></article><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/THWfD4Y2sSI/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×5.0</span></span><span class="hbody"><span class="n">Hollow Knight: Silksong</span><span class="delta"><span>ふだん 0.8件</span><b>この日 4件</b></span><span class="f"><span>4チャンネルが配信</span><span>1.6万回 視聴</span></span></span></span></article><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/VlNcFACSE0c/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×5.0</span></span><span class="hbody"><span class="n">ぷよぷよテトリス2</span><span class="delta"><span>ふだん 0.3件</span><b>この日 4件</b></span><span class="f"><span>3チャンネルが配信</span><span>1.1万回 視聴</span></span></span></span></article><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/mvKLTCPCQaA/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×5.0</span></span><span class="hbody"><span class="n">ペルソナ3 リロード</span><span class="delta"><span>ふだん 0.5件</span><b>この日 4件</b></span><span class="f"><span>4チャンネルが配信</span><span>3,678回 視聴</span></span></span></span></article><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/Pqhfxn2KDqQ/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×4.6</span></span><span class="hbody"><span class="n">Citystate Metropolis</span><span class="delta"><span>ふだん 1.3件</span><b>この日 6件</b></span><span class="f"><span>6チャンネルが配信</span><span>13万回 視聴</span></span></span></span></article></div>
+    
   </section>
 
   <!-- 次に流行るかもしれないゲーム（2026-12-23）。トップは直近3本、日のページはその日に紹介したもの -->
@@ -636,27 +705,27 @@ footer{font-size:11.5px;color:var(--ink-3);text-align:center;border-top:1px soli
     <div class="rclist"><div class="rc nx"><a class="nx-imga" href="../../g/nowloading%E3%81%8C%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84/"><img class="nx-img" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731230/3705d45936d3f5883413e3f1f95cc83c7541a676/header_japanese.jpg?t=1796918763" alt="『NowLoadingが終わらない』" loading="lazy" referrerpolicy="no-referrer"></a><span class="rc-h"><a href="../../g/nowloading%E3%81%8C%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84/">NowLoadingが終わらない</a></span><span class="rc-b">ロード画面のまま進まない世界で、バグやフリーズと戦いながら脱出を目指すメタなアドベンチャー。待つこと自体がゲームになる発想が面白い⏳</span><a class="nx-st" href="https://store.steampowered.com/app/4731230/" target="_blank" rel="noopener">Steamで見る →</a></div><a class="nx-more" href="../../next/">これまでに紹介したゲームを見る →</a></div>
   </section>
 
+  <!-- いま盛り上がってる企画（2027-01-02）。ゲーム名では数えきれない大会・イベント・みんなで使うハッシュタグ。トップだけ -->
+  <section id="kik-sec" style="display:none">
+    <div class="head"><h2>いま盛り上がってる企画</h2>
+      <span class="note">ゲームの名前では数えきれない、大会・イベント・みんなで使うハッシュタグ</span></div>
+    <div class="kkl"></div>
+  </section>
+
   <!-- 週・月のまとめの全文。トップだけ、折りたたんで置く（2026-11-27） -->
   <section id="mtfull-sec" style="display:none"></section>
 
-  <section id="hot-sec" style="">
-    <div class="head">
-      <h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="var(--hot)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg><span id="hot-title">この日アツかったゲーム</span></h2>
-      <span class="note" id="hot-note">ふだんの何倍に増えたかで並べています。まだ知られていないゲームほど上に来ます</span>
-    </div>
-    <ul class="hnotes" id="hotnotes"><li>白銀の城は12月14日発売で、並んでいるのは発売前の先行プレイと直前生放送のミラー。電ファミ公式チャンネルも入っている</li><li>Path of Exile 2 は2024年から早期アクセスだったタイトルで、今回が1.0の正式リリース。にじさんじから複数人が同じ日に枠を取っている</li><li>ポケットモンスター エメラルドは、ほとんどが同じチャンネルの朝活配信。バトルタワー1000連勝を狙っている</li><li>Big Walk は4人で歩く協力ゲームで、当サイトの集計に入った日数は37日。急上昇の中ではいちばんの古株</li></ul>
-    <div class="hot-grid" id="hot"><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/eJoxOiebXus/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×8.8</span></span><span class="hbody"><span class="n">NowLoadingが終わらない</span><span class="delta"><span>ふだん 0.8件</span><b>この日 7件</b></span><span class="f"><span>7チャンネルが配信</span><span>22万回 視聴</span></span></span></span></article><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/dkr2TtFFY7I/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×6.3</span></span><span class="hbody"><span class="n">Enshrouded</span><span class="delta"><span>ふだん 0.7件</span><b>この日 5件</b></span><span class="f"><span>5チャンネルが配信</span><span>2,387回 視聴</span></span></span></span></article><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/THWfD4Y2sSI/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×5.0</span></span><span class="hbody"><span class="n">Hollow Knight: Silksong</span><span class="delta"><span>ふだん 0.8件</span><b>この日 4件</b></span><span class="f"><span>4チャンネルが配信</span><span>1.6万回 視聴</span></span></span></span></article><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/VlNcFACSE0c/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×5.0</span></span><span class="hbody"><span class="n">ぷよぷよテトリス2</span><span class="delta"><span>ふだん 0.3件</span><b>この日 4件</b></span><span class="f"><span>3チャンネルが配信</span><span>1.1万回 視聴</span></span></span></span></article><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/mvKLTCPCQaA/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×5.0</span></span><span class="hbody"><span class="n">ペルソナ3 リロード</span><span class="delta"><span>ふだん 0.5件</span><b>この日 4件</b></span><span class="f"><span>4チャンネルが配信</span><span>3,678回 視聴</span></span></span></span></article><article class="hotcard"><span class="hbtn"><span class="hth"><img src="https://i.ytimg.com/vi/Pqhfxn2KDqQ/mqdefault.jpg" alt="" loading="lazy"><span class="mul">×4.6</span></span><span class="hbody"><span class="n">Citystate Metropolis</span><span class="delta"><span>ふだん 1.3件</span><b>この日 6件</b></span><span class="f"><span>6チャンネルが配信</span><span>13万回 視聴</span></span></span></span></article></div>
-  </section>
 
   <section id="rank-sec" style="">
     <div class="head">
       <h2>みんなが遊んでるゲーム</h2>
-      <span class="note">カードや行を押すと、そのゲームの配信一覧が開きます</span>
+      <span class="note" id="rank-note">カードや行を押すと、そのゲームの配信一覧が開きます</span>
       <span class="note mvkey" id="mvkey"></span>
     </div>
     <div class="filters" id="filters"></div>
     <div class="cards" id="cards"><div class="gcard"><span class="th"><img src="https://i.ytimg.com/vi/mc89cKUhUs4/mqdefault.jpg" alt="" loading="lazy"><span class="rank">1</span></span><span class="gm"><b>モンスターハンターワイルズ</b><span class="nums"><i>94</i>件 <i>85</i>ch <i>159万</i>回</span><span class="tp">Koyori ch. 博衣こより - holoX -「【モンスターハンターワイルズ：アセンダンス】オープンβテストきちゃあああああ！！！！！やってみる！！！！！！！！！！【博衣こより/ホロライブ】」</span></span></div><div class="gcard"><span class="th"><img src="https://i.ytimg.com/vi/XfZZS6LVYsE/mqdefault.jpg" alt="" loading="lazy"><span class="rank">2</span></span><span class="gm"><b>Apex Legends</b><span class="nums"><i>91</i>件 <i>82</i>ch <i>263万</i>回</span><span class="tp">白雪レイドーReid Channelー「【APEX】見据えている【白雪レイド  一ノ瀬うるは 白波らむね】」</span></span></div><div class="gcard"><span class="th"><img src="https://i.ytimg.com/vi/5od2a_1qzsk/mqdefault.jpg" alt="" loading="lazy"><span class="rank">3</span></span><span class="gm"><b>Minecraft</b><span class="nums"><i>91</i>件 <i>85</i>ch <i>86万</i>回</span><span class="tp">じゃじゃーん菊池 GAME「【#homeクラ3】修繕装備欲しい！エンド冒険」</span></span></div></div>
     <div class="list" id="rows"><div class="lrow"><span class="rkw"><span class="rk2">4</span></span><img src="https://i.ytimg.com/vi/WKQFW9l1Fyo/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>ストリートファイター6</b><span>68件 ・ 63ch ・ 150万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">5</span></span><img src="https://i.ytimg.com/vi/KJh9CJOeEsY/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>PUKEY GODDESS SHOT TRICK</b><span>49件 ・ 49ch ・ 285万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">6</span></span><img src="https://i.ytimg.com/vi/eSA6C-7HQAo/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ</b><span>39件 ・ 37ch ・ 140万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">7</span></span><img src="https://i.ytimg.com/vi/hu6ADrxlkqk/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>スプラトゥーン3</b><span>44件 ・ 38ch ・ 43万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">8</span></span><img src="https://i.ytimg.com/vi/XVXqG_NHDDw/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>Grand Theft Auto VI</b><span>31件 ・ 31ch ・ 162万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">9</span></span><img src="https://i.ytimg.com/vi/pmASHM9KNXs/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>Fortnite</b><span>35件 ・ 30ch ・ 66万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">10</span></span><img src="https://i.ytimg.com/vi/V5NSdUpVB5I/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>大乱闘スマッシュブラザーズ SPECIAL</b><span>36件 ・ 34ch ・ 18万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">11</span></span><img src="https://i.ytimg.com/vi/hMZbUXhtoNQ/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>雀魂</b><span>36件 ・ 35ch ・ 13万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">12</span></span><img src="https://i.ytimg.com/vi/yJkySspzh4Q/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>Dead by Daylight</b><span>32件 ・ 29ch ・ 49万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">13</span></span><img src="https://i.ytimg.com/vi/3p9yiWuH3b4/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>パワフルプロ野球2026-2027</b><span>30件 ・ 29ch ・ 18万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">14</span></span><img src="https://i.ytimg.com/vi/uOUN2uW20SI/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>Grand Theft Auto V</b><span>26件 ・ 25ch ・ 57万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">15</span></span><img src="https://i.ytimg.com/vi/WmDbBBjbF-k/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>VALORANT</b><span>24件 ・ 22ch ・ 74万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">16</span></span><img src="https://i.ytimg.com/vi/SaEiRuUkFq8/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>ポケモンチャンピオンズ</b><span>20件 ・ 20ch ・ 88万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">17</span></span><img src="https://i.ytimg.com/vi/kEfXo_TSQsA/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>原神</b><span>21件 ・ 20ch ・ 49万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">18</span></span><img src="https://i.ytimg.com/vi/LySQSOV3YPI/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>ホロライブ麻雀 -ホロじゃん-</b><span>20件 ・ 20ch ・ 32万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">19</span></span><img src="https://i.ytimg.com/vi/3U6O09F51nM/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>ゼルダの伝説 時のオカリナ</b><span>20件 ・ 19ch ・ 25万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">20</span></span><img src="https://i.ytimg.com/vi/MqD3ynekslo/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>Path of Exile 2</b><span>17件 ・ 17ch ・ 42万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">21</span></span><img src="https://i.ytimg.com/vi/SzynZMznvY0/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>プチプラネット</b><span>20件 ・ 19ch ・ 14万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">22</span></span><img src="https://i.ytimg.com/vi/Q2FR6P096Oo/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>にゃんこ大戦争</b><span>16件 ・ 14ch ・ 60万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">23</span></span><img src="https://i.ytimg.com/vi/o4MB_Iym7zU/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>ぽこ あ ポケモン</b><span>18件 ・ 18ch ・ 21万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">24</span></span><img src="https://i.ytimg.com/vi/og8ButvPmBs/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>ロブロックス</b><span>18件 ・ 14ch ・ 41万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">25</span></span><img src="https://i.ytimg.com/vi/V4w7b4zDnHE/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>7 Days to Die</b><span>10件 ・ 10ch ・ 95万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">26</span></span><img src="https://i.ytimg.com/vi/XDiGF7V0sy0/mqdefault.jpg?v=6b1de4e7" alt="" loading="lazy"><span class="nm2"><b>モンスターストライク</b><span>14件 ・ 13ch ・ 26万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">27</span></span><img src="https://i.ytimg.com/vi/JvOTpCHbNO0/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>Elden Ring Nightreign</b><span>14件 ・ 12ch ・ 26万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">28</span></span><img src="https://i.ytimg.com/vi/m5aKSOry-Ng/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>ARK: Survival Ascended</b><span>12件 ・ 9ch ・ 35万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">29</span></span><img src="https://i.ytimg.com/vi/WQPGiDsIE0k/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>マリオカート ワールド</b><span>15件 ・ 14ch ・ 8.0万回</span></span></div><div class="lrow"><span class="rkw"><span class="rk2">30</span></span><img src="https://i.ytimg.com/vi/9JuXrzLg5KM/mqdefault.jpg" alt="" loading="lazy"><span class="nm2"><b>eFootball</b><span>9件 ・ 9ch ・ 36万回</span></span></div></div>
+    
   </section>
 
   <!-- 最近のコラムと、ランキングの見方。トップだけ（2026-11-27） -->
@@ -903,10 +972,12 @@ function render(){
     $('#pick').innerHTML = `
       ${hero ? `<img class="heroimg" src="${esc(hero)}" alt="" loading="lazy">` : ''}
       <div class="ptxt">
-        <span class="badge${fr ? ' oshi' : ''}">${fr ? esc(fr.badge) : 'PICK UP'}</span>
+        ${col.kind_label && !fr ? `<span class="badge kb ${esc(col.kind)}">${esc(col.kind_label)}</span>`
+          : `<span class="badge${fr ? ' oshi' : ''}">${fr ? esc(fr.badge) : 'PICK UP'}</span>`}
         <div class="g">${esc(col.game)}</div>
         <div class="hl">${POINT}${esc(col.headline)}</div>
         ${String(col.body || '').split('\n').filter(x => x.trim()).map(x => `<p>${esc(x)}</p>`).join('')}
+        <label for="colmore" class="more">続きを読む</label>
         ${cbuy}
         ${(col.people || []).length ? `<div class="who">${col.people.map(p => `<span>${esc(p)}</span>`).join('')}</div>` : ''}
         ${(col.sources || []).length ? `<div class="src">${col.sources.map(x => `<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>`).join('')}</div>` : ''}
@@ -979,6 +1050,34 @@ function render(){
         <div class="n">${esc(r.game)}</div>
         <div class="f"><span>${r.channels}チャンネルが配信</span><span>${man(r.views)}回 視聴</span></div>
       </div></article>`).join('') || '<div class="empty">データがまだありません。</div>';
+  } else if (!isArchive && (DATA.hot2 || []).length) {
+    // ★いま伸びてるゲーム（2027-01-02）。急上昇・新作・じわじわ・再び注目を1つの枠に
+    $('#hot-title').textContent = 'いま伸びてるゲーム';
+    $('#hot-note').textContent = 'きのうから跳ねたゲーム、発売したての新作、毎日ちがう人が遊んでじわじわ広がっているゲーム';
+    $('#hot').classList.add('v2grid');
+    const hot = DATA.hot2;
+    $('#hot').innerHTML = hot.map((r, i) => {
+      const th = thumb(r), s0 = (r.streams || [])[0], j = r.jiwa;
+      const g = Math.round((r.growth || 1) * 10) / 10;
+      const big = j ? `<span class="v2m"><b>${j.fresh}</b><span>人が新しく遊んだ</span></span>`
+        : g >= 1.2 ? `<span class="v2m"><span>ふだんの</span><b>×${g.toFixed(1)}</b></span>`
+        : `<span class="v2m"><b>${r.channels}</b><span>人が配信</span></span>`;
+      const small = j ? `この${j.days}日で ・ 毎日${j.daily}人前後が配信`
+        : g >= 1.2 ? `${r.channels}人が配信 ・ ${man(r.views)}回 視聴` : `${man(r.views)}回 視聴`;
+      return `<article class="hotcard${i === 0 ? ' big' : ''}">
+        <button type="button" class="hbtn" data-g="hot:${esc(r.game)}">
+          <span class="hth">${th ? `<img src="${esc(th)}" alt="" loading="lazy">` : '<span class="ph"></span>'}
+            <span class="kb ${esc(r.kind)}">${esc(r.label)}</span>
+            ${s0 ? `<span class="open">${PLUS}配信一覧</span>` : ''}</span>
+          <span class="hbody">
+            <span class="n">${esc(r.game)}</span>${big}
+            <span class="f"><span>${small}</span></span>
+            ${s0 ? `<span class="v2t">${esc(s0.c)}「${esc(String(s0.t || '').slice(0, 46))}」</span>` : ''}
+          </span></button>
+        <div class="buy hbuy">${buy(r)}</div>
+      </article>`;
+    }).join('');
+    $('#hot').insertAdjacentHTML('beforeend', hot.map(r => panel(r, 'hot:' + r.game)).join(''));
   } else {
     // 記録のページでは「今このゲームが」ではなく「この日」。過去を見ているので
     $('#hot-title').textContent = isArchive ? 'この日アツかったゲーム'
@@ -1018,8 +1117,11 @@ function render(){
     '<span class="rkmv up">↑</span> 30位より下から ' +
     '<span class="rkmv new">NEW</span> 初登場';
 
+  // ★トップ（2027-01-02）: 「いつもの顔ぶれ」として行だけ。10位まで見せて、11〜30位は押すと開く
+  const compact = !isArchive && (DATA.hot2 || []).length;
+  const nCards = compact ? 0 : 3;
   // 上位3件はカード
-  $('#cards').innerHTML = list.slice(0, 3).map((r, i) => {
+  $('#cards').innerHTML = list.slice(0, nCards).map((r, i) => {
     const th = thumb(r);
     return `<button type="button" class="gcard" data-g="${esc(r.game)}">
       <span class="th">${th ? `<img src="${esc(th)}" alt="" loading="lazy">`
@@ -1032,10 +1134,10 @@ function render(){
   }).join('');
 
   // 4位以下は一覧
-  $('#rows').innerHTML = list.slice(3).map((r, i) => {
+  $('#rows').innerHTML = list.slice(nCards).map((r, i) => {
     const th = thumb(r);
-    return `<button type="button" class="lrow" data-g="${esc(r.game)}">
-      <span class="rkw"><span class="rk2">${i + 4}</span>${rkmv(r)}</span>
+    return `<button type="button" class="lrow${compact && i + nCards >= 10 ? ' more-row' : ''}" data-g="${esc(r.game)}">
+      <span class="rkw"><span class="rk2">${i + nCards + 1}</span>${rkmv(r)}</span>
       ${th ? `<img src="${esc(th)}" alt="" loading="lazy">` : '<img alt="">'}
       <span class="nm2"><b>${esc(r.game)}</b><span>${r.videos}件 ・ ${r.channels}ch ・ ${man(r.views)}回</span></span>
       <span class="bar2"><i style="width:${Math.max(6,(r.score||0)/top*100)}%"></i></span>
@@ -1048,7 +1150,7 @@ function render(){
   // （2026-09-24、利用者からの報告）。idが重複するのもHTMLとして不正だった。
   document.querySelectorAll('#cardpanels').forEach(n => n.remove());
   $('#cards').insertAdjacentHTML('afterend',
-    '<div id="cardpanels">' + list.slice(0, 3).map(r => panel(r)).join('') + '</div>');
+    '<div id="cardpanels">' + list.slice(0, nCards).map(r => panel(r)).join('') + '</div>');
 
   // 判定できなかったタイトルの枠は、公開ページには出しません（管理用の側だけ）
 }

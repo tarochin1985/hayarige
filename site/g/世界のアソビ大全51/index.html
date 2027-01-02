@@ -7,9 +7,9 @@
      Search Consoleが記録ページ24枚を「検出 - インデックス未登録」にしていた。
      Googleから見ると、同じことを名乗るページが24枚並んでいたことになる。 -->
 <title>『世界のアソビ大全51』を配信しているVTuber・ゲーム実況者 ｜ ハヤリゲー</title>
-<meta name="description" content="当サイトの集計では、『世界のアソビ大全51』の配信が13日・のべ33チャンネル見つかっています。日ごとの配信数と、取り上げたコラムをまとめています。">
+<meta name="description" content="当サイトの集計では、『世界のアソビ大全51』の配信が13日・のべ32チャンネル見つかっています。日ごとの配信数と、取り上げたコラムをまとめています。">
 <meta property="og:title" content="『世界のアソビ大全51』の配信">
-<meta property="og:description" content="当サイトの集計では、『世界のアソビ大全51』の配信が13日・のべ33チャンネル見つかっています。日ごとの配信数と、取り上げたコラムをまとめています。">
+<meta property="og:description" content="当サイトの集計では、『世界のアソビ大全51』の配信が13日・のべ32チャンネル見つかっています。日ごとの配信数と、取り上げたコラムをまとめています。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ハヤリゲー">
 <meta property="og:locale" content="ja_JP">
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="『世界のアソビ大全51』の配信">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="『世界のアソビ大全51』の配信">
-<meta name="twitter:description" content="当サイトの集計では、『世界のアソビ大全51』の配信が13日・のべ33チャンネル見つかっています。日ごとの配信数と、取り上げたコラムをまとめています。">
+<meta name="twitter:description" content="当サイトの集計では、『世界のアソビ大全51』の配信が13日・のべ32チャンネル見つかっています。日ごとの配信数と、取り上げたコラムをまとめています。">
 <meta name="twitter:image" content="https://hayarige.com/ogp.png">
 <link rel="canonical" href="https://hayarige.com/g/世界のアソビ大全51/">
 <link rel="alternate" type="application/rss+xml" title="ハヤリゲー" href="https://hayarige.com/feed.xml">
@@ -120,6 +120,62 @@ a{color:inherit}
   .hotcard .f{font-size:10.5px;flex-direction:column;gap:1px}
   .hotcard .hbuy{padding:0 10px 10px;gap:5px}
   .hotcard .hbuy a{font-size:10.5px;padding:4px 8px}
+}
+/* ★いま伸びてるゲーム（2027-01-02）。トップだけ #hot に v2grid が付く。札は4つ＋急上昇 */
+#hot.v2grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#hot.v2grid .hotcard.big{grid-column:span 2;grid-row:span 2}
+#hot.v2grid .hotcard.big .hth img,#hot.v2grid .hotcard.big .hth .ph{aspect-ratio:16/9}
+.kb{display:inline-block;font-size:11.5px;font-weight:700;line-height:1.4;padding:2px 9px;border-radius:99px;color:#fff;background:#666}
+.kb.new{background:#0B6B70}.kb.soon{background:#7a4cc2}.kb.jiwa{background:#2b8a3e}.kb.up{background:#d9480f}.kb.back{background:#6b7280}
+.hotcard .hth .kb{position:absolute;left:9px;top:9px}
+.v2m{display:flex;align-items:baseline;gap:5px}
+.v2m b{font-family:"Roboto Mono",monospace;font-size:24px;font-weight:900;color:var(--hot);line-height:1.1}
+.v2m span{font-size:11.5px;color:var(--ink-3)}
+.hotcard.big .n{font-size:21px}
+.hotcard.big .v2m b{font-size:38px}
+.v2t{font-size:11.5px;color:var(--ink-3);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.v2more{text-align:right;margin-top:8px;font-size:13.5px}
+.v2more a{color:var(--accent);font-weight:700}
+/* いま盛り上がってる企画 */
+.kkl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kk{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;background:var(--card);box-shadow:var(--sh)}
+.kk b{font-size:16.5px;font-family:"Zen Kaku Gothic New",sans-serif}
+.kk .kc{align-self:flex-start;font-size:11px;font-weight:700;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--accent)}
+.kk .kn{font-size:12.5px;color:var(--ink-2)}
+.kk .kw{font-size:13px;line-height:1.7}
+.kk .kg{font-size:12px;color:var(--ink-3)}
+.kk .kg span{display:inline-block;margin:3px 6px 0 0;padding:1px 8px;border:1px solid var(--line);border-radius:99px}
+/* みんなが遊んでるゲーム（トップ）: 10位まで。11〜30位は押すと開く */
+#rows .lrow.more-row{display:none}
+#rank-sec.open #rows .lrow.more-row{display:flex}
+.rkmore{display:block;margin:10px auto 0;font:inherit;font-size:13.5px;font-weight:700;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:7px 18px;cursor:pointer}
+#rank-sec.open .rkmore{display:none}
+/* トップのまとめは、コラムの下の小さいカード（2027-01-02） */
+.is-top #mt-sec .mt{padding:9px 12px;min-height:0}
+.is-top #mt-sec .mt img{width:104px;height:58px;object-fit:cover}
+.is-top #mt-sec .mt .tt{font-size:14px}
+.is-top #mt-sec .mt .sub{display:none}
+/* コラムの「続きを読む」はスマホだけ */
+.pick .more{display:none}
+@media(max-width:720px){
+  #hot.v2grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  #hot.v2grid .hotcard.big{grid-row:auto}
+  .hotcard.big .n{font-size:17px}
+  .v2m b{font-size:20px}.hotcard.big .v2m b{font-size:28px}
+  #hot.v2grid .hotcard:not(.big) .v2t{display:none}
+  .kkl{grid-template-columns:1fr}
+  .nav{flex-wrap:nowrap!important;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+  .nav a{flex:0 0 auto;white-space:nowrap}
+  .is-top .follow{display:none}
+  .is-top #pick .heroimg{width:100%;height:150px;object-fit:cover}
+  .is-top #pick .ptxt p{display:none}
+  .is-top #pick .ptxt p:first-of-type{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .is-top #pick .who,.is-top #pick .src,.is-top #pick .buy{display:none}
+  .is-top .pick .more{display:inline-block;margin:4px 0 0;color:var(--accent);font-weight:700;font-size:14px;cursor:pointer}
+  #colmore:checked + .pick .ptxt p{display:block!important;-webkit-line-clamp:unset}
+  #colmore:checked + .pick .who,#colmore:checked + .pick .src{display:flex!important}
+  #colmore:checked + .pick .buy{display:flex!important}
+  #colmore:checked + .pick .more{display:none!important}
 }
 /* 倍率だけでは大きさが伝わらない（1件が3件でも ×3）。実数の変化も並べる */
 .hotcard .delta{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--ink-3)}
@@ -477,6 +533,9 @@ footer{font-size:11.5px;color:var(--ink-3);text-align:center;border-top:1px soli
 .pick .badge.oshi{background:var(--accent);color:var(--card);
  font-family:"Zen Kaku Gothic New",sans-serif;letter-spacing:.06em;font-size:11px}
 .pick.oshi::before{background:var(--accent)}
+.pick .badge.kb{font-family:"Zen Kaku Gothic New",sans-serif;letter-spacing:.04em;font-size:11.5px;border-radius:99px;padding:3px 10px}
+.pick .badge.kb.new{background:#0B6B70}.pick .badge.kb.soon{background:#7a4cc2}.pick .badge.kb.jiwa{background:#2b8a3e}
+.pick .badge.kb.up{background:#d9480f}.pick .badge.kb.back{background:#6b7280}
 .pick .g{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:21px;line-height:1.3}
 /* まとめのカード。週と月の2枚が並ぶ（2026-10-01 たろちんさん）。
    前は「期間の終わりが新しいほう1本だけ」だったので、月まとめが出た日に
@@ -620,12 +679,22 @@ footer{font-size:11.5px;color:var(--ink-3);text-align:center;border-top:1px soli
   <!-- __SSR_ から始まる場所には、build_site が中身をHTMLとして書き込む。
        JavaScriptが動く環境では、同じ内容で描き直される。
        検索エンジンやJSを実行しない読み手には、この静的な中身が渡る。 -->
-  <section class="mtlist" id="mt-sec" style="display:none"></section>
-
   <section id="pick-sec" style="display:none">
     <div class="head"><h2 id="pick-title">今日の注目ゲーム</h2>
       <span class="note" id="pick-note">なぜ今このゲームが伸びているのか</span></div>
-    <article class="pick" id="pick"></article>
+    <input type="checkbox" id="colmore" hidden><article class="pick" id="pick"></article>
+    
+  </section>
+
+  <section class="mtlist" id="mt-sec" style="display:none"></section>
+
+  <section id="hot-sec" style="display:none">
+    <div class="head">
+      <h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="var(--hot)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg><span id="hot-title">今このゲームがアツい！</span></h2>
+      <span class="note" id="hot-note">ふだんの何倍に増えたかで並べています。まだ知られていないゲームほど上に来ます</span>
+    </div>
+    <ul class="hnotes" id="hotnotes"></ul>
+    <div class="hot-grid" id="hot"></div>
     
   </section>
 
@@ -636,27 +705,27 @@ footer{font-size:11.5px;color:var(--ink-3);text-align:center;border-top:1px soli
     <div class="rclist"></div>
   </section>
 
+  <!-- いま盛り上がってる企画（2027-01-02）。ゲーム名では数えきれない大会・イベント・みんなで使うハッシュタグ。トップだけ -->
+  <section id="kik-sec" style="display:none">
+    <div class="head"><h2>いま盛り上がってる企画</h2>
+      <span class="note">ゲームの名前では数えきれない、大会・イベント・みんなで使うハッシュタグ</span></div>
+    <div class="kkl"></div>
+  </section>
+
   <!-- 週・月のまとめの全文。トップだけ、折りたたんで置く（2026-11-27） -->
   <section id="mtfull-sec" style="display:none"></section>
 
-  <section id="hot-sec" style="display:none">
-    <div class="head">
-      <h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="var(--hot)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg><span id="hot-title">今このゲームがアツい！</span></h2>
-      <span class="note" id="hot-note">ふだんの何倍に増えたかで並べています。まだ知られていないゲームほど上に来ます</span>
-    </div>
-    <ul class="hnotes" id="hotnotes"></ul>
-    <div class="hot-grid" id="hot"></div>
-  </section>
 
   <section id="rank-sec" style="display:none">
     <div class="head">
       <h2>みんなが遊んでるゲーム</h2>
-      <span class="note">カードや行を押すと、そのゲームの配信一覧が開きます</span>
+      <span class="note" id="rank-note">カードや行を押すと、そのゲームの配信一覧が開きます</span>
       <span class="note mvkey" id="mvkey"></span>
     </div>
     <div class="filters" id="filters"></div>
     <div class="cards" id="cards"></div>
     <div class="list" id="rows"></div>
+    
   </section>
 
   <!-- 最近のコラムと、ランキングの見方。トップだけ（2026-11-27） -->
@@ -670,7 +739,7 @@ footer{font-size:11.5px;color:var(--ink-3);text-align:center;border-top:1px soli
   </section>
 
   <section id="page-sec" style="">
-    <article class="doc" id="page-body"><div class="ghero"><div class="gchart-wrap"><div class="gchart-t">1日ごとの配信チャンネル数<b class="own">当サイト独自集計</b></div><svg class="gchart" viewBox="0 0 680 120" role="img" aria-label="1日ごとの配信チャンネル数の推移。いちばん多かったのは2027-01-02の5チャンネル"><defs><linearGradient id="gcg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".22"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs><line x1="6" y1="102.0" x2="636" y2="102.0" stroke="var(--line)" stroke-width="1"/><path d="M6.0,67.6 L58.5,67.6 L111.0,50.4 L163.5,67.6 L216.0,50.4 L268.5,67.6 L321.0,67.6 L373.5,67.6 L426.0,67.6 L478.5,67.6 L531.0,50.4 L583.5,50.4 L636.0,16.0 L636.0,102.0 L6.0,102.0 Z" fill="url(#gcg)"/><path d="M6.0,67.6 L58.5,67.6 L111.0,50.4 L163.5,67.6 L216.0,50.4 L268.5,67.6 L321.0,67.6 L373.5,67.6 L426.0,67.6 L478.5,67.6 L531.0,50.4 L583.5,50.4 L636.0,16.0" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="6.0" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-10-08　2チャンネル</title></rect><rect x="32.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-11-11　2チャンネル</title></rect><rect x="84.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-11-29　3チャンネル</title></rect><rect x="137.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-12　2チャンネル</title></rect><rect x="189.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-16　3チャンネル</title></rect><rect x="242.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-19　2チャンネル</title></rect><rect x="294.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-23　2チャンネル</title></rect><rect x="347.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-27　2チャンネル</title></rect><rect x="399.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-28　2チャンネル</title></rect><rect x="452.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-29　2チャンネル</title></rect><rect x="504.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-30　3チャンネル</title></rect><rect x="557.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2027-01-01　3チャンネル</title></rect><rect x="609.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2027-01-02　5チャンネル</title></rect><circle cx="636.0" cy="16.0" r="3.4" fill="var(--accent)" stroke="var(--card)" stroke-width="2"/><circle cx="636.0" cy="16.0" r="3.4" fill="var(--accent)" stroke="var(--card)" stroke-width="2"/><text x="636.0" y="11.0" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink-2)">5ch</text><text x="642.0" y="20.0" font-size="11" font-weight="700" fill="var(--ink-2)">5ch</text><text x="6" y="116" font-size="10.5" fill="var(--ink-3)">2026-10-08</text><text x="636.0" y="116" text-anchor="end" font-size="10.5" fill="var(--ink-3)">2027-01-02</text></svg><p class="gchart-n">この折れ線は、当サイトが公開中の配信タイトルを読んで数えた独自の集計です。<b>YouTubeが提供する数値・指標ではありません。</b></p></div></div><p class="gbuy"><a class="az" href="https://www.amazon.co.jp/s?k=%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%A2%E3%82%BD%E3%83%93%E5%A4%A7%E5%85%A851&amp;tag=tarochin-22" target="_blank" rel="noopener sponsored nofollow">Amazonで探す</a><span class="gbuy-n">店の検索結果に飛びます。商品ページではありません</span></p><h2>『世界のアソビ大全51』はどれだけ配信されているか</h2><p class="lead">当サイトの集計では、10月8日から1月2日までの間に<b>13日</b>、『世界のアソビ大全51』の配信が見つかりました。のべ<b>33本</b>・のべ<b>33チャンネル</b>です。いちばん多かったのは1月2日で、5チャンネルが配信していました。</p><h2>日ごとの配信数（直近21日）</h2><table><tr><th>日</th><th>配信</th><th>チャンネル</th><th style="width:38%">　</th></tr><tr><td><a href="../../d/2027-01-02/">2027-01-02</a></td><td>5本</td><td>5ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:100%"></span></td></tr><tr><td><a href="../../d/2027-01-01/">2027-01-01</a></td><td>3本</td><td>3ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:60%"></span></td></tr><tr><td><a href="../../d/2026-12-30/">2026-12-30</a></td><td>3本</td><td>3ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:60%"></span></td></tr><tr><td><a href="../../d/2026-12-29/">2026-12-29</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:40%"></span></td></tr><tr><td><a href="../../d/2026-12-28/">2026-12-28</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:40%"></span></td></tr><tr><td><a href="../../d/2026-12-27/">2026-12-27</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:40%"></span></td></tr><tr><td><a href="../../d/2026-12-23/">2026-12-23</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:40%"></span></td></tr><tr><td><a href="../../d/2026-12-19/">2026-12-19</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:40%"></span></td></tr><tr><td><a href="../../d/2026-12-16/">2026-12-16</a></td><td>3本</td><td>3ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:60%"></span></td></tr><tr><td><a href="../../d/2026-12-12/">2026-12-12</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:40%"></span></td></tr><tr><td><a href="../../d/2026-11-29/">2026-11-29</a></td><td>3本</td><td>3ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:60%"></span></td></tr><tr><td><a href="../../d/2026-11-11/">2026-11-11</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:40%"></span></td></tr><tr><td><a href="../../d/2026-10-08/">2026-10-08</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:40%"></span></td></tr></table><h2>同じ日に、一緒に配信されていたゲーム</h2><p>このゲームが出ていた日に、どれだけ重なって出ていたかの順です。毎日出ている定番より、<b>同じ時期に現れて同じ時期に消えたもの</b>が上に来ます。</p><ul class="grel"><li><a href="../../g/nowloading%E3%81%8C%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84/">NowLoadingが終わらない</a><span class="muted">同じ日に10日</span></li><li><a href="../../g/%E6%9C%80%E5%BE%8C%E3%81%AE%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%83%BC/">最後のエレベーター</a><span class="muted">同じ日に9日</span></li><li><a href="../../g/%E6%96%AC%E6%92%83%E8%B1%86%E8%85%90/">斬撃豆腐</a><span class="muted">同じ日に7日</span></li><li><a href="../../g/%E3%82%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%95%E3%82%A9%E3%83%B3/">ガーティックフォン</a><span class="muted">同じ日に8日</span></li><li><a href="../../g/drunken-goddess-reflux/">PUKEY GODDESS SHOT TRICK</a><span class="muted">同じ日に10日</span></li><li><a href="../../g/%E3%83%8A%E3%83%8A%E3%82%AA%E3%83%AA/">ナナオリ</a><span class="muted">同じ日に6日</span></li></ul><p class="lead"><a href="../../search/">ほかのゲームを探す</a>　<a href="../../g/">ゲーム別のページ一覧</a>　<a href="../../">今日のランキングへ</a></p></article>
+    <article class="doc" id="page-body"><div class="ghero"><div class="gchart-wrap"><div class="gchart-t">1日ごとの配信チャンネル数<b class="own">当サイト独自集計</b></div><svg class="gchart" viewBox="0 0 680 120" role="img" aria-label="1日ごとの配信チャンネル数の推移。いちばん多かったのは2027-01-02の4チャンネル"><defs><linearGradient id="gcg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".22"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs><line x1="6" y1="102.0" x2="636" y2="102.0" stroke="var(--line)" stroke-width="1"/><path d="M6.0,59.0 L58.5,59.0 L111.0,37.5 L163.5,59.0 L216.0,37.5 L268.5,59.0 L321.0,59.0 L373.5,59.0 L426.0,59.0 L478.5,59.0 L531.0,37.5 L583.5,37.5 L636.0,16.0 L636.0,102.0 L6.0,102.0 Z" fill="url(#gcg)"/><path d="M6.0,59.0 L58.5,59.0 L111.0,37.5 L163.5,59.0 L216.0,37.5 L268.5,59.0 L321.0,59.0 L373.5,59.0 L426.0,59.0 L478.5,59.0 L531.0,37.5 L583.5,37.5 L636.0,16.0" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><rect x="6.0" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-10-08　2チャンネル</title></rect><rect x="32.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-11-11　2チャンネル</title></rect><rect x="84.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-11-29　3チャンネル</title></rect><rect x="137.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-12　2チャンネル</title></rect><rect x="189.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-16　3チャンネル</title></rect><rect x="242.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-19　2チャンネル</title></rect><rect x="294.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-23　2チャンネル</title></rect><rect x="347.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-27　2チャンネル</title></rect><rect x="399.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-28　2チャンネル</title></rect><rect x="452.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-29　2チャンネル</title></rect><rect x="504.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2026-12-30　3チャンネル</title></rect><rect x="557.2" y="16" width="52.5" height="86.0" fill="transparent"><title>2027-01-01　3チャンネル</title></rect><rect x="609.8" y="16" width="52.5" height="86.0" fill="transparent"><title>2027-01-02　4チャンネル</title></rect><circle cx="636.0" cy="16.0" r="3.4" fill="var(--accent)" stroke="var(--card)" stroke-width="2"/><circle cx="636.0" cy="16.0" r="3.4" fill="var(--accent)" stroke="var(--card)" stroke-width="2"/><text x="636.0" y="11.0" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink-2)">4ch</text><text x="642.0" y="20.0" font-size="11" font-weight="700" fill="var(--ink-2)">4ch</text><text x="6" y="116" font-size="10.5" fill="var(--ink-3)">2026-10-08</text><text x="636.0" y="116" text-anchor="end" font-size="10.5" fill="var(--ink-3)">2027-01-02</text></svg><p class="gchart-n">この折れ線は、当サイトが公開中の配信タイトルを読んで数えた独自の集計です。<b>YouTubeが提供する数値・指標ではありません。</b></p></div></div><p class="gbuy"><a class="az" href="https://www.amazon.co.jp/s?k=%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%A2%E3%82%BD%E3%83%93%E5%A4%A7%E5%85%A851&amp;tag=tarochin-22" target="_blank" rel="noopener sponsored nofollow">Amazonで探す</a><span class="gbuy-n">店の検索結果に飛びます。商品ページではありません</span></p><h2>『世界のアソビ大全51』はどれだけ配信されているか</h2><p class="lead">当サイトの集計では、10月8日から1月2日までの間に<b>13日</b>、『世界のアソビ大全51』の配信が見つかりました。のべ<b>32本</b>・のべ<b>32チャンネル</b>です。いちばん多かったのは1月2日で、4チャンネルが配信していました。</p><h2>日ごとの配信数（直近21日）</h2><table><tr><th>日</th><th>配信</th><th>チャンネル</th><th style="width:38%">　</th></tr><tr><td><a href="../../d/2027-01-02/">2027-01-02</a></td><td>4本</td><td>4ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:100%"></span></td></tr><tr><td><a href="../../d/2027-01-01/">2027-01-01</a></td><td>3本</td><td>3ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:75%"></span></td></tr><tr><td><a href="../../d/2026-12-30/">2026-12-30</a></td><td>3本</td><td>3ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:75%"></span></td></tr><tr><td><a href="../../d/2026-12-29/">2026-12-29</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:50%"></span></td></tr><tr><td><a href="../../d/2026-12-28/">2026-12-28</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:50%"></span></td></tr><tr><td><a href="../../d/2026-12-27/">2026-12-27</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:50%"></span></td></tr><tr><td><a href="../../d/2026-12-23/">2026-12-23</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:50%"></span></td></tr><tr><td><a href="../../d/2026-12-19/">2026-12-19</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:50%"></span></td></tr><tr><td><a href="../../d/2026-12-16/">2026-12-16</a></td><td>3本</td><td>3ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:75%"></span></td></tr><tr><td><a href="../../d/2026-12-12/">2026-12-12</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:50%"></span></td></tr><tr><td><a href="../../d/2026-11-29/">2026-11-29</a></td><td>3本</td><td>3ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:75%"></span></td></tr><tr><td><a href="../../d/2026-11-11/">2026-11-11</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:50%"></span></td></tr><tr><td><a href="../../d/2026-10-08/">2026-10-08</a></td><td>2本</td><td>2ch</td><td><span style="display:block;height:8px;border-radius:4px;background:var(--accent);width:50%"></span></td></tr></table><h2>同じ日に、一緒に配信されていたゲーム</h2><p>このゲームが出ていた日に、どれだけ重なって出ていたかの順です。毎日出ている定番より、<b>同じ時期に現れて同じ時期に消えたもの</b>が上に来ます。</p><ul class="grel"><li><a href="../../g/nowloading%E3%81%8C%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84/">NowLoadingが終わらない</a><span class="muted">同じ日に10日</span></li><li><a href="../../g/%E6%9C%80%E5%BE%8C%E3%81%AE%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%83%BC/">最後のエレベーター</a><span class="muted">同じ日に9日</span></li><li><a href="../../g/%E6%96%AC%E6%92%83%E8%B1%86%E8%85%90/">斬撃豆腐</a><span class="muted">同じ日に7日</span></li><li><a href="../../g/%E3%82%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%95%E3%82%A9%E3%83%B3/">ガーティックフォン</a><span class="muted">同じ日に8日</span></li><li><a href="../../g/drunken-goddess-reflux/">PUKEY GODDESS SHOT TRICK</a><span class="muted">同じ日に10日</span></li><li><a href="../../g/%E3%82%AA%E3%82%AF%E3%83%88%E3%83%91%E3%82%B9%E3%83%88%E3%83%A9%E3%83%99%E3%83%A9%E3%83%BC/">オクトパストラベラー</a><span class="muted">同じ日に7日</span></li></ul><p class="lead"><a href="../../search/">ほかのゲームを探す</a>　<a href="../../g/">ゲーム別のページ一覧</a>　<a href="../../">今日のランキングへ</a></p></article>
   </section>
 
   <section id="arch-sec" style="display:none">
@@ -710,7 +779,7 @@ footer{font-size:11.5px;color:var(--ink-3);text-align:center;border-top:1px soli
 </div>
 
 <script>
-const DATA = {"mode": "page", "date": "2027-01-02", "subtitle": "『世界のアソビ大全51』の配信", "generated": "2027-01-02 09:42", "paths": {"home": "../../", "archive": "../../archive/"}};
+const DATA = {"mode": "page", "date": "2027-01-02", "subtitle": "『世界のアソビ大全51』の配信", "generated": "2027-01-02 14:39", "paths": {"home": "../../", "archive": "../../archive/"}};
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
@@ -903,10 +972,12 @@ function render(){
     $('#pick').innerHTML = `
       ${hero ? `<img class="heroimg" src="${esc(hero)}" alt="" loading="lazy">` : ''}
       <div class="ptxt">
-        <span class="badge${fr ? ' oshi' : ''}">${fr ? esc(fr.badge) : 'PICK UP'}</span>
+        ${col.kind_label && !fr ? `<span class="badge kb ${esc(col.kind)}">${esc(col.kind_label)}</span>`
+          : `<span class="badge${fr ? ' oshi' : ''}">${fr ? esc(fr.badge) : 'PICK UP'}</span>`}
         <div class="g">${esc(col.game)}</div>
         <div class="hl">${POINT}${esc(col.headline)}</div>
         ${String(col.body || '').split('\n').filter(x => x.trim()).map(x => `<p>${esc(x)}</p>`).join('')}
+        <label for="colmore" class="more">続きを読む</label>
         ${cbuy}
         ${(col.people || []).length ? `<div class="who">${col.people.map(p => `<span>${esc(p)}</span>`).join('')}</div>` : ''}
         ${(col.sources || []).length ? `<div class="src">${col.sources.map(x => `<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>`).join('')}</div>` : ''}
@@ -979,6 +1050,34 @@ function render(){
         <div class="n">${esc(r.game)}</div>
         <div class="f"><span>${r.channels}チャンネルが配信</span><span>${man(r.views)}回 視聴</span></div>
       </div></article>`).join('') || '<div class="empty">データがまだありません。</div>';
+  } else if (!isArchive && (DATA.hot2 || []).length) {
+    // ★いま伸びてるゲーム（2027-01-02）。急上昇・新作・じわじわ・再び注目を1つの枠に
+    $('#hot-title').textContent = 'いま伸びてるゲーム';
+    $('#hot-note').textContent = 'きのうから跳ねたゲーム、発売したての新作、毎日ちがう人が遊んでじわじわ広がっているゲーム';
+    $('#hot').classList.add('v2grid');
+    const hot = DATA.hot2;
+    $('#hot').innerHTML = hot.map((r, i) => {
+      const th = thumb(r), s0 = (r.streams || [])[0], j = r.jiwa;
+      const g = Math.round((r.growth || 1) * 10) / 10;
+      const big = j ? `<span class="v2m"><b>${j.fresh}</b><span>人が新しく遊んだ</span></span>`
+        : g >= 1.2 ? `<span class="v2m"><span>ふだんの</span><b>×${g.toFixed(1)}</b></span>`
+        : `<span class="v2m"><b>${r.channels}</b><span>人が配信</span></span>`;
+      const small = j ? `この${j.days}日で ・ 毎日${j.daily}人前後が配信`
+        : g >= 1.2 ? `${r.channels}人が配信 ・ ${man(r.views)}回 視聴` : `${man(r.views)}回 視聴`;
+      return `<article class="hotcard${i === 0 ? ' big' : ''}">
+        <button type="button" class="hbtn" data-g="hot:${esc(r.game)}">
+          <span class="hth">${th ? `<img src="${esc(th)}" alt="" loading="lazy">` : '<span class="ph"></span>'}
+            <span class="kb ${esc(r.kind)}">${esc(r.label)}</span>
+            ${s0 ? `<span class="open">${PLUS}配信一覧</span>` : ''}</span>
+          <span class="hbody">
+            <span class="n">${esc(r.game)}</span>${big}
+            <span class="f"><span>${small}</span></span>
+            ${s0 ? `<span class="v2t">${esc(s0.c)}「${esc(String(s0.t || '').slice(0, 46))}」</span>` : ''}
+          </span></button>
+        <div class="buy hbuy">${buy(r)}</div>
+      </article>`;
+    }).join('');
+    $('#hot').insertAdjacentHTML('beforeend', hot.map(r => panel(r, 'hot:' + r.game)).join(''));
   } else {
     // 記録のページでは「今このゲームが」ではなく「この日」。過去を見ているので
     $('#hot-title').textContent = isArchive ? 'この日アツかったゲーム'
@@ -1018,8 +1117,11 @@ function render(){
     '<span class="rkmv up">↑</span> 30位より下から ' +
     '<span class="rkmv new">NEW</span> 初登場';
 
+  // ★トップ（2027-01-02）: 「いつもの顔ぶれ」として行だけ。10位まで見せて、11〜30位は押すと開く
+  const compact = !isArchive && (DATA.hot2 || []).length;
+  const nCards = compact ? 0 : 3;
   // 上位3件はカード
-  $('#cards').innerHTML = list.slice(0, 3).map((r, i) => {
+  $('#cards').innerHTML = list.slice(0, nCards).map((r, i) => {
     const th = thumb(r);
     return `<button type="button" class="gcard" data-g="${esc(r.game)}">
       <span class="th">${th ? `<img src="${esc(th)}" alt="" loading="lazy">`
@@ -1032,10 +1134,10 @@ function render(){
   }).join('');
 
   // 4位以下は一覧
-  $('#rows').innerHTML = list.slice(3).map((r, i) => {
+  $('#rows').innerHTML = list.slice(nCards).map((r, i) => {
     const th = thumb(r);
-    return `<button type="button" class="lrow" data-g="${esc(r.game)}">
-      <span class="rkw"><span class="rk2">${i + 4}</span>${rkmv(r)}</span>
+    return `<button type="button" class="lrow${compact && i + nCards >= 10 ? ' more-row' : ''}" data-g="${esc(r.game)}">
+      <span class="rkw"><span class="rk2">${i + nCards + 1}</span>${rkmv(r)}</span>
       ${th ? `<img src="${esc(th)}" alt="" loading="lazy">` : '<img alt="">'}
       <span class="nm2"><b>${esc(r.game)}</b><span>${r.videos}件 ・ ${r.channels}ch ・ ${man(r.views)}回</span></span>
       <span class="bar2"><i style="width:${Math.max(6,(r.score||0)/top*100)}%"></i></span>
@@ -1048,7 +1150,7 @@ function render(){
   // （2026-09-24、利用者からの報告）。idが重複するのもHTMLとして不正だった。
   document.querySelectorAll('#cardpanels').forEach(n => n.remove());
   $('#cards').insertAdjacentHTML('afterend',
-    '<div id="cardpanels">' + list.slice(0, 3).map(r => panel(r)).join('') + '</div>');
+    '<div id="cardpanels">' + list.slice(0, nCards).map(r => panel(r)).join('') + '</div>');
 
   // 判定できなかったタイトルの枠は、公開ページには出しません（管理用の側だけ）
 }

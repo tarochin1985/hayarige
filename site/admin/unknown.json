@@ -1,12 +1,12 @@
 {
  "mode": "admin",
  "date": "2027-01-02",
- "generated": "2027-01-02 09:42",
+ "generated": "2027-01-02 14:39",
  "unknown": [
   {
    "guess": "謹賀新年",
-   "channels": 23,
-   "n": 23,
+   "channels": 17,
+   "n": 17,
    "examples": [
     {
      "t": "【 謹賀新年 】2027年初のご褒美＆罰ゲームすごろく🎲あけおめ🎍⛩【 瀬島るい┋ななしいんく】",
@@ -19,16 +19,16 @@
      "u": "https://www.youtube.com/watch?v=aN7j5j0_leA"
     },
     {
-     "t": "【 謹賀新年 】あけましておめでとうございます！年賀状書く！！🐑【 #猫滅刃とばり / トリステ 】",
-     "c": "tobari ch. 猫滅刃とばり",
-     "u": "https://www.youtube.com/watch?v=fwQucXmueA8"
+     "t": "【謹賀新年】新年初めてのご挨拶はオフコラボから【計羽リーラ/ウラロジゲームカンパニー】",
+     "c": "Lila Ch. 計羽リーラ / ウラロジゲームカンパニー",
+     "u": "https://www.youtube.com/watch?v=3Qab6q5xqMA"
     }
    ]
   },
   {
    "guess": "あけおめ",
-   "channels": 18,
-   "n": 18,
+   "channels": 14,
+   "n": 14,
    "examples": [
     {
      "t": "【あけおめ】新年のご挨拶.ᐟ.ᐟ.ᐟ.ᐟ お喋りしましょ☀【向日守ぽた/ Varium】",
@@ -48,31 +48,9 @@
    ]
   },
   {
-   "guess": "年越し配信",
-   "channels": 8,
-   "n": 9,
-   "examples": [
-    {
-     "t": "【年越し配信】年越しのおともに、すずめはいかが？🌱2026年振り返り＆年越しカウントダウン！🎍✨【#鈴芽ちゅん 】",
-     "c": "鈴芽ちゅん(suzume chun)-個人Vtuber-",
-     "u": "https://www.youtube.com/watch?v=TayjKbTV6AI"
-    },
-    {
-     "t": "【年越し配信】みんなであけおめを共にしようの会！！【ぬこ助】＃ぬこスタ",
-     "c": "ぬこ助",
-     "u": "https://www.youtube.com/watch?v=5fzZMzJG3oQ"
-    },
-    {
-     "t": "【年越し配信】🐎2026年を振り返りながら新しい年を一緒に迎えたい🐑【春埜白桜/VTuber】",
-     "c": "春埜白桜-Haruno Hao-",
-     "u": "https://www.youtube.com/watch?v=tGCw06wA-X8"
-    }
-   ]
-  },
-  {
    "guess": "あけおめ雑談",
-   "channels": 7,
-   "n": 7,
+   "channels": 5,
+   "n": 5,
    "examples": [
     {
      "t": "【あけおめ雑談】HAPPY NEW YEAR㊗️新年の挨拶しながら 2027年の抱負を考える🎍【#色想かな / #個人勢VTuber】",
@@ -85,97 +63,9 @@
      "u": "https://www.youtube.com/watch?v=aYgMelYnJmE"
     },
     {
-     "t": "【 あけおめ雑談 】2027年最初の雑談！初めての朝をロロと一緒に過ごそう✦【 ロロ・オリフィス / すぺしゃりて 】",
-     "c": "ロロ・オリフィス / Lolo Orifice",
-     "u": "https://www.youtube.com/watch?v=cX5-gmmBUSA"
-    }
-   ]
-  },
-  {
-   "guess": "年越しカウントダウン",
-   "channels": 7,
-   "n": 7,
-   "examples": [
-    {
-     "t": "【年越しカウントダウン】2026年もお世話になりました！2027年もよろしくね～✨【 #満月しお #Vtuber 】",
-     "c": "満月しお / Shio Mitsuki Ch.",
-     "u": "https://www.youtube.com/watch?v=J1mMEj8yLXY"
-    },
-    {
-     "t": "【年越しカウントダウン】一緒に年越ししよ～！2026年を振り返って2027年の世界へGo🎍【Vtuber /蒼桜すぴか】",
-     "c": "蒼桜 すぴか -Aoi Spica-",
-     "u": "https://www.youtube.com/watch?v=4aoeIr3ShYs"
-    },
-    {
-     "t": "【年越しカウントダウン】2026→2027 今年を振り返りながら一緒に年越ししよーっ🎍🧡  #vtuber  #個人勢",
-     "c": "獅田ちよ / Shida Chiyo",
-     "u": "https://www.youtube.com/watch?v=nc4eAHGLY-A"
-    }
-   ]
-  },
-  {
-   "guess": "新年雑談",
-   "channels": 7,
-   "n": 7,
-   "examples": [
-    {
-     "t": "【新年雑談】2027年あけおめ！おせち食べたり目標決めたり💭【漆瀬レイ / ななしいんく】",
-     "c": "漆瀬レイ / Ray Nanase【ななしいんく】",
-     "u": "https://www.youtube.com/watch?v=JrUN1QOxZoI"
-    },
-    {
-     "t": "【新年雑談】人力おみくじ～同時上映：2027人のあけおめが聞きたい～【にじさんじ / 五木左京】",
-     "c": "五木左京 / Itsuki Sakyo【にじさんじ】",
-     "u": "https://www.youtube.com/watch?v=HlyPFJo02YM"
-    },
-    {
-     "t": "【新年雑談】2027年に新たな推し見つけてみませんか？あけましておめでとうございます！#朝活 【vtuber/八乙女白雪】",
-     "c": "八乙女 白雪 /Yaotome Shirayuki",
-     "u": "https://www.youtube.com/watch?v=bntEA_bA1-k"
-    }
-   ]
-  },
-  {
-   "guess": "新年",
-   "channels": 7,
-   "n": 7,
-   "examples": [
-    {
-     "t": "【新年】あけおめなので願いを言ってごらん～？【周防パトラ】",
-     "c": "Patra Channel / 周防パトラ",
-     "u": "https://www.youtube.com/watch?v=HPsS1hyn6A8"
-    },
-    {
-     "t": "【新年】2027年！あけましておめでとうございます🐑🎍ご挨拶！【ラトナ・プティ/にじさんじ】",
-     "c": "ラトナ・プティ -Ratna Petit -にじさんじ所属",
-     "u": "https://www.youtube.com/watch?v=TRycA6Rx4G4"
-    },
-    {
-     "t": "【新年】あけましておめでとう雑談！【眞白うどん/VTuber/年末年始/年越し/朝活配信/雑談配信/初見さん歓迎/ライブ配信中】",
-     "c": "眞白うどん / Udonn Mashiro",
-     "u": "https://www.youtube.com/watch?v=hiDloSUfsTg"
-    }
-   ]
-  },
-  {
-   "guess": "2027年 初配信",
-   "channels": 4,
-   "n": 5,
-   "examples": [
-    {
-     "t": "【2027年 初配信】1/1はどう告知る？ あけおめ配信！【赤城ウェン/にじさんじ】",
-     "c": "赤城ウェン / Akagi Wen【にじさんじ】",
-     "u": "https://www.youtube.com/watch?v=Y4XGZ0ujSYY"
-    },
-    {
-     "t": "🍊【2027年初配信！！】あけおめーっ！！今年もみんなで楽しく遊ぼうね！！よろしくお願いします！！🎍👑💕",
-     "c": "一夢音みかん",
-     "u": "https://www.youtube.com/watch?v=ZGtKPM0VXT4"
-    },
-    {
-     "t": "【2027年初配信】2026年の配信を振り返ります！",
-     "c": "OBニコニコホーム",
-     "u": "https://www.youtube.com/watch?v=WGlwQZ5fhl4"
+     "t": "【🔴あけおめ雑談】新年あけましておめでとうございます🎍【#萌木くるみ / #vtuber 】",
+     "c": "萌木くるみ - Moegi Kurumi -",
+     "u": "https://www.youtube.com/watch?v=W-D4DmqAeNI"
     }
    ]
   },
@@ -224,46 +114,46 @@
    ]
   },
   {
-   "guess": "年越し雑談",
+   "guess": "新年雑談",
    "channels": 4,
    "n": 4,
    "examples": [
     {
-     "t": "【年越し雑談】初見歓迎！2026年最後の配信！みんなでカウントダウンして2027年を迎えよう！！",
-     "c": "Kei Ch.白兎ケイ",
-     "u": "https://www.youtube.com/watch?v=rTddhuyLEu8"
+     "t": "【新年雑談】2027年あけおめ！おせち食べたり目標決めたり💭【漆瀬レイ / ななしいんく】",
+     "c": "漆瀬レイ / Ray Nanase【ななしいんく】",
+     "u": "https://www.youtube.com/watch?v=JrUN1QOxZoI"
     },
     {
-     "t": "【年越し雑談】2026年を振り返りながら、年越しカウントダウンしませんか？【兎桃みみこ/vtuber】",
-     "c": "兎桃みみこ /Mimiko Tomomo",
-     "u": "https://www.youtube.com/watch?v=CipSHA3bXYs"
+     "t": "【新年雑談】今年もよろしくお願いします🙏！今年は年女のあんこです。羊年のあんこの森、2027年！【2027/01/01】",
+     "c": "あんこの森チャンネル",
+     "u": "https://www.youtube.com/watch?v=8bt2TrcRIQU"
     },
     {
-     "t": "【年越し雑談】大晦日‼ お化けと一緒に年越すのもいんじゃね❓【完全初見】",
-     "c": "ゆんころのゲーム部屋",
-     "u": "https://www.youtube.com/watch?v=IzBfQhrnCEk"
+     "t": "【新年雑談】あけましておめでとう！2026年の振り返りと2027年の目標を語ろう！初見さん大歓迎☀️",
+     "c": "Shino_@ Ch. /しのあ",
+     "u": "https://www.youtube.com/watch?v=_IF2BDBHdhU"
     }
    ]
   },
   {
-   "guess": "年越し",
+   "guess": "新年",
    "channels": 4,
    "n": 4,
    "examples": [
     {
-     "t": "【年越し】初めての年越しカウントダウン配信！！2026→2027【めぐ/2.5次元Vsinger】",
-     "c": "めぐちゃんねる",
-     "u": "https://www.youtube.com/watch?v=FRLzERhlzmQ"
+     "t": "【新年】あけおめなので願いを言ってごらん～？【周防パトラ】",
+     "c": "Patra Channel / 周防パトラ",
+     "u": "https://www.youtube.com/watch?v=HPsS1hyn6A8"
     },
     {
-     "t": "【年越し】ガンプラ制作しながら年越し12時間配信！配信の一年を振り返るガンプラ収め！MGターンX作る！【作業雑談】",
-     "c": "ゆっきー",
-     "u": "https://www.youtube.com/watch?v=5_gYZ-hy_qk"
+     "t": "【新年】あけましておめでとう雑談！【眞白うどん/VTuber/年末年始/年越し/朝活配信/雑談配信/初見さん歓迎/ライブ配信中】",
+     "c": "眞白うどん / Udonn Mashiro",
+     "u": "https://www.youtube.com/watch?v=hiDloSUfsTg"
     },
     {
-     "t": "【年越し】2026年ありがとぉ😿年越し耐久配信！#年越しライブ #2026 #2027 #年越し配信",
-     "c": "ミラー君@オスガキ活動者",
-     "u": "https://www.youtube.com/watch?v=BuvQF-_aOnw"
+     "t": "【新年】２０２７年抱負宣言！今年もよろしくめええ【ホロライブ/ ロボ子さん #ロボ子生放送】",
+     "c": "Roboco Ch. - ロボ子",
+     "u": "https://www.youtube.com/watch?v=ad9MkWvY5CI"
     }
    ]
   },
@@ -290,68 +180,24 @@
    ]
   },
   {
-   "guess": "お正月雑談",
+   "guess": "2027年初配信!!",
    "channels": 3,
-   "n": 3,
+   "n": 4,
    "examples": [
     {
-     "t": "【お正月雑談】あけましておめでとう！2027年も一緒にいっぱい笑おうね♡新年まったり雑談【VTuber／こてつ】",
-     "c": "こてつちゃんねる",
-     "u": "https://www.youtube.com/watch?v=daccE13oCCU"
+     "t": "🍊【2027年初配信！！】あけおめーっ！！今年もみんなで楽しく遊ぼうね！！よろしくお願いします！！🎍👑💕",
+     "c": "一夢音みかん",
+     "u": "https://www.youtube.com/watch?v=ZGtKPM0VXT4"
     },
     {
-     "t": "【お正月雑談】2027年も一緒に大冒険だああああ！！！！【VTuber/まるたにあやの 】",
-     "c": "まるたにあやの",
-     "u": "https://www.youtube.com/watch?v=-yjdWdNlK2E"
+     "t": "【2027年初配信】2026年の配信を振り返ります！",
+     "c": "OBニコニコホーム",
+     "u": "https://www.youtube.com/watch?v=WGlwQZ5fhl4"
     },
     {
-     "t": "【お正月雑談】あけおめ言いに来て！2027年の抱負を語るぞ～！🎍【朝比奈あられ / 新人VTuber】",
-     "c": "Arare ch.朝比奈あられ",
-     "u": "https://www.youtube.com/watch?v=MUOE5BpDyJI"
-    }
-   ]
-  },
-  {
-   "guess": "作業雑談",
-   "channels": 3,
-   "n": 3,
-   "examples": [
-    {
-     "t": "【作業雑談】おわりや、2026",
-     "c": "丹下琴絵・tange kotoe CHANNEL",
-     "u": "https://www.youtube.com/watch?v=KqsdGEwLkug"
-    },
-    {
-     "t": "【作業雑談】新年初配信！2027年の描き初めを、しよう【個人勢Vtuber】",
-     "c": "cpd🪼クリエイティブ生命体しーぴーでぃー",
-     "u": "https://www.youtube.com/watch?v=JsP89ZsxeUs"
-    },
-    {
-     "t": "【作業雑談】やる配信20270101 一やり二やり三わさび",
-     "c": "葛山わさび ch【将棋V名人】",
-     "u": "https://www.youtube.com/watch?v=KpT8rKQ4-H4"
-    }
-   ]
-  },
-  {
-   "guess": "年越しカウントダウン配信",
-   "channels": 3,
-   "n": 3,
-   "examples": [
-    {
-     "t": "🌈💙【年越しカウントダウン配信】2027年初大爆笑‼️AI鉄五郎と登場〜 新年を迎えよう～＆今年の振り返り",
-     "c": "ぽみ / Pomi",
-     "u": "https://www.youtube.com/watch?v=u2v9Epz3El8"
-    },
-    {
-     "t": "【年越しカウントダウン配信】2027年！今年もよろしくね！！【VPL5期生/ゆんちゅる】 #初見歓迎  ＃vtuber",
-     "c": "ゆんちゅる@宝石彫留職人・VPL5期生麻雀新人VTuber",
-     "u": "https://www.youtube.com/watch?v=Xc7xJd6uHJk"
-    },
-    {
-     "t": "【年越しカウントダウン配信】リスナーの煩悩マシュマロを燃やして🔥鼻毛を抜く!初見さん大歓迎🌟　#マシュマロ #雑談 #vtuber",
-     "c": "ﾄｩｲﾝｸﾙ☆馬丸",
-     "u": "https://www.youtube.com/watch?v=N4MFEHPyQ8E"
+     "t": "【2027年初配信】あけましておめでとう！お正月まったり雑談【Free Talk】",
+     "c": "夜凪 るか",
+     "u": "https://www.youtube.com/watch?v=o8C3-Ym3K5U"
     }
    ]
   },
@@ -444,37 +290,32 @@
    ]
   },
   {
-   "guess": "ffrk",
+   "guess": "年越し配信",
    "channels": 2,
-   "n": 4,
+   "n": 3,
    "examples": [
     {
-     "t": "【FFRK】年末年始のガチャまとめ どれ引くべき？ 優先度解説！新規・復帰・無課金・課金別 極フェス、新春・歳末スペシャル、福袋、 ラッキーチャンス装備召喚など　初心者講座 外伝　FFレコードキーパー",
-     "c": "ライムゲーム攻略動画",
-     "u": "https://www.youtube.com/watch?v=bqqS6VaryOA"
+     "t": "【年越し配信】みんなであけおめを共にしようの会！！【ぬこ助】＃ぬこスタ",
+     "c": "ぬこ助",
+     "u": "https://www.youtube.com/watch?v=5fzZMzJG3oQ"
     },
     {
-     "t": "【FFRK】極フェス 第4弾 ？？？連ガチャ！明けましておめでとう！今年もよろしくお願いします！ シャドウ、エース、ルーネス　X絶技、T覚醒、E神など　FFレコードキーパー",
-     "c": "ライムゲーム攻略動画",
-     "u": "https://www.youtube.com/watch?v=Lj1SQWEjTHQ"
+     "t": "【 年越し配信 】  2027年に向けた27時間耐久配信 ～ 2026年の振り返りと年越し耐久配信  ～ 後半 【 個人Vtuber / 史門 】",
+     "c": "史門 / Shimon ",
+     "u": "https://www.youtube.com/watch?v=RJJpzvzezgg"
     },
     {
-     "t": "【FFRK】ガチャ！ff14ミンフィリア ff11リリゼット始めたよ 挑戦 Dr.モグの試練を攻略！聖物理パで挑む！｜ Team ep19７",
-     "c": "ハリウッド.T",
-     "u": "https://www.youtube.com/watch?v=lcR6Ud7OSYI"
+     "t": "【 年越し配信 】  2027年に向けた27時間耐久配信 ～ 2026年の振り返りと年越し耐久配信  ～ 最終 【 個人Vtuber / 史門 】",
+     "c": "史門 / Shimon ",
+     "u": "https://www.youtube.com/watch?v=llj_FN84aEM"
     }
    ]
   },
   {
    "guess": "レトロゲーム",
    "channels": 2,
-   "n": 4,
+   "n": 3,
    "examples": [
-    {
-     "t": "【レトロゲーム】PS2実機で九龍妖魔學園紀を遊ぶ　part19【実況プレイ】",
-     "c": "【レトロゲーム実況】ブルータイプ バ美肉おじさんのゲームチャンネル",
-     "u": "https://www.youtube.com/watch?v=pIWPQRu80hA"
-    },
     {
      "t": "【レトロゲーム】レトロゲームやるライブ ライブ4周年記念だぞ！わっしょい！SP 年末年始特別ライブ8日目【4周年記念】",
      "c": "アスナス【レトロゲーム研究室】",
@@ -484,28 +325,11 @@
      "t": "【レトロゲーム】年始セールが大々的に開催中！NintendoSwitchセール情報1月1日【Switch】】",
      "c": "アスナス【レトロゲーム研究室】",
      "u": "https://www.youtube.com/watch?v=nJx7CboV09k"
-    }
-   ]
-  },
-  {
-   "guess": "衝撃",
-   "channels": 2,
-   "n": 3,
-   "examples": [
-    {
-     "t": "【衝撃】宮崎駿の『耳をすませば』パンフが辛辣すぎた…ジブリ原作改変の真実",
-     "c": "あにちゃん。",
-     "u": "https://www.youtube.com/watch?v=Jd5NNJRcJV0"
     },
     {
-     "t": "【衝撃】自来也の最期が完璧すぎて全アニメファンが涙した理由とは？",
-     "c": "あにちゃん。",
-     "u": "https://www.youtube.com/watch?v=8VH0q7wo2KM"
-    },
-    {
-     "t": "【衝撃】ついにおにぎりがVTuberになってしまいましたｗｗｗ【初配信】",
-     "c": "いちごおにぎり【おもち】Vtuber　6000人目標",
-     "u": "https://www.youtube.com/watch?v=xwrQRI4wfgU"
+     "t": "【レトロゲーム】バ美肉おじさんがPS2実機で地球防衛軍2を遊ぶ　part43【実況プレイ】【vtuber】",
+     "c": "【レトロゲーム実況】ブルータイプ バ美肉おじさんのゲームチャンネル",
+     "u": "https://www.youtube.com/watch?v=JwQxbS-Bg58"
     }
    ]
   },
@@ -527,19 +351,19 @@
    ]
   },
   {
-   "guess": "大晦日",
+   "guess": "お正月雑談",
    "channels": 2,
    "n": 2,
    "examples": [
     {
-     "t": "【 大晦日 】今年1年振り返りながらカウントダウン!!!!　#天羽しろっぷ",
-     "c": "天羽しろっぷ 【Amau Syrup】",
-     "u": "https://www.youtube.com/watch?v=PuBm7vID0U4"
+     "t": "【お正月雑談】あけましておめでとう！2027年も一緒にいっぱい笑おうね♡新年まったり雑談【VTuber／こてつ】",
+     "c": "こてつちゃんねる",
+     "u": "https://www.youtube.com/watch?v=daccE13oCCU"
     },
     {
-     "t": "【大晦日】バーチャル煩悩寺へようこそ！　～年末！大煩悩SP～【#樹つつき/Vtuber】",
-     "c": "樹つつき -Itsuki Tsutsuki Ch-",
-     "u": "https://www.youtube.com/watch?v=f0O9pCGfo1k"
+     "t": "【お正月雑談】あけおめ言いに来て！2027年の抱負を語るぞ～！🎍【朝比奈あられ / 新人VTuber】",
+     "c": "Arare ch.朝比奈あられ",
+     "u": "https://www.youtube.com/watch?v=MUOE5BpDyJI"
     }
    ]
   },
@@ -574,125 +398,6 @@
      "t": "【元旦/雑談】HAPPY NEW YEAR🎍あけましておめでとう✨2027年の抱負とかはなそ🐑【vtuber/奏音おんぷ】",
      "c": "Onpu Ch. 奏音おんぷ",
      "u": "https://www.youtube.com/watch?v=jEizwBZvjS4"
-    }
-   ]
-  },
-  {
-   "guess": "新年初配信",
-   "channels": 2,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【 新年初配信 】2027年もよろしくおねがいします【紅炎メルト/ぽけぶい】",
-     "c": "紅炎メルト / Kurenai Melt",
-     "u": "https://www.youtube.com/watch?v=zXrs6O6_H3A"
-    },
-    {
-     "t": "【新年初配信】24分生ライブ！コメントリクエスト10枚描くまで父はエアロバイク！？【あけおめ雑談＆お絵描き】",
-     "c": "M家",
-     "u": "https://www.youtube.com/watch?v=6ahDN7M2D_4"
-    }
-   ]
-  },
-  {
-   "guess": "2027お正月",
-   "channels": 2,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【 2027お正月 】新年のご挨拶…✨今年の抱負も話していくよ～！！！【鷹嶺ルイ/ホロライブ】",
-     "c": "Lui ch. 鷹嶺ルイ - holoX -",
-     "u": "https://www.youtube.com/watch?v=HDUqeXNsOhk"
-    },
-    {
-     "t": "【2027お正月】兎田家から新年のご挨拶！ぺこ！【ホロライブ/兎田ぺこら/ぺこらマミー】",
-     "c": "Pekora Ch. 兎田ぺこら",
-     "u": "https://www.youtube.com/watch?v=Ea2ukpVWvXY"
-    }
-   ]
-  },
-  {
-   "guess": "カウントダウン配信",
-   "channels": 2,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【 カウントダウン配信 】1年を振り返りながら年越しを一緒にしよう💙【#猫月みお/ #Vtuber 】",
-     "c": "猫月みお - Mio Ch. ",
-     "u": "https://www.youtube.com/watch?v=RZBSFkUqWSQ"
-    },
-    {
-     "t": "【カウントダウン配信】一緒に年越し蕎麦食べて過ごそう　【雑談】",
-     "c": "あやっぺの星⭐🎀 ",
-     "u": "https://www.youtube.com/watch?v=zvo-lDyGTvM"
-    }
-   ]
-  },
-  {
-   "guess": "カウントダウン",
-   "channels": 2,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【カウントダウン】初見さん大歓迎！年越しカウントダウン一緒にしよ？🦉💜＃雑談",
-     "c": "キズナ 夢兎",
-     "u": "https://www.youtube.com/watch?v=nV8ov2qDylw"
-    },
-    {
-     "t": "【カウントダウン】今年の懺悔、今年のうちに。【年越し配信】",
-     "c": "闇乃あびす / Abyss",
-     "u": "https://www.youtube.com/watch?v=7KnnRJSyQtY"
-    }
-   ]
-  },
-  {
-   "guess": "新年配信",
-   "channels": 2,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【新年配信】あけましておめでとう♡ちえりちゃんの今年の抱負！【Vtuber #花京院ちえり】",
-     "c": "花京院ちえり / Kakyoin Chieri",
-     "u": "https://www.youtube.com/watch?v=Qc61g7x2XPs"
-    },
-    {
-     "t": "【新年配信】あけおめことよろ！お話しながら新春配信",
-     "c": "紙家レイス",
-     "u": "https://www.youtube.com/watch?v=teNcjm-kMfg"
-    }
-   ]
-  },
-  {
-   "guess": "縦型配信",
-   "channels": 2,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【縦型配信】IQ143の天才IGLが遂にソロコンペデビュー！",
-     "c": "とち丸ちゃん【毎日19時配信】",
-     "u": "https://www.youtube.com/watch?v=ilAuOfQVoaU"
-    },
-    {
-     "t": "【縦型配信】年明けはもちろんランクマ",
-     "c": "ピーポーくん",
-     "u": "https://www.youtube.com/watch?v=SM6RSKCK_m0"
-    }
-   ]
-  },
-  {
-   "guess": "カメラ付き",
-   "channels": 2,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【🟡カメラ付き📸】金運爆アゲ！！！2027年もよろしくお願いします！【アルミホイル玉】 #もう一度だけvtuber",
-     "c": "もう一度だけVTuberやってもいい? 🅥",
-     "u": "https://www.youtube.com/watch?v=lHxR0Tca6CU"
-    },
-    {
-     "t": "【カメラ付き】2027年カウントダウン -年越し蕎麦を打ってみよう編-【 vtuber / 弐十 】",
-     "c": "弐十 / Nito Channel",
-     "u": "https://www.youtube.com/watch?v=ikm496hiSwE"
     }
    ]
   },
@@ -748,23 +453,6 @@
    ]
   },
   {
-   "guess": "ドラクエタクト",
-   "channels": 2,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【ドラクエタクト】みんなで年越しライブ！2026→2027 一緒に新年を迎えよう！",
-     "c": "dai@2周年から",
-     "u": "https://www.youtube.com/watch?v=XlKclKB1lss"
-    },
-    {
-     "t": "【ドラクエタクト】100億ゴールド山分けを攻略！",
-     "c": "大森らいく",
-     "u": "https://www.youtube.com/watch?v=6p00yRqQBPM"
-    }
-   ]
-  },
-  {
    "guess": "実写カメラ",
    "channels": 2,
    "n": 2,
@@ -799,23 +487,6 @@
    ]
   },
   {
-   "guess": "正月",
-   "channels": 2,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【正月】小判を集めて勝利をめざせ！「すごろくお正月パーティ」！！",
-     "c": "たっちアカデミー",
-     "u": "https://www.youtube.com/watch?v=eJ-TwR0z2n0"
-    },
-    {
-     "t": "【正月】ちいかわジグソーパズル 20270101",
-     "c": "ピエロライブ -Pierrot Live-",
-     "u": "https://www.youtube.com/watch?v=33W_zNXgAWE"
-    }
-   ]
-  },
-  {
    "guess": "新年のご挨拶",
    "channels": 2,
    "n": 2,
@@ -833,19 +504,19 @@
    ]
   },
   {
-   "guess": "賀正",
+   "guess": "衝撃",
    "channels": 2,
    "n": 2,
    "examples": [
     {
-     "t": "【賀正】2027年・未年！メリープ主役でリトルカップを制覇できるのか？【実況プレイ】",
-     "c": "スラギアGames",
-     "u": "https://www.youtube.com/watch?v=0K7YzJ0qrpE"
+     "t": "【衝撃】宮崎駿の『耳をすませば』パンフが辛辣すぎた…ジブリ原作改変の真実",
+     "c": "あにちゃん。",
+     "u": "https://www.youtube.com/watch?v=Jd5NNJRcJV0"
     },
     {
-     "t": "【 賀正】明けましておめでとう～ 今年もよろしくお願いします雑談【 隅川かど vtuber 】",
-     "c": "隅川かど",
-     "u": "https://www.youtube.com/watch?v=QzG8yihuIVQ"
+     "t": "【衝撃】ついにおにぎりがVTuberになってしまいましたｗｗｗ【初配信】",
+     "c": "いちごおにぎり【おもち】Vtuber　6000人目標",
+     "u": "https://www.youtube.com/watch?v=xwrQRI4wfgU"
     }
    ]
   },
@@ -884,50 +555,6 @@
    ]
   },
   {
-   "guess": "ウイコレ",
-   "channels": 1,
-   "n": 5,
-   "examples": [
-    {
-     "t": "【ウイコレ】2027福袋神垢リセマラやんぞ！！！【ガチャ】",
-     "c": "鈴木すず",
-     "u": "https://www.youtube.com/watch?v=wV-H4f8Z8Gc"
-    },
-    {
-     "t": "【ウイコレ】最強MVPカスタムﾘｾﾏﾗやるぞ！【ガチャ】",
-     "c": "鈴木すず",
-     "u": "https://www.youtube.com/watch?v=evTOcn7m1co"
-    },
-    {
-     "t": "【ウイコレ】始めるなら今！オススメ選手＆高速リセマラ方法教えますｗ【2027福袋ガチャ】",
-     "c": "鈴木すず",
-     "u": "https://www.youtube.com/watch?v=l2jmKEsaoWA"
-    }
-   ]
-  },
-  {
-   "guess": "168時間耐久live",
-   "channels": 1,
-   "n": 3,
-   "examples": [
-    {
-     "t": "【168時間耐久LIVE】堀大輔を超える！？7日間ぶっ続けライブ＃初見さん大歓迎！【いろいろやります】4日目後半",
-     "c": "あー氏@元警察官の新人Vtuber",
-     "u": "https://www.youtube.com/watch?v=ookqD66wQrg"
-    },
-    {
-     "t": "【168時間耐久LIVE】堀大輔を超える！？7日間ぶっ続けライブ＃初見さん大歓迎！【いろいろやります】５日目前半",
-     "c": "あー氏@元警察官の新人Vtuber",
-     "u": "https://www.youtube.com/watch?v=VR_aW8E1vPc"
-    },
-    {
-     "t": "【168時間耐久LIVE】堀大輔を超える！？7日間ぶっ続けライブ＃初見さん大歓迎！【いろいろやります】5日目後半",
-     "c": "あー氏@元警察官の新人Vtuber",
-     "u": "https://www.youtube.com/watch?v=fTrtqpuqodA"
-    }
-   ]
-  },
-  {
    "guess": "ワルキューレの冒険",
    "channels": 1,
    "n": 2,
@@ -962,23 +589,6 @@
    ]
   },
   {
-   "guess": "mh4g",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【MH4G】10年振りモンハン4G（装備作り）#縦型配信",
-     "c": "ぱいん副長 【草狩系VTuber】",
-     "u": "https://www.youtube.com/watch?v=OJid4qVMZ_Y"
-    },
-    {
-     "t": "【MH4G】10年振りモンハン4G（装備作り）#縦型配信",
-     "c": "ぱいん副長 【草狩系VTuber】",
-     "u": "https://www.youtube.com/watch?v=et-IEJfXmM0"
-    }
-   ]
-  },
-  {
    "guess": "麻雀ファイトガール",
    "channels": 1,
    "n": 2,
@@ -992,40 +602,6 @@
      "t": "【麻雀ファイトガール】タイヨウの雑談麻雀配信【シーサイドリゾートAP】",
      "c": "シーサイドリゾートAPちゃんねる",
      "u": "https://www.youtube.com/watch?v=K3KdLaxBWYQ"
-    }
-   ]
-  },
-  {
-   "guess": "出雲神社配信",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【出雲神社配信】新年初配信🦊💖＜おみくじひけるよ！！＞",
-     "c": "出雲モニカ / MoNIcA Official",
-     "u": "https://www.youtube.com/watch?v=-kaHQ1nZ4-M"
-    },
-    {
-     "t": "【出雲神社配信】新年初配信🦊💖＜おみくじひけるよ！！＞",
-     "c": "出雲モニカ / MoNIcA Official",
-     "u": "https://www.youtube.com/watch?v=hehdAAAFGOU"
-    }
-   ]
-  },
-  {
-   "guess": "帰ってきた 魔界村",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【帰ってきた 魔界村】帰ってきたよ！年越し魔界村ッ！！！【鈴原るる/にじさんじ】",
-     "c": "鈴原るる【にじさんじ所属】",
-     "u": "https://www.youtube.com/watch?v=rr9bPkl-jAk"
-    },
-    {
-     "t": "【帰ってきた 魔界村】二枠目！帰ってきたよ！年越し魔界村ッ！！！【鈴原るる/にじさんじ】",
-     "c": "鈴原るる【にじさんじ所属】",
-     "u": "https://www.youtube.com/watch?v=7bbOf2_ye7c"
     }
    ]
   },
@@ -1081,40 +657,6 @@
    ]
   },
   {
-   "guess": "病脳探偵",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【病脳探偵】わ、、、え！？【part10】",
-     "c": "くどう丸",
-     "u": "https://www.youtube.com/watch?v=zBljpCzMuu0"
-    },
-    {
-     "t": "【病脳探偵】わかったお【part11】",
-     "c": "くどう丸",
-     "u": "https://www.youtube.com/watch?v=lzJwPf3fQaE"
-    }
-   ]
-  },
-  {
-   "guess": "キングダム頂天",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【キングダム頂天】S2同盟戦 vs 暁様（予選本戦：天下の大将軍団！様）12/31配信",
-     "c": "キングダム頂天【月猫Tube】",
-     "u": "https://www.youtube.com/watch?v=U5C0Yo_fHFg"
-    },
-    {
-     "t": "【キングダム頂天】S2同盟戦 vs どごら様（予選本戦：大阪髭ンジャーズ様）2027年1/1配信",
-     "c": "キングダム頂天【月猫Tube】",
-     "u": "https://www.youtube.com/watch?v=Kyy2NJX3Hrg"
-    }
-   ]
-  },
-  {
    "guess": "dbd参加型",
    "channels": 1,
    "n": 2,
@@ -1128,125 +670,6 @@
      "t": "【DBD参加型】新年あざぱかましておめでとうございます",
      "c": "うくちゃんねる",
      "u": "https://www.youtube.com/watch?v=uix7Xz4ceQU"
-    }
-   ]
-  },
-  {
-   "guess": "なんかやる",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【なんかやる】2026年もお疲れさまでした【マルケ marukeCh.】",
-     "c": "マルケ marukeCh.",
-     "u": "https://www.youtube.com/watch?v=kztBlQWrJ3w"
-    },
-    {
-     "t": "【なんかやる】2026年もお疲れさまでした【マルケ marukeCh.】",
-     "c": "マルケ marukeCh.",
-     "u": "https://www.youtube.com/watch?v=IyfiwCA4Qfo"
-    }
-   ]
-  },
-  {
-   "guess": "環境音/おやすみラジオ",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【環境音/おやすみラジオ】癒しボイスと？年越しカウントダウン‼ 『すいみんらじお』【睡眠用/瞑想用/ 作業用/ 勉強用BGM/海の音/すいの箱庭】",
-     "c": "すいの箱庭",
-     "u": "https://www.youtube.com/watch?v=c8pZ5rx9jBU"
-    },
-    {
-     "t": "【環境音/おやすみラジオ】癒しボイスと？あけましておめでとう‼ 『すいみんらじお』【睡眠用/瞑想用/ 作業用/ 勉強用BGM/海の音/すいの箱庭】",
-     "c": "すいの箱庭",
-     "u": "https://www.youtube.com/watch?v=UaTcFnkvAgQ"
-    }
-   ]
-  },
-  {
-   "guess": "マビノギ",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【マビノギ】２０２６年越し配信！ぼっち集まれ【 雑談/ 配信 】",
-     "c": "雪白イルマリ.chマビノギVTuber ",
-     "u": "https://www.youtube.com/watch?v=pWgVeBKrkqY"
-    },
-    {
-     "t": "【マビノギ】今年一年よろしくおねがいします。【 雑談/ 配信 】",
-     "c": "雪白イルマリ.chマビノギVTuber ",
-     "u": "https://www.youtube.com/watch?v=89cOiwlGqFM"
-    }
-   ]
-  },
-  {
-   "guess": "2027元日",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【2027元日】正月に行くゲーセンが一番気持ちいい",
-     "c": "長田ザク",
-     "u": "https://www.youtube.com/watch?v=DsBFDucZ2Sg"
-    },
-    {
-     "t": "【2027元日】正月に行くゲーセンが一番気持ちいい【枠取り直し】",
-     "c": "長田ザク",
-     "u": "https://www.youtube.com/watch?v=SjsjTBDD-Ns"
-    }
-   ]
-  },
-  {
-   "guess": "スクエニ",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【スクエニ】steamが冗談抜きでとんでもない事態に。。。流石にこれは嘘だろ？【ドラクエ12/任天堂/SONY/攻略/実況/BGM/戦闘曲/switch2/PS5/ドラゴンクエスト/公式",
-     "c": "【ゲーム速報「攻略・ゆっくり実況・ゆっくり解説・Switch・PS5・XBOX・steam・実況】",
-     "u": "https://www.youtube.com/watch?v=KffTKCWE49o"
-    },
-    {
-     "t": "【スクエニ】ドラクエ12はもはやダメそう。。。。字が小さい問題も勃発へ【ドラクエ12/任天堂/SONY/攻略/実況/BGM/戦闘曲/switch2/PS5/ドラゴンクエスト/公式",
-     "c": "【ゲーム速報「攻略・ゆっくり実況・ゆっくり解説・Switch・PS5・XBOX・steam・実況】",
-     "u": "https://www.youtube.com/watch?v=bjrEyfnv2Qk"
-    }
-   ]
-  },
-  {
-   "guess": "プリコネ",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【プリコネ】2027年プリコネ今年はどうなるのか！？今後の展開予想解説【プリンセスコネクト！】",
-     "c": "ヴァッシュTV",
-     "u": "https://www.youtube.com/watch?v=_FzIxA4DCeA"
-    },
-    {
-     "t": "【プリコネ】4部2章EX装備が強すぎやばい！いくつ集めるべき？【プリンセスコネクト！】",
-     "c": "ヴァッシュTV",
-     "u": "https://www.youtube.com/watch?v=sB3z3LgqhZM"
-    }
-   ]
-  },
-  {
-   "guess": "ポケカ",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【ポケカ】1いいね1万円高額オリパチャレンジレアカード当てまくるチャレンジ！【JOYPOP】",
-     "c": "LiveJackGames /ライブジャックゲームズ",
-     "u": "https://www.youtube.com/watch?v=MwHoDBCFJts"
-    },
-    {
-     "t": "【ポケカ】高額20万オリパ！？！絶対に欲しい激レアカードかんこうきゃく！【JOYPOP】",
-     "c": "LiveJackGames /ライブジャックゲームズ",
-     "u": "https://www.youtube.com/watch?v=IqH1M1Lua40"
     }
    ]
   },
@@ -1268,23 +691,6 @@
    ]
   },
   {
-   "guess": "ゲオ初売り2027",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【ゲオ初売り2027】半額祭りで爆買い！そして注意を受け反省へ…",
-     "c": "Kazuちゃんねる(仮)",
-     "u": "https://www.youtube.com/watch?v=w3jgG70kFXE"
-    },
-    {
-     "t": "【ゲオ初売り2027】まだ間に合う!! セール対象の本命商品を一点狙い!!",
-     "c": "Kazuちゃんねる(仮)",
-     "u": "https://www.youtube.com/watch?v=k8GvLQ7rCAg"
-    }
-   ]
-  },
-  {
    "guess": "クロエコ",
    "channels": 1,
    "n": 2,
@@ -1302,36 +708,19 @@
    ]
   },
   {
-   "guess": "未年",
+   "guess": "ffrk",
    "channels": 1,
    "n": 2,
    "examples": [
     {
-     "t": "#1【未年】2027年ストーリー制覇まで眠れないElin配信【Elin】",
-     "c": "叫べ幸運『片桐』",
-     "u": "https://www.youtube.com/watch?v=2ApuQBfqwmg"
+     "t": "【FFRK】ガチャ！ff14ミンフィリア ff11リリゼット始めたよ 挑戦 Dr.モグの試練を攻略！聖物理パで挑む！｜ Team ep19７",
+     "c": "ハリウッド.T",
+     "u": "https://www.youtube.com/watch?v=lcR6Ud7OSYI"
     },
     {
-     "t": "#2【未年】2026年ストーリー制覇まで眠れないElin配信【Elin】",
-     "c": "叫べ幸運『片桐』",
-     "u": "https://www.youtube.com/watch?v=lndJxKCypTA"
-    }
-   ]
-  },
-  {
-   "guess": "sfc シムシティー",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【SFC シムシティー】人口60万人RTA",
-     "c": "コケこっこ RTAch.",
-     "u": "https://www.youtube.com/watch?v=sllDbFDIzzA"
-    },
-    {
-     "t": "【SFC シムシティー】人口60万人RTA",
-     "c": "コケこっこ RTAch.",
-     "u": "https://www.youtube.com/watch?v=L1wbIbNxqCM"
+     "t": "【FFRK】極フェス第４弾 無課金の意地！ff14ミンフィリア ff11リリゼット始めたよ 挑戦 Dr.モグの試練を攻略！聖物理パで挑む！｜ Team ep19６",
+     "c": "ハリウッド.T",
+     "u": "https://www.youtube.com/watch?v=cVR9RLIVpDk"
     }
    ]
   },
@@ -1353,23 +742,6 @@
    ]
   },
   {
-   "guess": "ディスクシステム",
-   "channels": 1,
-   "n": 2,
-   "examples": [
-    {
-     "t": "【ディスクシステム】キン肉マン キン肉星王位争奪戦 完全ノーダメージ エンディングまで31分9秒｜No.265",
-     "c": "全ゲーム発売日順クリア(ふところ)",
-     "u": "https://www.youtube.com/watch?v=8qGgiLMp50I"
-    },
-    {
-     "t": "【ディスクシステム】ハオ君の不思議な旅 敵接触0・死亡0 エンディングまで1時間5分 / HAO’S MYSTERY ADVENTURE｜No.266",
-     "c": "全ゲーム発売日順クリア(ふところ)",
-     "u": "https://www.youtube.com/watch?v=X-E-DKcPVUY"
-    }
-   ]
-  },
-  {
    "guess": "正月24時間耐久配信",
    "channels": 1,
    "n": 2,
@@ -1387,19 +759,19 @@
    ]
   },
   {
-   "guess": "初見プレイ",
+   "guess": "168時間耐久live",
    "channels": 1,
    "n": 2,
    "examples": [
     {
-     "t": "【初見プレイ】バイオハザード リベレーション｜初見/常連さん大歓迎｜くさおじ",
-     "c": "くさおじ はいしん【スマブラ&バイオ】",
-     "u": "https://www.youtube.com/watch?v=mMP0hMYfPaM"
+     "t": "【168時間耐久LIVE】堀大輔を超える！？7日間ぶっ続けライブ＃初見さん大歓迎！【いろいろやります】５日目前半",
+     "c": "あー氏@元警察官の新人Vtuber",
+     "u": "https://www.youtube.com/watch?v=VR_aW8E1vPc"
     },
     {
-     "t": "【初見プレイ】バイオハザード リベレーション｜初見/常連さん大歓迎｜くさおじ",
-     "c": "くさおじ はいしん【スマブラ&バイオ】",
-     "u": "https://www.youtube.com/watch?v=fj-fSsBbmoo"
+     "t": "【168時間耐久LIVE】堀大輔を超える！？7日間ぶっ続けライブ＃初見さん大歓迎！【いろいろやります】5日目後半",
+     "c": "あー氏@元警察官の新人Vtuber",
+     "u": "https://www.youtube.com/watch?v=fTrtqpuqodA"
     }
    ]
   },
@@ -1434,6 +806,23 @@
      "t": "【将棋】今年初の将棋配信✨️おみくじであなたの運勢を占えるよ！【VTuber】",
      "c": "たんぽぽちゃん / 将棋アイドル",
      "u": "https://www.youtube.com/watch?v=C-HM5ImluIA"
+    }
+   ]
+  },
+  {
+   "guess": "ウイコレ",
+   "channels": 1,
+   "n": 2,
+   "examples": [
+    {
+     "t": "【ウイコレ】ガチャチケ100連でアンリ引く＆使用感フレマ生放送【2027福袋ガチャ】",
+     "c": "鈴木すず",
+     "u": "https://www.youtube.com/watch?v=5qyD2pdcgcw"
+    },
+    {
+     "t": "【ウイコレ】石油王からのスパチャからアンリ狙いで2周目110連引いた結果ｗｗｗｗｗ【2027福袋ガチャ】",
+     "c": "鈴木すず",
+     "u": "https://www.youtube.com/watch?v=3cblJQn9LAk"
     }
    ]
   },
@@ -1530,30 +919,6 @@
    ]
   },
   {
-   "guess": "なら こい",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【 なら☆こい 】新年早々、聖徳太子と恋愛！？超古代ギャグ乙女ゲーム実況！【小鳥遊波音/VTuber】 ならこい",
-     "c": "小鳥遊波音🔯🎮ゲーム大好きVtuber",
-     "u": "https://www.youtube.com/watch?v=qQ19ISechfw"
-    }
-   ]
-  },
-  {
-   "guess": "年越し飲酒雑談",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【年越し飲酒雑談】今年の振り返りからクソマロまで！笑って飲んで2027年を迎えよう！【VTuberコラボ】",
-     "c": "天道むぅ / 天道放送局",
-     "u": "https://www.youtube.com/watch?v=_tHyLotECEQ"
-    }
-   ]
-  },
-  {
    "guess": "描き初め",
    "channels": 1,
    "n": 1,
@@ -1562,18 +927,6 @@
      "t": "【描き初め】描いた絵が泳ぐ水族館に、魚を放流する【ドロークアリウム】",
      "c": "鵺本ねむ / Nuemoto Nemu",
      "u": "https://www.youtube.com/watch?v=pdM4wRRwrBw"
-    }
-   ]
-  },
-  {
-   "guess": "みんなありがとう!",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【みんなありがとう！】YouTubeデビュー5周年記念配信◎50人からのおめでとうもらえるまで終われまてん【#木乃伊めんま / JP VTuber】",
-     "c": "木乃伊 めんま / Kinoi Menma",
-     "u": "https://www.youtube.com/watch?v=01HOjYsxTlc"
     }
    ]
   },
@@ -1626,6 +979,18 @@
    ]
   },
   {
+   "guess": "新年初配信",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【 新年初配信 】2027年もよろしくおねがいします【紅炎メルト/ぽけぶい】",
+     "c": "紅炎メルト / Kurenai Melt",
+     "u": "https://www.youtube.com/watch?v=zXrs6O6_H3A"
+    }
+   ]
+  },
+  {
    "guess": "お正月元旦",
    "channels": 1,
    "n": 1,
@@ -1634,6 +999,18 @@
      "t": "🌈💙【お正月元旦】🎍あけましておめでとうございます～",
      "c": "ぽみ / Pomi",
      "u": "https://www.youtube.com/watch?v=B85kMTNgLNQ"
+    }
+   ]
+  },
+  {
+   "guess": "mh4g",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【MH4G】10年振りモンハン4G（装備作り）#縦型配信",
+     "c": "ぱいん副長 【草狩系VTuber】",
+     "u": "https://www.youtube.com/watch?v=OJid4qVMZ_Y"
     }
    ]
   },
@@ -1734,30 +1111,6 @@
    ]
   },
   {
-   "guess": "年越し実写live",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【年越し実写LIVE】さよなら午年、ようこそ未年！藤白みけと一緒にカウントダウンしよう！【2026→2027】",
-     "c": "藤白みけ",
-     "u": "https://www.youtube.com/watch?v=vBtPqsMtuk4"
-    }
-   ]
-  },
-  {
-   "guess": "年越し特別運転",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【年越し特別運転🚃】2027年へ出発進行❗️ジョーさんの終夜運転トレインシミュレータ【JPch LIVE】",
-     "c": "JPch(JPちゃんねる)",
-     "u": "https://www.youtube.com/watch?v=zB34K9jhJS0"
-    }
-   ]
-  },
-  {
    "guess": "ワンドオブフォーチュン",
    "channels": 1,
    "n": 1,
@@ -1778,18 +1131,6 @@
      "t": "【近畿霊務局】　現役歯科衛生士なゆたがホラーゲームで絶叫!!　【ホラーゲーム】",
      "c": "現役歯科衛生士なゆた",
      "u": "https://www.youtube.com/watch?v=q0aeXaOGy3g"
-    }
-   ]
-  },
-  {
-   "guess": "2026年最後の雑談",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【2026年最後の雑談】　2027年に向けて！カウントダウン！　新衣装お披露目！！！　今年もありがとうね！！！　【Vtuber】",
-     "c": "清水わかこ / Shimizu wakako",
-     "u": "https://www.youtube.com/watch?v=dTnTHBzO6h4"
     }
    ]
   },
@@ -1854,62 +1195,14 @@
    ]
   },
   {
-   "guess": "トーク配信",
+   "guess": "年越し",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【トーク配信】新しい年、新しいアキコ＠うさぎ島  アキコうさぎ島放送局特別版（2026/12/31→2027/1/1）",
-     "c": "アキコ@うさぎ島",
-     "u": "https://www.youtube.com/watch?v=8IKCftCSIUM"
-    }
-   ]
-  },
-  {
-   "guess": "年越し2026 2027年",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【年越し2026→2027年】0時に極秘実験をするカウントダウン【ぽんみちゅ先生】",
-     "c": "ぽんみちゅ先生",
-     "u": "https://www.youtube.com/watch?v=GWGuegXxTqE"
-    }
-   ]
-  },
-  {
-   "guess": "行く年",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【行く年】一年間を振り返りながらの年の瀬配信【来る年】",
-     "c": "紙家レイス",
-     "u": "https://www.youtube.com/watch?v=mMxgtXCPCPI"
-    }
-   ]
-  },
-  {
-   "guess": "年越し耐久",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【年越し耐久】12時間配信！！みんなで新年を迎えよう！！🎍",
-     "c": "ゆきみ教授",
-     "u": "https://www.youtube.com/watch?v=4pHlmNOwk8k"
-    }
-   ]
-  },
-  {
-   "guess": "今年最後の配信",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【今年最後の配信】2026年ラスト！！みんなで楽しく締めくくろう！！😈❄️",
-     "c": "OS ch. 青魔OS - だいたい一家🍊 - ",
-     "u": "https://www.youtube.com/watch?v=Ib5k0mmcvGA"
+     "t": "【年越し】初めての年越しカウントダウン配信！！2026→2027【めぐ/2.5次元Vsinger】",
+     "c": "めぐちゃんねる",
+     "u": "https://www.youtube.com/watch?v=FRLzERhlzmQ"
     }
    ]
   },
@@ -1926,30 +1219,6 @@
    ]
   },
   {
-   "guess": "雑ゲー",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【雑ゲー】EFTなど夕方くらいまで。ふだん配信しないゲームを。",
-     "c": "NUMERIKE",
-     "u": "https://www.youtube.com/watch?v=sNpSVgc4sc4"
-    }
-   ]
-  },
-  {
-   "guess": "統合版rpg",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【統合版RPG】年末らじお(ノイズ有/VC参加有) 18:30くらいから遊ぶよ！#参加型",
-     "c": "くらげとぽん",
-     "u": "https://www.youtube.com/watch?v=rsSTaF9KguQ"
-    }
-   ]
-  },
-  {
    "guess": "ファンタジーライフi",
    "channels": 1,
    "n": 1,
@@ -1962,18 +1231,6 @@
    ]
   },
   {
-   "guess": "桃鉄 コラボ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【桃鉄 コラボ】年末年始を桃鉄で過ごそう with こはるさん【 翠心晴、むぎねこまた / 新人Vtuber / 207回目配信 】",
-     "c": "むぎねこまた🐈️🐾新人Vtuber",
-     "u": "https://www.youtube.com/watch?v=3yYuXU4K18g"
-    }
-   ]
-  },
-  {
    "guess": "年越しまでに全制覇!?出来ないな...",
    "channels": 1,
    "n": 1,
@@ -1982,18 +1239,6 @@
      "t": "【年越しまでに全制覇！？出来ないな…】#4　バイオハザード1から９まで全クリアチャレンジ🔥 年明けまで走り抜ける！！【ENG OK】",
      "c": "ゆぅ💮ちゅ〜部",
      "u": "https://www.youtube.com/watch?v=EkMMFkLNWWU"
-    }
-   ]
-  },
-  {
-   "guess": "重大発表有り!",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【 重大発表有り！ 】高評価で親も泣く⁉️新規写真お披露目📷一周年記念配信㊗️初配信振り返りも！【#新人Vtuber 】",
-     "c": "アイドル研修生みるくま",
-     "u": "https://www.youtube.com/watch?v=9VyhicX5UG4"
     }
    ]
   },
@@ -2022,18 +1267,6 @@
    ]
   },
   {
-   "guess": "新年朝活",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【新年朝活】　あ　け　か　が　み　２　０　２　７　【にじさんじ/加賀美ハヤト】",
-     "c": "加賀美 ハヤト/Hayato Kagami",
-     "u": "https://www.youtube.com/watch?v=z9R8vxmXLYQ"
-    }
-   ]
-  },
-  {
    "guess": "カメラ有",
    "channels": 1,
    "n": 1,
@@ -2058,18 +1291,6 @@
    ]
   },
   {
-   "guess": "2026年爆笑まとめ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【2026年爆笑まとめ】SKJのエグすぎた1年間を１時間で見ちゃいましょう！！",
-     "c": "SKJ Village",
-     "u": "https://www.youtube.com/watch?v=9_qNsjuYtj4"
-    }
-   ]
-  },
-  {
    "guess": "dbtb",
    "channels": 1,
    "n": 1,
@@ -2078,18 +1299,6 @@
      "t": "【DBTB】配信 連続でやっていいですか...??",
      "c": "かずのこチャンネル",
      "u": "https://www.youtube.com/watch?v=D0RTtAJR_ys"
-    }
-   ]
-  },
-  {
-   "guess": "新年カウントダウン",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【新年カウントダウン✨】実家で放送事故しそうな超こわ配信",
-     "c": "ちえ🥀",
-     "u": "https://www.youtube.com/watch?v=5_Nn7SZ6f70"
     }
    ]
   },
@@ -2106,26 +1315,14 @@
    ]
   },
   {
-   "guess": "実家ライブ",
+   "guess": "カメラ付き",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【実家ライブ】１年間ありがとう！来年もよろしく配信",
-     "c": "烈火雷鳴 ひなた",
-     "u": "https://www.youtube.com/watch?v=hGiHPj6ov5w"
-    }
-   ]
-  },
-  {
-   "guess": "ボッチの新年",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ボッチの新年】顔出し注意!!あけましておめでとうございます【#実写配信 #新年 #生配信 】",
-     "c": "ただのれゐ-Rei Tadano-",
-     "u": "https://www.youtube.com/watch?v=gjRtGredSDI"
+     "t": "【🟡カメラ付き📸】金運爆アゲ！！！2027年もよろしくお願いします！【アルミホイル玉】 #もう一度だけvtuber",
+     "c": "もう一度だけVTuberやってもいい? 🅥",
+     "u": "https://www.youtube.com/watch?v=lHxR0Tca6CU"
     }
    ]
   },
@@ -2190,42 +1387,6 @@
    ]
   },
   {
-   "guess": "熱血タイガース党 年越しスペシャル",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【熱血タイガース党　年越しスペシャル】12/31　22:00〜　カウントダウンライブ！2027年、阪神は優勝できる？",
-     "c": "なんでやねん佐々木",
-     "u": "https://www.youtube.com/watch?v=GA1JbYDw5As"
-    }
-   ]
-  },
-  {
-   "guess": "level devil",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【Level Devil】 ゲーム配信",
-     "c": "BOSS TV",
-     "u": "https://www.youtube.com/watch?v=PO6aftqplro"
-    }
-   ]
-  },
-  {
-   "guess": "あけおめ雑談2027",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【あけおめ雑談2027】今年もよろしくおねがいしますっ.ᐟ.ᐟ.ᐟ.ᐟ.ᐟ.ᐟ.ᐟ.ᐟ🎍✨【モニカ・メロディア / Varium】",
-     "c": "Monica Ch. モニカ・メロディア",
-     "u": "https://www.youtube.com/watch?v=e1I8J2k9sDo"
-    }
-   ]
-  },
-  {
    "guess": "真・女神転生デビルサマナー",
    "channels": 1,
    "n": 1,
@@ -2234,18 +1395,6 @@
      "t": "〖真・女神転生デビルサマナー〗SS実機完全初見！雲雀ヶ丘に行くぞ！！〖日向りま 〗",
      "c": "日向りま / Hinata Lima",
      "u": "https://www.youtube.com/watch?v=3fkKAR0M_7U"
-    }
-   ]
-  },
-  {
-   "guess": "2026年 年越し配信",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "🔴【2026年 年越し配信】2027年もいい年でありますように！【カウントダウン】",
-     "c": "つばさチャンネル【雑談系ゲーム配信者】",
-     "u": "https://www.youtube.com/watch?v=b1HTd35mC_s"
     }
    ]
   },
@@ -2286,66 +1435,6 @@
    ]
   },
   {
-   "guess": "年越し企画",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【年越し企画】煩悩の数だけマシュマロに答えます【#雑談 】",
-     "c": "限界お姉さんほーちゃん",
-     "u": "https://www.youtube.com/watch?v=A4pmVHoqr-E"
-    }
-   ]
-  },
-  {
-   "guess": "初見さん歓迎",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【初見さん歓迎】新年カウントダウン！大晦日をみんなで過ごそう！",
-     "c": "虹夢メゼフィル👑😈 -Mezefiru-",
-     "u": "https://www.youtube.com/watch?v=cX9ew-Osyu0"
-    }
-   ]
-  },
-  {
-   "guess": "年末年越し / 雑談",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【年末年越し / 雑談 】一緒に年越し地球から飛ばない？一年振り返る激レア雑談【温々ねむみ / MEWLIVE】",
-     "c": "温々ねむみ / NukunukuNemumi",
-     "u": "https://www.youtube.com/watch?v=8QiZ6GGI3cE"
-    }
-   ]
-  },
-  {
-   "guess": "2026年ラスト配信",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【2026年ラスト配信】伊豆レポート！今年も一年お世話になりました‬✨️【只乃ハム】#VTuber #雑談",
-     "c": "只乃ハム Hamu Ch.",
-     "u": "https://www.youtube.com/watch?v=qXW_98rMWXA"
-    }
-   ]
-  },
-  {
-   "guess": "毎年恒例",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【毎年恒例】新年のご挨拶＆運勢",
-     "c": "みとこめch",
-     "u": "https://www.youtube.com/watch?v=fgAHR9DRv6g"
-    }
-   ]
-  },
-  {
    "guess": "美少女麻雀rpg",
    "channels": 1,
    "n": 1,
@@ -2354,18 +1443,6 @@
      "t": "【美少女麻雀RPG】～マージャン・ソード　プリンセス・クエスト外伝～ 初見プレイ Vol.1【マルチゲーム系Vtuber/うにか】【PCエンジン】",
      "c": "うにか",
      "u": "https://www.youtube.com/watch?v=Hntqvfoq9l4"
-    }
-   ]
-  },
-  {
-   "guess": "初見歓迎 / 常連歓迎",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【 初見歓迎 / 常連歓迎  】みんなで煩悩を吐き出そう☆１０８回除夜の鐘鳴らすよ♪参加型☆【 雑談 / 査定】",
-     "c": "凛堂すずか / Suzuka Rindo",
-     "u": "https://www.youtube.com/watch?v=unyYDSHNYNA"
     }
    ]
   },
@@ -2382,30 +1459,6 @@
    ]
   },
   {
-   "guess": "天外魔境zero",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【天外魔境ZERO】で年越しするぞ～～！！SFC実機プレイ！時間でイベントが発生するRPG【#モモツナ #レトロゲーム 】",
-     "c": "モモツナ",
-     "u": "https://www.youtube.com/watch?v=RP4xm55QvNo"
-    }
-   ]
-  },
-  {
-   "guess": "48時間~",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【48時間～】【クリアするまで終わらない配信】【FF１～６】　年末年始SP　 FF１～６をクリアするまで終われません",
-     "c": "スミカのゲームちゃんねる",
-     "u": "https://www.youtube.com/watch?v=uNJF7O_DKjk"
-    }
-   ]
-  },
-  {
    "guess": "2027年初配信 ️",
    "channels": 1,
    "n": 1,
@@ -2414,78 +1467,6 @@
      "t": "【2027年初配信⛩️】コメントして、おみくじ引こう‼️【長月にこ】",
      "c": "長月にこ⛩️🐱個人Vsinger",
      "u": "https://www.youtube.com/watch?v=bD3SuZnZSas"
-    }
-   ]
-  },
-  {
-   "guess": "雑談しながら年越そうか",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【雑談しながら年越そうか】今年もお疲れ様でした♪",
-     "c": "おゆかな",
-     "u": "https://www.youtube.com/watch?v=1VKrMkbAo1I"
-    }
-   ]
-  },
-  {
-   "guess": "新春朝活",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【新春朝活】2027年最初のおはようをあなたと！🌱✨一緒に初日の出を観ませんか？🌅🎍✨【#鈴芽ちゅん 】",
-     "c": "鈴芽ちゅん(suzume chun)-個人Vtuber-",
-     "u": "https://www.youtube.com/watch?v=11XVg6bd-hQ"
-    }
-   ]
-  },
-  {
-   "guess": "ご報告",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ご報告】2026年も大変お世話になりました！2027年に向けてのお知らせと軽く振り返り雑談！",
-     "c": "mok",
-     "u": "https://www.youtube.com/watch?v=Eegarq4O-D0"
-    }
-   ]
-  },
-  {
-   "guess": "年越し実写配信",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【年越し実写配信】結城りのと一緒にイク年クル年♡ 2026→2027",
-     "c": "Yato Ch.夜兎ゆきり",
-     "u": "https://www.youtube.com/watch?v=PDht7jx5a88"
-    }
-   ]
-  },
-  {
-   "guess": "黄泉に落ちても麻雀",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【黄泉に落ちても麻雀】年越しは美少女たちとイカサマ麻雀！まったり雑談歓迎【初見プレイ】",
-     "c": "平成ヒッピーGAMEチャンネル",
-     "u": "https://www.youtube.com/watch?v=PpN67ZU-SJo"
-    }
-   ]
-  },
-  {
-   "guess": "ポケモン緑",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ポケモン緑】完全初見 #14 ポケモン30周年記念！四天王を倒すけどレベル42しかないってマ！？薬買えばなんとかなるやろ🎃【紅衣あずさ/VTuber】",
-     "c": "紅衣あずさ",
-     "u": "https://www.youtube.com/watch?v=w4TjNrweLrE"
     }
    ]
   },
@@ -2514,78 +1495,6 @@
    ]
   },
   {
-   "guess": "765日連続配信中",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【765日連続配信中】明けましておめでとう御座いますウル4やります！【参加型】",
-     "c": "ゴブタ・ダンディーのゲームチャンネル",
-     "u": "https://www.youtube.com/watch?v=kAbGCHnifRM"
-    }
-   ]
-  },
-  {
-   "guess": "年越しカウントダウン 2026 2027",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【年越しカウントダウン 2026→2027】下ネタ＆煩悩トーク108連発！除夜の鐘、足りる？【奈良音花】#ならおとライブ",
-     "c": "奈良音花の抜くナラ賢者タイム",
-     "u": "https://www.youtube.com/watch?v=ELjPoR2I_ZM"
-    }
-   ]
-  },
-  {
-   "guess": "mho60fps",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【MHO60FPS】S1！ストーリー最速ではないが攻略配信！HR57乱獲配信！雑ok初見rom大歓迎",
-     "c": "湯影菊茶☯🎮",
-     "u": "https://www.youtube.com/watch?v=V4afJsYEw_0"
-    }
-   ]
-  },
-  {
-   "guess": "最初で最後!?年越し配信  振り返り配信しながら",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【🎍✨最初で最後！？年越し配信✨🎍振り返り配信しながら🐏】カウントダウンってどの時計が正しいの？？",
-     "c": "naRATE【ならて】",
-     "u": "https://www.youtube.com/watch?v=oE9k2-jVP1U"
-    }
-   ]
-  },
-  {
-   "guess": "nbaダンクシティ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【NBAダンクシティ】ランク上げ配信/ヤメ〜こまる 【ダンクシティ】",
-     "c": "ヤメ〜こまる",
-     "u": "https://www.youtube.com/watch?v=lu7HWd24F_M"
-    }
-   ]
-  },
-  {
-   "guess": "ピエロのビグテトライブ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ピエロのビグテトライブ】ゆくミノくるミノ【テトリス】20261231",
-     "c": "ピエロライブ -Pierrot Live-",
-     "u": "https://www.youtube.com/watch?v=tDt0jNfRIHw"
-    }
-   ]
-  },
-  {
    "guess": "東方知った人は、東方projectを知ったきっかけは?",
    "channels": 1,
    "n": 1,
@@ -2598,62 +1507,14 @@
    ]
   },
   {
-   "guess": "あけましておめでとうございます2027年もよろしくお願いします",
+   "guess": "2027お正月",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【あけましておめでとうございます2027年もよろしくお願いします】スーパードンキーコング",
-     "c": "長門キョン",
-     "u": "https://www.youtube.com/watch?v=mM8uHGhOMAY"
-    }
-   ]
-  },
-  {
-   "guess": "年越しライブ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【年越しライブ】新年からアバター変えようかと思ってる話",
-     "c": "Vtuberナマズさんch",
-     "u": "https://www.youtube.com/watch?v=RvcQcCOjiJk"
-    }
-   ]
-  },
-  {
-   "guess": "大晦日の雑談",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【大晦日の雑談】仕事納め？何それ美味しいの？年末ジャンボの結果も見るぞ！！【#新人VTuber #二兎野りん】",
-     "c": "二兎野 りん╱Nitono Rin",
-     "u": "https://www.youtube.com/watch?v=kJ3S7W7BVrI"
-    }
-   ]
-  },
-  {
-   "guess": "youtubeガチャ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【YouTubeガチャ】今年最後にいろんな出会いがありますように☆彡【個人勢VTuber】",
-     "c": "白花みんと",
-     "u": "https://www.youtube.com/watch?v=R8W988dvrn8"
-    }
-   ]
-  },
-  {
-   "guess": "あけおめ王国",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【あけおめ王国】王国民と共に今年①年の豊富な抱負とミオの占い結果と目標とか【白上フブキ/ホロライブ】",
-     "c": "フブキCh。白上フブキ",
-     "u": "https://www.youtube.com/watch?v=NxV41OnnxPI"
+     "t": "【2027お正月】兎田家から新年のご挨拶！ぺこ！【ホロライブ/兎田ぺこら/ぺこらマミー】",
+     "c": "Pekora Ch. 兎田ぺこら",
+     "u": "https://www.youtube.com/watch?v=Ea2ukpVWvXY"
     }
    ]
   },
@@ -2670,30 +1531,6 @@
    ]
   },
   {
-   "guess": "宝くじ開封",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【 宝くじ開封 】2027年新春運試し‼️✨宝くじチャレンジするぞおおおおおおおおおお【 椎名唯華/にじさんじ】",
-     "c": "椎名唯華 / Shiina Yuika",
-     "u": "https://www.youtube.com/watch?v=VNeQD6Rdn68"
-    }
-   ]
-  },
-  {
-   "guess": "くっちゃべり",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "#14【くっちゃべり】2026年12月30日【雑談】",
-     "c": "SANNINSHOW",
-     "u": "https://www.youtube.com/watch?v=kvo96y9O2Bc"
-    }
-   ]
-  },
-  {
    "guess": "happy new year 2027",
    "channels": 1,
    "n": 1,
@@ -2702,6 +1539,18 @@
      "t": "【Happy New Year 2027】First Stream of 2027~ 新年あけましておめでとうございます！【hololive holoro | Anya】",
      "c": "Anya Melfissa Ch. hololive",
      "u": "https://www.youtube.com/watch?v=LzU0AHdf7vU"
+    }
+   ]
+  },
+  {
+   "guess": "帰ってきた 魔界村",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【帰ってきた 魔界村】二枠目！帰ってきたよ！年越し魔界村ッ！！！【鈴原るる/にじさんじ】",
+     "c": "鈴原るる【にじさんじ所属】",
+     "u": "https://www.youtube.com/watch?v=7bbOf2_ye7c"
     }
    ]
   },
@@ -2778,26 +1627,14 @@
    ]
   },
   {
-   "guess": "歴代モンハン",
+   "guess": "2027元日",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【歴代モンハン】青春を捧げた神ゲーから二度と戦いたくないクソモンスまで、独断と偏見で本気採点【総集編】",
-     "c": "なべぞーチャンネル",
-     "u": "https://www.youtube.com/watch?v=Vx-nOO-98A4"
-    }
-   ]
-  },
-  {
-   "guess": "海外の反応",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【海外の反応】初めて日本のおせちを食べた外国人に衝撃が走る【Euriece/ユリース】",
-     "c": "Euriece（ユリース）",
-     "u": "https://www.youtube.com/watch?v=UKGcIhaKv_Q"
+     "t": "【2027元日】正月に行くゲーセンが一番気持ちいい【枠取り直し】",
+     "c": "長田ザク",
+     "u": "https://www.youtube.com/watch?v=SjsjTBDD-Ns"
     }
    ]
   },
@@ -2862,30 +1699,6 @@
    ]
   },
   {
-   "guess": "弾き語り歌枠",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【弾き語り歌枠】あけおめ！まったり弾き語りで歌い初め♪【#ひなみ通信】#由比河ひなみ　#ACHRORA",
-     "c": "ACHRORA - mekPark",
-     "u": "https://www.youtube.com/watch?v=bpWWpUb3PtM"
-    }
-   ]
-  },
-  {
-   "guess": "シャニマス",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【シャニマス】あけおめ！とりあえず160円で限定セレチケ＆4000石貰えるヤバいパス来てるぞｗｗｗ【アプデ確認】",
-     "c": "愛幸Pプロデュースch. / aisachiP",
-     "u": "https://www.youtube.com/watch?v=yb09ex8Sqp0"
-    }
-   ]
-  },
-  {
    "guess": "年金新春特別版",
    "channels": 1,
    "n": 1,
@@ -2918,30 +1731,6 @@
      "t": "【大人気】０から巨大ピラミッドを作る、エジプト労働追体験ゲーム - How They Built the Pyramids -【 #若魔藤あんず / #にゃんたじあ！ 】",
      "c": "若魔藤あんず",
      "u": "https://www.youtube.com/watch?v=jZgzBRsAkAE"
-    }
-   ]
-  },
-  {
-   "guess": "ありがとう",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "〖 ありがとう 〗2026年最後の配信はここ！一緒に振り返ろう～！！〖 #夜綴むにゃ / #るくてん 〗",
-     "c": "夜綴むにゃ / Yotsuduri Munya",
-     "u": "https://www.youtube.com/watch?v=a3ktAow5PHc"
-    }
-   ]
-  },
-  {
-   "guess": "ドラクエ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ドラクエ】2026年のドラクエ配信でやらかしたガバプレイ集【DQRTA】",
-     "c": "NullGame【ドラクエRTA】",
-     "u": "https://www.youtube.com/watch?v=mQUwFS47EjE"
     }
    ]
   },
@@ -2994,30 +1783,6 @@
    ]
   },
   {
-   "guess": "おすすめスマホゲーム",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【おすすめスマホゲーム】なぜ消えなかった？ピンチから復活したアプリゲームTOP20【2027年 人気 ソシャゲ】",
-     "c": "【スマホゲーム】アプリゲーム情報局シーサー",
-     "u": "https://www.youtube.com/watch?v=b9zRfoz_WKE"
-    }
-   ]
-  },
-  {
-   "guess": "zoom人狼",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ZOOM人狼】年越し人狼で神に届かぬ新年の挨拶!!【#ション作為村/神人狼】",
-     "c": "HYBRID SENSE",
-     "u": "https://www.youtube.com/watch?v=3EoIMN2rHeo"
-    }
-   ]
-  },
-  {
    "guess": "明けまして",
    "channels": 1,
    "n": 1,
@@ -3054,30 +1819,6 @@
    ]
   },
   {
-   "guess": "転がりチーズ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "🔴【転がりチーズ】チーズになって逃げろ‼️@15 #転がりチーズ",
-     "c": "つばさチャンネル【雑談系ゲーム配信者】",
-     "u": "https://www.youtube.com/watch?v=gTvm3T6rbHY"
-    }
-   ]
-  },
-  {
-   "guess": "新年のごあいさつ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【新年のごあいさつ】あけおめことよろ！2027年の「ほーだん×ゲーマーズ」でやりたいことをお話しします！【ほーだん×Gamers】",
-     "c": "ほーだん×ゲーマーズ / ほぼ毎日更新ゲーム総合情報ch",
-     "u": "https://www.youtube.com/watch?v=ggOuA_78LIk"
-    }
-   ]
-  },
-  {
    "guess": "英傑大戦:全国対戦",
    "channels": 1,
    "n": 1,
@@ -3086,18 +1827,6 @@
      "t": "【英傑大戦:全国対戦】新年あけましておめでとうございます、羊。(27/1/1)【きつね配信1470】",
      "c": "羽衣狐あっと京おんぷ",
      "u": "https://www.youtube.com/watch?v=NP-55rrG8dE"
-    }
-   ]
-  },
-  {
-   "guess": "ロマンシング サガ ミンストレルソング #3",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ロマンシング サガ ミンストレルソング #3】新春、閃き初めゅ…【ミンサガリマスター/ 完全初見/ Vtuber】",
-     "c": "野々熊びこり / nonokuma bicori",
-     "u": "https://www.youtube.com/watch?v=CgHVToDe74o"
     }
    ]
   },
@@ -3122,6 +1851,18 @@
      "t": "【 正月配信 】2027年あけましておめでとうございます！新年最初のまったり雑談枠🎍【 たらばかに子 】",
      "c": "たらばかに子",
      "u": "https://www.youtube.com/watch?v=exq9hBUjLLE"
+    }
+   ]
+  },
+  {
+   "guess": "病脳探偵",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【病脳探偵】わかったお【part11】",
+     "c": "くどう丸",
+     "u": "https://www.youtube.com/watch?v=lzJwPf3fQaE"
     }
    ]
   },
@@ -3162,18 +1903,6 @@
    ]
   },
   {
-   "guess": "新春特番",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【新春特番】PC-9801版「ウィザードリィ～狂王の試練場～」打倒ワードナに挑戦！#1【実機プレイ】",
-     "c": "タイチョーのわんぱくひろば",
-     "u": "https://www.youtube.com/watch?v=Vzh5RPy2AMk"
-    }
-   ]
-  },
-  {
    "guess": "おみくじも引けるヨ!!",
    "channels": 1,
    "n": 1,
@@ -3182,18 +1911,6 @@
      "t": "【おみくじも引けるﾖ!!💞】新年あけましておめでとう!!🎍🌸今年の目標話したり書き初めしたりする!!🎊【#白藍凛音 / #新人vtuber  】",
      "c": "白藍凛音 / Shiraai Rinne",
      "u": "https://www.youtube.com/watch?v=LD2IhEdHe0E"
-    }
-   ]
-  },
-  {
-   "guess": "高校物理",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【高校物理】電気の重要公式を22分で総復習！電場・電位からコンデンサ、オームの法則、キルヒホッフの法則まで【共通テスト・大学受験】",
-     "c": "またねこさんの時短で物理",
-     "u": "https://www.youtube.com/watch?v=Ai91GnSIlqU"
     }
    ]
   },
@@ -3222,18 +1939,6 @@
    ]
   },
   {
-   "guess": "小学2年生",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【小学2年生】どうぶつしょうぎ#詰将棋",
-     "c": "えすけいチャンネル",
-     "u": "https://www.youtube.com/watch?v=vIdghzyKpoA"
-    }
-   ]
-  },
-  {
    "guess": "閃乱カグラ",
    "channels": 1,
    "n": 1,
@@ -3242,18 +1947,6 @@
      "t": "【閃乱カグラ】目指せ1000位以内！！新イベント『襲来バトル』無課金で攻略していきます！！！",
      "c": "Uepon555",
      "u": "https://www.youtube.com/watch?v=liNK3M0vaUQ"
-    }
-   ]
-  },
-  {
-   "guess": "ファン限定動画",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ファン限定動画】2027年の新年のごあいさつ　#実写",
-     "c": "ゆ〜たそ",
-     "u": "https://www.youtube.com/watch?v=Vt6m00RX_yo"
     }
    ]
   },
@@ -3270,30 +1963,6 @@
    ]
   },
   {
-   "guess": "ニードルフェルト総集編#2",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ニードルフェルト総集編#2】猫ちゃん完成まで🐔",
-     "c": "コカド・リムch",
-     "u": "https://www.youtube.com/watch?v=ZFduHGd1AFo"
-    }
-   ]
-  },
-  {
-   "guess": "ライブ配信",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ライブ配信】 謹賀新年2027　てじりの新春雑談配信【Vtuberてじり】",
-     "c": "てじりちゃんねる",
-     "u": "https://www.youtube.com/watch?v=nacrE11YzvE"
-    }
-   ]
-  },
-  {
    "guess": "迎春",
    "channels": 1,
    "n": 1,
@@ -3302,42 +1971,6 @@
      "t": "【迎春】2027年おめでとう！モンハン初狩りします！誰でも参加OK【参加型/switch２勢大歓迎】",
      "c": "みすずのゲーム部屋(misuzu_room)",
      "u": "https://www.youtube.com/watch?v=kfMFiS8-j6g"
-    }
-   ]
-  },
-  {
-   "guess": "3dモデルお披露目",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【 3Dモデルお披露目 】気合いとかでなんとかなれ～！【 なつめやみや / VTuber 】",
-     "c": "なつめやみや / Natsume Yamiya",
-     "u": "https://www.youtube.com/watch?v=OWCVEIUev2Y"
-    }
-   ]
-  },
-  {
-   "guess": "2027年の新作",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【2027年の新作】うｐ主が絶対買うゲーム7本　傭兵団・剣闘士・冷戦スパイ【ゆっくり実況】",
-     "c": "トマトジュースのゲーム実況ちゃんねる",
-     "u": "https://www.youtube.com/watch?v=q6FNHdgbWcA"
-    }
-   ]
-  },
-  {
-   "guess": "いっき団結",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【いっき団結】あけおめいっき団結！参加型！",
-     "c": "犯人",
-     "u": "https://www.youtube.com/watch?v=uLkkpiGi8cQ"
     }
    ]
   },
@@ -3354,18 +1987,6 @@
    ]
   },
   {
-   "guess": "ドラゴンボールザブレイカーズ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ドラゴンボールザブレイカーズ】2027年あけおめ！今年もよろしく！初心者の完全初見プレイ",
-     "c": "陰キャのかなたです。",
-     "u": "https://www.youtube.com/watch?v=ODwq0vVT5ZI"
-    }
-   ]
-  },
-  {
    "guess": "drops",
    "channels": 1,
    "n": 1,
@@ -3378,62 +1999,26 @@
    ]
   },
   {
-   "guess": "morning with neu",
+   "guess": "出雲神社配信",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【MORNING WITH NeU】お正月、何して過ごす？【朝活雑談／縦型配信／宵暁ねう】",
-     "c": "NeU Ch. 宵暁ねう",
-     "u": "https://www.youtube.com/watch?v=zBVWneaSun4"
+     "t": "【出雲神社配信】新年初配信🦊💖＜おみくじひけるよ！！＞",
+     "c": "出雲モニカ / MoNIcA Official",
+     "u": "https://www.youtube.com/watch?v=hehdAAAFGOU"
     }
    ]
   },
   {
-   "guess": "ピアノ弾き語り練習",
+   "guess": "作業雑談",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【ピアノ弾き語り練習 】2027年弾き初め！お正月くらい優雅にピアノ弾きたい🎹 100日以内にピアノライブするみおら #27【#桜璃みおら / #新人VTuber】",
-     "c": "桜璃みおら Miora Ch.",
-     "u": "https://www.youtube.com/watch?v=--Mwi68nh-0"
-    }
-   ]
-  },
-  {
-   "guess": "2027年 新年のご挨拶",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【2027年 新年のご挨拶】今年もゲームとクソゲーを愛して生きていきます！🎮",
-     "c": "ほたるん【Vtuber】くそげーを愛する会 Ch.",
-     "u": "https://www.youtube.com/watch?v=F_kzP_Zc0cQ"
-    }
-   ]
-  },
-  {
-   "guess": "フュージョンワールド",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【フュージョンワールド】気の力で全破壊リーサルを可能にする『地球爆発!!!強襲リーサルデッキ』でGOD帯だろうと爆発させてしまう件「対戦動画」",
-     "c": "あらけん【雑談ゲーム実況】",
-     "u": "https://www.youtube.com/watch?v=QJaasb9ecUI"
-    }
-   ]
-  },
-  {
-   "guess": "激ムズ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【激ムズ】国旗みたいでかわいい【tricoro】#4",
-     "c": "えすどっとゲーム日記",
-     "u": "https://www.youtube.com/watch?v=p0McOvTmRCs"
+     "t": "【作業雑談】新年初配信！2027年の描き初めを、しよう【個人勢Vtuber】",
+     "c": "cpd🪼クリエイティブ生命体しーぴーでぃー",
+     "u": "https://www.youtube.com/watch?v=JsP89ZsxeUs"
     }
    ]
   },
@@ -3446,18 +2031,6 @@
      "t": "【PS版 テーマパーク】#2｜正月の遊園地経営",
      "c": "あくてん ゲームと心の癒し空間",
      "u": "https://www.youtube.com/watch?v=senMFF9z9x4"
-    }
-   ]
-  },
-  {
-   "guess": "ファンパレ",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "#17 【ファンパレ】あけおめ！2027年もファンパレよろしく！【呪術廻戦】",
-     "c": "たろぴよの遊び ゲームちゃんねる",
-     "u": "https://www.youtube.com/watch?v=m7PKApemUos"
     }
    ]
   },
@@ -3486,26 +2059,14 @@
    ]
   },
   {
-   "guess": "ps1",
+   "guess": "sfc シムシティー",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【PS1】新年恒例ホラゲー企画！美少女Vtuber♂が初代バイオハザードを全力で楽しむ！その1【やまけ～】",
-     "c": "やまけ〜ch",
-     "u": "https://www.youtube.com/watch?v=narf05XzI6k"
-    }
-   ]
-  },
-  {
-   "guess": "あっぷる談話室",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【あっぷる談話室】あけましておめでとうございます。今年の抱負は？🍎【あっぷるすたーず / 八調カイ 沙月リク 鈴悟クウ】",
-     "c": "あっぷるすたーず",
-     "u": "https://www.youtube.com/watch?v=4R9IUMUHASA"
+     "t": "【SFC シムシティー】人口60万人RTA",
+     "c": "コケこっこ RTAch.",
+     "u": "https://www.youtube.com/watch?v=L1wbIbNxqCM"
     }
    ]
   },
@@ -3534,6 +2095,18 @@
    ]
   },
   {
+   "guess": "正月",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【正月】ちいかわジグソーパズル 20270101",
+     "c": "ピエロライブ -Pierrot Live-",
+     "u": "https://www.youtube.com/watch?v=33W_zNXgAWE"
+    }
+   ]
+  },
+  {
    "guess": "rexark",
    "channels": 1,
    "n": 1,
@@ -3542,30 +2115,6 @@
      "t": "【rexARK】パイラクサスのマイルストーン集め！すっごく強い子になっちゃお？　7日目",
      "c": "兎束イサラ",
      "u": "https://www.youtube.com/watch?v=_A-7_c-tq8s"
-    }
-   ]
-  },
-  {
-   "guess": "遊戯王",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【遊戯王】当たり確率35％!? 遊神オリパを15,000円分開封した結果…【レリーフオリパ】",
-     "c": "iroha ch. 紅葉 椛",
-     "u": "https://www.youtube.com/watch?v=D27loVnjjWo"
-    }
-   ]
-  },
-  {
-   "guess": "イッキ見",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【イッキ見】六華ミル2026年の全雑談配信【総集編】#作業用 #聞き流し",
-     "c": "六華ミル.RocaMiru",
-     "u": "https://www.youtube.com/watch?v=eanR-zapKmg"
     }
    ]
   },
@@ -3614,18 +2163,6 @@
      "t": "【将棋ウォーズ】新春友対募集！！負けないぞ～！！#将棋ウォーズ ＃将棋",
      "c": "詰ませちゃんっ!!",
      "u": "https://www.youtube.com/watch?v=wMebW-jp1eU"
-    }
-   ]
-  },
-  {
-   "guess": "必殺シュートが炸裂する名作サッカーゲーム",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【必殺シュートが炸裂する名作サッカーゲーム】キャプテン翼Ⅱ スーパーストライカー 完全版｜全70回イッキ見｜サイクロンが唸る、熱き戦い！｜FC レトロゲームプレイ動画",
-     "c": "あばちゃんねる",
-     "u": "https://www.youtube.com/watch?v=3-QaavEkCis"
     }
    ]
   },
@@ -3990,6 +2527,18 @@
    ]
   },
   {
+   "guess": "プリコネ",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【プリコネ】4部2章EX装備が強すぎやばい！いくつ集めるべき？【プリンセスコネクト！】",
+     "c": "ヴァッシュTV",
+     "u": "https://www.youtube.com/watch?v=sB3z3LgqhZM"
+    }
+   ]
+  },
+  {
    "guess": "killer inn",
    "channels": 1,
    "n": 1,
@@ -4130,18 +2679,6 @@
      "t": "【That's a lot of Zombies】仲間を救うべく空から数万体のゾンビに空爆するタワーディフェンスゲーム【Steam】",
      "c": "Hultutigamer",
      "u": "https://www.youtube.com/watch?v=JASMuzr6XKs"
-    }
-   ]
-  },
-  {
-   "guess": "ファンパレ3周年",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ファンパレ3周年】明けましておめでとうございます！リセマラで今年の運試し！最強アカウントを作ろう！豪華ガチャで神引き狙いのリセマラ配信！【呪術廻戦 ファントムパレード】",
-     "c": "いのch",
-     "u": "https://www.youtube.com/watch?v=jANPxh97Hi4"
     }
    ]
   },
@@ -4410,6 +2947,18 @@
    ]
   },
   {
+   "guess": "賀正",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【 賀正】明けましておめでとう～ 今年もよろしくお願いします雑談【 隅川かど vtuber 】",
+     "c": "隅川かど",
+     "u": "https://www.youtube.com/watch?v=QzG8yihuIVQ"
+    }
+   ]
+  },
+  {
    "guess": "3万円",
    "channels": 1,
    "n": 1,
@@ -4442,6 +2991,18 @@
      "t": "【🔴2027年元旦】久しぶり配信❣あけましておめでとうございます✨🎍",
      "c": "みみぴ",
      "u": "https://www.youtube.com/watch?v=csDfp9mHYxI"
+    }
+   ]
+  },
+  {
+   "guess": "ポケカ",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【ポケカ】高額20万オリパ！？！絶対に欲しい激レアカードかんこうきゃく！【JOYPOP】",
+     "c": "LiveJackGames /ライブジャックゲームズ",
+     "u": "https://www.youtube.com/watch?v=IqH1M1Lua40"
     }
    ]
   },
@@ -4626,6 +3187,18 @@
    ]
   },
   {
+   "guess": "キングダム頂天",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【キングダム頂天】S2同盟戦 vs どごら様（予選本戦：大阪髭ンジャーズ様）2027年1/1配信",
+     "c": "キングダム頂天【月猫Tube】",
+     "u": "https://www.youtube.com/watch?v=Kyy2NJX3Hrg"
+    }
+   ]
+  },
+  {
    "guess": "fc版 dq1",
    "channels": 1,
    "n": 1,
@@ -4730,6 +3303,18 @@
      "t": "【47都道府県耐久】爆散あり！？リスナーさんの出身地制覇するまで終われません！【視聴者参加型/#vtuber /#アニメ 】",
      "c": "如月ノイズ / noise",
      "u": "https://www.youtube.com/watch?v=IEKZyWfLWj0"
+    }
+   ]
+  },
+  {
+   "guess": "ゲオ初売り2027",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【ゲオ初売り2027】まだ間に合う!! セール対象の本命商品を一点狙い!!",
+     "c": "Kazuちゃんねる(仮)",
+     "u": "https://www.youtube.com/watch?v=k8GvLQ7rCAg"
     }
    ]
   },
@@ -4926,6 +3511,18 @@
    ]
   },
   {
+   "guess": "新年配信",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【新年配信】あけおめことよろ！お話しながら新春配信",
+     "c": "紙家レイス",
+     "u": "https://www.youtube.com/watch?v=teNcjm-kMfg"
+    }
+   ]
+  },
+  {
    "guess": "ゲオセール",
    "channels": 1,
    "n": 1,
@@ -5118,18 +3715,6 @@
    ]
   },
   {
-   "guess": "ゼルダの伝説 トワイライトプリンセス クリア耐久",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ゼルダの伝説 トワイライトプリンセス クリア耐久】唯一現行ハードでできない伝説のゼルダ #1  #勘弁才蔵 #ゼルダ  #twilightprincess",
-     "c": "Saizo Ch.勘弁才蔵",
-     "u": "https://www.youtube.com/watch?v=roDHhWW7t4Y"
-    }
-   ]
-  },
-  {
    "guess": "歴代ff",
    "channels": 1,
    "n": 1,
@@ -5250,14 +3835,14 @@
    ]
   },
   {
-   "guess": "祝 1周年・誕生日だよ",
+   "guess": "未年",
    "channels": 1,
    "n": 1,
    "examples": [
     {
-     "t": "【祝 1周年・誕生日だよ】あけましておめでとう世界🌄 えっちな天使の新年雑談💕 #ハニマイエル",
-     "c": "ハニ・マイエル",
-     "u": "https://www.youtube.com/watch?v=zYMKJNPjLsM"
+     "t": "#2【未年】2026年ストーリー制覇まで眠れないElin配信【Elin】",
+     "c": "叫べ幸運『片桐』",
+     "u": "https://www.youtube.com/watch?v=lndJxKCypTA"
     }
    ]
   },
@@ -5306,6 +3891,18 @@
      "t": "【7周年】活動7周年記念配信！記念イラストお披露目＆新春まったり雑談🎍🎉【あけおめ / 元旦 / VTuber】",
      "c": "ラギ☆ラギちゃんねる",
      "u": "https://www.youtube.com/watch?v=WMXFu_NYN98"
+    }
+   ]
+  },
+  {
+   "guess": "なんかやる",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【なんかやる】2026年もお疲れさまでした【マルケ marukeCh.】",
+     "c": "マルケ marukeCh.",
+     "u": "https://www.youtube.com/watch?v=IyfiwCA4Qfo"
     }
    ]
   },
@@ -5394,6 +3991,18 @@
    ]
   },
   {
+   "guess": "環境音/おやすみラジオ",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【環境音/おやすみラジオ】癒しボイスと？あけましておめでとう‼ 『すいみんらじお』【睡眠用/瞑想用/ 作業用/ 勉強用BGM/海の音/すいの箱庭】",
+     "c": "すいの箱庭",
+     "u": "https://www.youtube.com/watch?v=UaTcFnkvAgQ"
+    }
+   ]
+  },
+  {
    "guess": "新春特別企画",
    "channels": 1,
    "n": 1,
@@ -5478,6 +4087,18 @@
    ]
   },
   {
+   "guess": "ディスクシステム",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【ディスクシステム】ハオ君の不思議な旅 敵接触0・死亡0 エンディングまで1時間5分 / HAO’S MYSTERY ADVENTURE｜No.266",
+     "c": "全ゲーム発売日順クリア(ふところ)",
+     "u": "https://www.youtube.com/watch?v=X-E-DKcPVUY"
+    }
+   ]
+  },
+  {
    "guess": "雀魂配信",
    "channels": 1,
    "n": 1,
@@ -5486,6 +4107,30 @@
      "t": "【雀魂配信】ヒトカゲの色違い厳選しながら麻雀打つぞい！　※リスナー参加型【VTuber】",
      "c": "ホッシーの宇宙船",
      "u": "https://www.youtube.com/watch?v=RASnnyLnpl4"
+    }
+   ]
+  },
+  {
+   "guess": "初見プレイ",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【初見プレイ】バイオハザード リベレーション｜初見/常連さん大歓迎｜くさおじ",
+     "c": "くさおじ はいしん【スマブラ&バイオ】",
+     "u": "https://www.youtube.com/watch?v=fj-fSsBbmoo"
+    }
+   ]
+  },
+  {
+   "guess": "マビノギ",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【マビノギ】今年一年よろしくおねがいします。【 雑談/ 配信 】",
+     "c": "雪白イルマリ.chマビノギVTuber ",
+     "u": "https://www.youtube.com/watch?v=89cOiwlGqFM"
     }
    ]
   },
@@ -5522,6 +4167,18 @@
      "t": "【今年もMTG福袋開封する2027】vtuberのココエと申しますいつもお世話になっております。これから楽しんで配信をしていきますのでどうかよろしくお願いし",
      "c": "ココエほーるでぃんぐす",
      "u": "https://www.youtube.com/watch?v=SGV7oWmQ_uk"
+    }
+   ]
+  },
+  {
+   "guess": "縦型配信",
+   "channels": 1,
+   "n": 1,
+   "examples": [
+    {
+     "t": "【縦型配信】年明けはもちろんランクマ",
+     "c": "ピーポーくん",
+     "u": "https://www.youtube.com/watch?v=SM6RSKCK_m0"
     }
    ]
   },
@@ -5735,7 +4392,6 @@
      "くものち ふれすch.☁️🫧",
      "ごまっぷ_GameCh",
      "しゅいはゲーム実況者です。",
-     "てぃーけぇー",
      "エラch",
      "パパゆうとあかねこチャンネル",
      "ミスターチン@実況",
@@ -5743,24 +4399,34 @@
      "儚視まちこVTuber Hakanashi Matiko",
      "千-sen-",
      "只乃ハム Hamu Ch.",
-     "如月ノイズ / noise",
      "狗狼 -krow ch-",
-     "神山小夜",
      "神楽裂タニオ★Vtuber強運王2027エントリー番号1番目の昭和産ドパガキVtuber",
      "義理ブラザーズ",
-     "花ノ葉  りぃꕤ L878",
      "豚咲あおい_TomisakiAoi",
      "運天りらん",
      "里城はな"
     ]
    },
    {
+    "tag": "#初見さん大歓迎",
+    "channels": [
+     "mumu Ch.梅桃むむ",
+     "yuuGAMEch",
+     "むぎねこまた🐈️🐾新人Vtuber",
+     "もめﾀﾝ🏖️🥞",
+     "コトブキ部長",
+     "パパゆうとあかねこチャンネル",
+     "儚視まちこVTuber Hakanashi Matiko",
+     "天星電影双成躯之遊稀🍶Uki.channel",
+     "新垣アリィ_AllyChannel_個人勢V",
+     "星影 ゆん -Yun Hoshikage-",
+     "桔梗姫乃 / Himeno Ch.",
+     "神楽裂タニオ★Vtuber強運王2027エントリー番号1番目の昭和産ドパガキVtuber"
+    ]
+   },
+   {
     "tag": "#雑談配信",
     "channels": [
-     "ICHIYOH-津軽弁ゲーム実況者-",
-     "dokuren games総合指令本部",
-     "ぐんそー 悪魔絵師Vtuber",
-     "べるこCh. / Beruko Ch.",
      "まほろ",
      "ミラー君@オスガキ活動者",
      "ヴァニラエレット【Vanillaehlet.ch】",
@@ -5775,26 +4441,6 @@
     ]
    },
    {
-    "tag": "#初見さん大歓迎",
-    "channels": [
-     "mumu Ch.梅桃むむ",
-     "yuuGAMEch",
-     "ぽんぽこ母さん🦆🍁",
-     "むぎねこまた🐈️🐾新人Vtuber",
-     "もめﾀﾝ🏖️🥞",
-     "コトブキ部長",
-     "パパゆうとあかねこチャンネル",
-     "儚視まちこVTuber Hakanashi Matiko",
-     "天使らら / Lara Ch.",
-     "天星電影双成躯之遊稀🍶Uki.channel",
-     "新垣アリィ_AllyChannel_個人勢V",
-     "星影 ゆん -Yun Hoshikage-",
-     "桔梗姫乃 / Himeno Ch.",
-     "神楽裂タニオ★Vtuber強運王2027エントリー番号1番目の昭和産ドパガキVtuber",
-     "青空あのこ"
-    ]
-   },
-   {
     "tag": "#縦型配信",
     "channels": [
      "KenKazu【スマブラ】",
@@ -5806,23 +4452,21 @@
      "アスタリスク@Asutarisuku",
      "サミックGames",
      "天咲Twins / Amasaki Ch.",
-     "天峰トキｰAmane Tokiｰ【ダジャレ系VTuber】",
-     "彩月まさきVT"
+     "天峰トキｰAmane Tokiｰ【ダジャレ系VTuber】"
     ]
    },
    {
-    "tag": "#ホロじゃん",
+    "tag": "#福実況者決定戦2027",
     "channels": [
-     "Pony Ch. 尾花ポニー",
-     "ぱいん副長 【草狩系VTuber】",
-     "ゆんちゅる@宝石彫留職人・VPL5期生麻雀新人VTuber",
-     "三温しゅがー【Sanon Sugar 】「灰」vtuber🐉⛩️",
-     "桃天_きまぐれチャンネル",
-     "猫神めたもの麻雀",
-     "甘空ライム@器用貧乏Vtuber",
-     "細谷拓真RMU",
-     "虚無ねこ",
-     "麻生ふみ"
+     "くどう丸",
+     "さかな",
+     "はたさこ / hatasako_flag",
+     "まお",
+     "めーや",
+     "フルコンチャンネル",
+     "プテラたかはし",
+     "桃＋（とーたす）'s チェンネル",
+     "猫月みお - Mio Ch. "
     ]
    },
    {
@@ -5832,7 +4476,6 @@
      "ゆさろうちゃんねる",
      "ゆっくりレトロゲーム博物館",
      "ゲーム配信チャンネル『Cocktail Game Bar XYZ』",
-     "モモツナ",
      "ラウル@ゲームやり込みチャンネル",
      "未定さん",
      "桃茂フェリス MomomoFelis",
@@ -5844,7 +4487,6 @@
     "channels": [
      "yuuGAMEch",
      "いっこうに『かまやん!!』",
-     "なっしー",
      "ひちょすけゲームチャンネル",
      "ももぴの-Momopino-",
      "フリーランスなおきち 広島弁ゲーム実況",
@@ -5854,17 +4496,16 @@
     ]
    },
    {
-    "tag": "#apex",
+    "tag": "#ホロじゃん",
     "channels": [
-     "かっきい7",
-     "たたみはたべものch",
-     "りくおのへや【Chin Game Player】",
-     "バナナ推しのハル_ch",
-     "星影 ゆん -Yun Hoshikage-",
-     "月のうさぎ",
-     "秋月黒音 / Akizuki kurone",
-     "遊気 / Yuki",
-     "雪兎《YUKITO》jp"
+     "Pony Ch. 尾花ポニー",
+     "ぱいん副長 【草狩系VTuber】",
+     "ゆんちゅる@宝石彫留職人・VPL5期生麻雀新人VTuber",
+     "三温しゅがー【Sanon Sugar 】「灰」vtuber🐉⛩️",
+     "桃天_きまぐれチャンネル",
+     "猫神めたもの麻雀",
+     "虚無ねこ",
+     "麻生ふみ"
     ]
    }
   ],
@@ -5872,43 +4513,43 @@
   "wide": [
    {
     "game": "Minecraft",
-    "channels": 86,
-    "videos": 91
+    "channels": 70,
+    "videos": 72
    },
    {
     "game": "Apex Legends",
-    "channels": 60,
-    "videos": 64
+    "channels": 48,
+    "videos": 51
    },
    {
     "game": "ストリートファイター6",
-    "channels": 45,
-    "videos": 50
-   },
-   {
-    "game": "スプラトゥーン3",
-    "channels": 43,
+    "channels": 44,
     "videos": 48
    },
    {
-    "game": "雀魂",
-    "channels": 46,
-    "videos": 50
+    "game": "スプラトゥーン3",
+    "channels": 36,
+    "videos": 38
    },
    {
     "game": "Fortnite",
-    "channels": 41,
-    "videos": 44
+    "channels": 32,
+    "videos": 34
    },
    {
     "game": "大乱闘スマッシュブラザーズ SPECIAL",
-    "channels": 39,
-    "videos": 43
+    "channels": 30,
+    "videos": 33
    },
    {
     "game": "モンスターハンターアウトランダーズ",
-    "channels": 31,
-    "videos": 39
+    "channels": 27,
+    "videos": 31
+   },
+   {
+    "game": "雀魂",
+    "channels": 33,
+    "videos": 34
    }
   ]
  },
@@ -5922,13 +4563,6 @@
    "channels": 9
   },
   {
-   "tag": "福ぶいカスタム2027",
-   "game": "PUBG",
-   "evidence": 4,
-   "added": 2,
-   "channels": 6
-  },
-  {
    "tag": "スマブラsp",
    "game": "大乱闘スマッシュブラザーズ SPECIAL",
    "evidence": 9,
@@ -5937,71 +4571,6 @@
   }
  ],
  "misses": [
-  {
-   "word": "Saint Slayer",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "これは悪魔城？「Saint Slayer」に挑戦！",
-     "c": "Y氏M氏 Games",
-     "u": "https://www.youtube.com/watch?v=y4cQc9WJzfM"
-    }
-   ],
-   "kind": "near",
-   "suggest": [
-    "Saint Slayer: Spear of Sacrilege"
-   ]
-  },
-  {
-   "word": "celeste64",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【celeste64】神ゲーのスピンオフ！3Dになった伝説の雪山の頂点へ！！！【Vtuber／陽雛野】",
-     "c": "陽 雛野 / Hinata Hinano",
-     "u": "https://www.youtube.com/watch?v=5mnEGYXE0eQ"
-    }
-   ],
-   "kind": "near",
-   "suggest": [
-    "Celeste 64: Fragments of the Mountain"
-   ]
-  },
-  {
-   "word": "Forget",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "お正月特別企画ホラーゲーム第三弾【Forget】",
-     "c": "ちゃむ Ch. 天音ちゃむ",
-     "u": "https://www.youtube.com/watch?v=vM-lv2-zz0s"
-    }
-   ],
-   "kind": "near",
-   "suggest": [
-    "Forget Me Not: My Organic Garden"
-   ]
-  },
-  {
-   "word": "indiegame",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【Decillonario】Ganar dinero vendiendo basura／HanashiroMoca #PR #indiegame",
-     "c": "花白もか-Hanashiro Moca-",
-     "u": "https://www.youtube.com/watch?v=TBojM6GH4v4"
-    }
-   ],
-   "kind": "near",
-   "suggest": [
-    "Indie Game Battle",
-    "Indie Game Sim"
-   ]
-  },
   {
    "word": "DIABOLIK LOVERS",
    "channels": 1,
@@ -6019,272 +4588,10 @@
    ]
   },
   {
-   "word": "twilightprincess",
-   "channels": 1,
-   "n": 1,
-   "examples": [
-    {
-     "t": "【ゼルダの伝説 トワイライトプリンセス クリア耐久】唯一現行ハードでできない伝説のゼルダ #1  #勘弁才蔵 #ゼルダ  #twilightprincess",
-     "c": "Saizo Ch.勘弁才蔵",
-     "u": "https://www.youtube.com/watch?v=roDHhWW7t4Y"
-    }
-   ],
-   "kind": "near",
-   "suggest": [
-    "Twilight Princess 3D",
-    "Twilight Princess HD: Recompiled - Windows Edition"
-   ]
-  },
-  {
-   "word": "年越し配信",
-   "channels": 47,
-   "n": 64,
-   "examples": [
-    {
-     "t": "【年越し配信】年越しそばを食べながら2026年を振り返る🏇🐏 今年のサムネ振返/mond読み/実食/年越しカウントダウン【実写カメラ】　#vtuber  #おしたらいぶ",
-     "c": "おしたらあたるCh.　Oshitara ataru",
-     "u": "https://www.youtube.com/watch?v=ipvlFHrnRmU"
-    },
-    {
-     "t": "【年越し配信】僕と一緒に年を越そ～🦊💕",
-     "c": "出雲モニカ / MoNIcA Official",
-     "u": "https://www.youtube.com/watch?v=AJHviCqBP6U"
-    },
-    {
-     "t": "【年越し配信】いざ、2027年へｪ‼【八樹めいら】",
-     "c": "八樹めいら / Yatuki Meira",
-     "u": "https://www.youtube.com/watch?v=T9rfScJN67Q"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "謹賀新年",
-   "channels": 37,
-   "n": 40,
-   "examples": [
-    {
-     "t": "【  謹賀新年  】2027年初配信！久しぶりのゆるっと雑談💙 【 初見さん大歓迎 】",
-     "c": "紺月らぎ -Koduki ragi-",
-     "u": "https://www.youtube.com/watch?v=Sb9-L9RZueo"
-    },
-    {
-     "t": "【 謹賀新年 】HAPPY NEW YEAR！2027年は.....ひつじ年🐏✨【角巻わため/ホロライブ４期生】",
-     "c": "Watame Ch. 角巻わため",
-     "u": "https://www.youtube.com/watch?v=0fCqOlvlawI"
-    },
-    {
-     "t": "【 謹賀新年 】あけましておめでとうございます！今年も１年よろしくね✨【 白樺るるは / Vtuber 】",
-     "c": "白樺るるは",
-     "u": "https://www.youtube.com/watch?v=jiP0cGVzvcE"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "あけおめ",
-   "channels": 31,
-   "n": 33,
-   "examples": [
-    {
-     "t": "【 あけおめ 】新年最初のあけおめ配信！✨✨✨【 領国つかさ / すぺしゃりて 】",
-     "c": "領国つかさ / Tsukasa Ryogoku",
-     "u": "https://www.youtube.com/watch?v=vp2EwnPqk2Q"
-    },
-    {
-     "t": "【#朝活／#雑談】2027年☆配信始めは「あけおめ」聞かせて♪【初見さん歓迎】#108",
-     "c": "おおかみガブ",
-     "u": "https://www.youtube.com/watch?v=xHxk9KwckxY"
-    },
-    {
-     "t": "【 あけおめ！ 】デビュー年の振り返りリベンジ＆今年流行るもの大予想！！【 紗夜ツキナ / スイプロ 】",
-     "c": "Tsukina Ch. 紗夜ツキナ",
-     "u": "https://www.youtube.com/watch?v=b4q2FKCSUS4"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "大晦日",
-   "channels": 25,
-   "n": 27,
-   "examples": [
-    {
-     "t": "【耐久／大晦日】コメントで名前の文字50音を全部うめる配信！今年中にそろうのか！？【視聴者参加型／三日月慈雨】",
-     "c": "三日月慈雨のへっぽこ魔法研究所🌙☔️",
-     "u": "https://www.youtube.com/watch?v=yybzhC8ym78"
-    },
-    {
-     "t": "【大晦日】お正月の煮物、仕込みます！作業のお供にどうぞ【愛神アプロ】",
-     "c": "愛神アプロ-vtuber-",
-     "u": "https://www.youtube.com/watch?v=_X3JKGNJfgI"
-    },
-    {
-     "t": "【大晦日】❇︎2026⇨2027 歌って笑って年越しFouRTe❇︎",
-     "c": "FouRTe Project -フォルテプロジェクト-",
-     "u": "https://www.youtube.com/watch?v=dWqe68TKc_o"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "年越し雑談",
-   "channels": 25,
-   "n": 26,
-   "examples": [
-    {
-     "t": "【年越し雑談】2026年もいっぱいありがとう！一緒に2027年を迎えよう♡大晦日カウントダウン【VTuber／こてつ】",
-     "c": "こてつちゃんねる",
-     "u": "https://www.youtube.com/watch?v=g1TCQGlL10g"
-    },
-    {
-     "t": "【 #年越し #雑談 】初めての年越しそば！2026年→2027年カウントダウン配信✨【 #新人vtuber / #宵吸あけル 】",
-     "c": "宵吸あけル / Yokyu Akeru",
-     "u": "https://www.youtube.com/watch?v=pXVOGxD2CIk"
-    },
-    {
-     "t": "【年越し雑談】今日は大晦日！今年の振り返りや雑談しながら年越し配信！　#vtuber #雑談",
-     "c": "SHIKI Ch. / 十六夜 紫季",
-     "u": "https://www.youtube.com/watch?v=NaHSiOoMVz0"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "年越しカウントダウン",
-   "channels": 17,
-   "n": 17,
-   "examples": [
-    {
-     "t": "【年越しカウントダウン】2026年、大変誠に申し訳ございませんでした。",
-     "c": "ゲッコウのゲーム実況チャンネル🔥",
-     "u": "https://www.youtube.com/watch?v=tqyyHxbCCmM"
-    },
-    {
-     "t": "【年越しカウントダウン】2026年をランキング形式で振り返りつつ年を越す！【紅羽ミトラ/Vtuber】",
-     "c": "Mitora ch.紅羽ミトラ",
-     "u": "https://www.youtube.com/watch?v=4YClw-SbAQI"
-    },
-    {
-     "t": "【年越しカウントダウン】今年もありがとうございました。【 獅子神レオナ┆Re:AcT】",
-     "c": "獅子神レオナ/レオナちゃんねる",
-     "u": "https://www.youtube.com/watch?v=cu6k492lU7o"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "お正月",
-   "channels": 12,
-   "n": 16,
-   "examples": [
-    {
-     "t": "【 お正月 】新年あけおめことよろ～～✨　#天羽しろっぷ",
-     "c": "天羽しろっぷ 【Amau Syrup】",
-     "u": "https://www.youtube.com/watch?v=WKAw1i7iC9Q"
-    },
-    {
-     "t": "【お正月】今年最初のおはよう♡【宵暁ねう】",
-     "c": "NeU Ch. 宵暁ねう",
-     "u": "https://www.youtube.com/watch?v=VRYQVezeoJI"
-    },
-    {
-     "t": "【#お正月】初見さん大歓迎◎みんなのクソコメをお焚き上げしよう!! #vtuber",
-     "c": "Dr.ぶる･V･ガトリング博士‐Bul's Wonder Labo",
-     "u": "https://www.youtube.com/watch?v=3hXeJidVKJc"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "新年雑談",
-   "channels": 12,
-   "n": 12,
-   "examples": [
-    {
-     "t": "【新年雑談】年末年始のおはなしをしよう🧸【小熊こまめ/ゆめかいろ】",
-     "c": "Komame Ch.小熊こまめ",
-     "u": "https://www.youtube.com/watch?v=aXC8p8mlSR8"
-    },
-    {
-     "t": "【新年雑談】新年明けましておめでとうございます！アニサーに向けて2027年Vtuberの抱負をビンゴ形式で発表します！【雑談配信 / 記念配信】【さば蝶 / 地声バ美肉Vtuber】",
-     "c": "Saba Ch. さば蝶",
-     "u": "https://www.youtube.com/watch?v=OT4g_KLzewc"
-    },
-    {
-     "t": "【新年雑談】あけましておめでとう！2027年の目標とやりたいことを語るわ！【#新人VTuber / フロル・リーヴル】",
-     "c": "フロル・リーヴル",
-     "u": "https://www.youtube.com/watch?v=Zo407WuZ-64"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "カウントダウン",
-   "channels": 11,
-   "n": 11,
-   "examples": [
-    {
-     "t": "【カウントダウン】年越しカウントダウン一緒にするぞおおお！！【周防パトラ】",
-     "c": "Patra Channel / 周防パトラ",
-     "u": "https://www.youtube.com/watch?v=-PId-kj-3jc"
-    },
-    {
-     "t": "【カウントダウン/ 雑談】年越し配信【＃ぶいぱい / 綿貫ねぐせ 】",
-     "c": "綿貫ねぐせ / Watanuki Neguse",
-     "u": "https://www.youtube.com/watch?v=WTDN4GS3GY4"
-    },
-    {
-     "t": "【#年越し配信】2026年ありがとう！今年の活動を振り返りながら一緒に2027年を迎えよう💖【カウントダウン／雑談／朱愛るん】#Vtuber #個人vtuber",
-     "c": "朱愛るん／AyameRun Ch.🍎🐾",
-     "u": "https://www.youtube.com/watch?v=HMlcZYFGyaQ"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "有馬記念2026",
-   "channels": 9,
-   "n": 15,
-   "examples": [
-    {
-     "t": "【有馬記念2026】借金ニートの有馬記念予想配信。【あおそら】【Vtuber】#vtuber #新人vtuber #雑談",
-     "c": "あおそら 借金ニートVtuber ",
-     "u": "https://www.youtube.com/watch?v=kEi78MzjTLE"
-    },
-    {
-     "t": "【#競馬予想 】GⅠ有馬記念前日予想！【#有馬記念2026  】",
-     "c": "豆打あいり 競馬と縛りプレイの人",
-     "u": "https://www.youtube.com/watch?v=MuHA4SoGA68"
-    },
-    {
-     "t": "【#競馬予想 】GⅠ有馬記念前日予想！【#有馬記念2026  】",
-     "c": "豆打あいり 競馬と縛りプレイの人",
-     "u": "https://www.youtube.com/watch?v=MuHA4SoGA68"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
    "word": "玄関の鍵が開かない",
-   "channels": 9,
-   "n": 10,
+   "channels": 8,
+   "n": 9,
    "examples": [
-    {
-     "t": "【玄関の鍵が開かない】迫ってくる化け物に焦って鍵が開けられないアレ",
-     "c": "あまり驚かないガッチマンはホラーゲームばかりやっている",
-     "u": "https://www.youtube.com/watch?v=3JejXsl9stU"
-    },
     {
      "t": "【玄関の鍵が開かない】SNSで話題！後ろから化け物が来る前に803号室へ帰れ",
      "c": "ELeveN-イレヴン",
@@ -6294,78 +4601,11 @@
      "t": "玄関の鍵が開かない【#玄関の鍵が開かない】【#ホラーゲーム】",
      "c": "鯱子",
      "u": "https://www.youtube.com/watch?v=-6lsbQ7WlYo"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "あけおめ雑談",
-   "channels": 9,
-   "n": 9,
-   "examples": [
-    {
-     "t": "【あけおめ雑談】🐏2027年もいい1年にしようね🎍みんなで運試しおみくじ✨⛩️【個人VTuber】",
-     "c": "Alya Kazki🐬佳月アルヤ",
-     "u": "https://www.youtube.com/watch?v=SC0lWD8ogEQ"
     },
     {
-     "t": "初見さんも大歓迎！【あけおめ雑談】welcome to 2027！🎉【Vtuber】",
-     "c": "周東しぇい",
-     "u": "https://www.youtube.com/watch?v=QT9cTpJznJQ"
-    },
-    {
-     "t": "【あけおめ雑談】HAPPY NEW YEAR㊗️新年の挨拶しながら 2027年の抱負を考える🎍【#色想かな / #個人勢VTuber】",
-     "c": "色想かな / Shikisou Kana",
-     "u": "https://www.youtube.com/watch?v=CGFZfB9BYL4"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "年末雑談",
-   "channels": 8,
-   "n": 10,
-   "examples": [
-    {
-     "t": "【年末雑談】煽られながら高難度登山に挑む【ざこのあひる】",
-     "c": "ピザ娘",
-     "u": "https://www.youtube.com/watch?v=YaqZhMcMQFs"
-    },
-    {
-     "t": "【 年末雑談 】2026年振り返り＆何回○○したか数えたりしていく！✨【ソフィア・ヴァレンタイン / にじさんじ】",
-     "c": "ソフィア・ヴァレンタイン / Sophia Valentine【にじさんじ】",
-     "u": "https://www.youtube.com/watch?v=NOi42Dvmwmg"
-    },
-    {
-     "t": "【年末雑談】牙神兄妹で2026年を振り返っていくぞ【マシュマロも読むよ】 #雑談配信 #マシュマロ #兄妹 #vtuber",
-     "c": "牙神大牙 & 小牙ちゃん | 兄妹Vtuber",
-     "u": "https://www.youtube.com/watch?v=-vs2IXnXnuI"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "2026年総集編",
-   "channels": 8,
-   "n": 8,
-   "examples": [
-    {
-     "t": "【イッキ見】クイズで注文！答えが好物になるように問題を選ぼう【2026年総集編】【柿渋】",
-     "c": "QuizKnock",
-     "u": "https://www.youtube.com/watch?v=ZoOklI2lOjc"
-    },
-    {
-     "t": "中野あるまの今年も最高に面白い名シーンまとめ100選wwwww【2026年総集編】",
-     "c": "中野あるま / Alma Nakano",
-     "u": "https://www.youtube.com/watch?v=XQAWfOyjmV0"
-    },
-    {
-     "t": "【2026年総集編】今年も笑いに愛されすぎた！くまゆちゃんねる名場面集🧸",
-     "c": "くまゆちゃんねる",
-     "u": "https://www.youtube.com/watch?v=v6JiFBJnvwI"
+     "t": "玄関の鍵が開かない【#玄関の鍵が開かない】【#ホラーゲーム】",
+     "c": "鯱子",
+     "u": "https://www.youtube.com/watch?v=-6lsbQ7WlYo"
     }
    ],
    "kind": "wide",
@@ -6396,120 +4636,432 @@
    "suggest": []
   },
   {
-   "word": "配信納め",
-   "channels": 7,
-   "n": 7,
+   "word": "ガッチャ！サバイバー",
+   "channels": 5,
+   "n": 8,
    "examples": [
     {
-     "t": "【メン限/Membership】れいピアさんと激動の2026年を振り返ります…！！【配信納め】",
-     "c": "Rei Ch. 悠針れい",
-     "u": "https://www.youtube.com/watch?v=mmz3cEmTOTY"
+     "t": "『ぴくと』が強すぎるヴァンサバ系ゲーム【ガッチャ！サバイバー】",
+     "c": "ぴくとはうす",
+     "u": "https://www.youtube.com/watch?v=5EnkJcN02Tc"
     },
     {
-     "t": "【配信納め】今年1年の個人活動を振り返るよ！今年も本当にありがとうございました！！！！！！ #vtuber",
-     "c": "くにくんOfficial",
-     "u": "https://www.youtube.com/watch?v=2rd8DX-aDu8"
+     "t": "【ガッチャ！サバイバー】面白すぎてまたやるだって？！",
+     "c": "おゆかな",
+     "u": "https://www.youtube.com/watch?v=soypsQfG2jc"
     },
     {
-     "t": "【配信納め】今年最後の配信！！2026年もありがとう～！！",
-     "c": "ルイズ / Louise",
-     "u": "https://www.youtube.com/watch?v=Sn0JtqMtyjc"
+     "t": "【ガッチャ！サバイバー】新感覚ヴァンサバアクションだって!?",
+     "c": "おゆかな",
+     "u": "https://www.youtube.com/watch?v=8vvp3nWyua8"
     }
    ],
    "kind": "wide",
    "suggest": []
   },
   {
-   "word": "#鼻の角栓除去",
-   "channels": 6,
-   "n": 24,
-   "examples": [
-    {
-     "t": "【#鼻の角栓除去】※閲覧注意　1168回目のおはよう鼻の角栓【聖夜ノ雪】",
-     "c": "聖夜ノ雪(SeiyanoYuki)",
-     "u": "https://www.youtube.com/watch?v=miJNx0sok48"
-    },
-    {
-     "t": "【#鼻の角栓除去】※閲覧注意　1168回目のおはよう鼻の角栓【聖夜ノ雪】",
-     "c": "聖夜ノ雪(SeiyanoYuki)",
-     "u": "https://www.youtube.com/watch?v=miJNx0sok48"
-    },
-    {
-     "t": "※閲覧注意[#鼻の角栓除去]晩御飯前！！！  Just remove blackheads 没問題めいすぅ",
-     "c": "没問題めいすぅ / Meiwenti Meishi",
-     "u": "https://www.youtube.com/watch?v=4RLYCkBqyVY"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "カウントダウン配信",
-   "channels": 6,
-   "n": 7,
-   "examples": [
-    {
-     "t": "【 カウントダウン配信 】2027年へ…！🐑一緒に年越すぞ～～！！！✨【 すずみあ / 赤彩みあ 】",
-     "c": "赤彩みあ / Akairo Mia Ch.【すずみあ】",
-     "u": "https://www.youtube.com/watch?v=GbBuTlyWth8"
-    },
-    {
-     "t": "【カウントダウン配信】年越しはうくちゃんねるで！質問コーナーやります！",
-     "c": "うくちゃんねる",
-     "u": "https://www.youtube.com/watch?v=dXCjwMG7Zyk"
-    },
-    {
-     "t": "【 #カウントダウン配信 】2026年最後の配信 今年を振り返ってみんなでカウントダウンしよう!!初見・ROM大歓迎❤",
-     "c": "mikumikuBBA_CH",
-     "u": "https://www.youtube.com/watch?v=HpUiWPcR9uo"
-    }
-   ],
-   "kind": "wide",
-   "suggest": []
-  },
-  {
-   "word": "ベストバイ",
-   "channels": 6,
+   "word": "2027年初配信",
+   "channels": 5,
    "n": 6,
    "examples": [
     {
-     "t": "【ベストバイ】2026年買ってよかったものランキング~BEST BUY~",
-     "c": "ぴぃ Phii",
-     "u": "https://www.youtube.com/watch?v=xoyGxYNqsZU"
+     "t": "【2027年初配信】描き初め！ラプ様のFAを描く！今年も年初から描く！【尾幡りあん】＃個人勢VTuber  #イラストレーター",
+     "c": "尾幡りあん / Obata Lian お絵描き",
+     "u": "https://www.youtube.com/watch?v=eWeVjbx3iCY"
     },
     {
-     "t": "【ベストバイ】今年一番良かった買い物「BEST BUY2026」を発表しよう！",
-     "c": "THE BAWDIESはGO-GO!!",
-     "u": "https://www.youtube.com/watch?v=RzlGesnX-yg"
+     "t": "【2027年 初配信】1/1はどう告知る？ あけおめ配信！【赤城ウェン/にじさんじ】",
+     "c": "赤城ウェン / Akagi Wen【にじさんじ】",
+     "u": "https://www.youtube.com/watch?v=Y4XGZ0ujSYY"
     },
     {
-     "t": "2026年にﾀｶﾄｼが買って良かったものと後悔したもの#ベストバイ",
-     "c": "ﾀｶﾄｼ",
-     "u": "https://www.youtube.com/watch?v=dsoa40YXn9c"
+     "t": "🍊【2027年初配信！！】あけおめーっ！！今年もみんなで楽しく遊ぼうね！！よろしくお願いします！！🎍👑💕",
+     "c": "一夢音みかん",
+     "u": "https://www.youtube.com/watch?v=ZGtKPM0VXT4"
     }
    ],
    "kind": "wide",
    "suggest": []
   },
   {
-   "word": "アニメ",
+   "word": "あけおめ配信",
    "channels": 5,
-   "n": 11,
+   "n": 6,
    "examples": [
     {
-     "t": "【 ガンダムクイズ 】🌸分かる人いる？私の画力 VS みんなのガンダム愛！手描きイラストで歴代ガンダムの名場面を当てられるか！？【 花束ゆいは / 視聴者参加型 / 名場面 / 雑談 / アニメ 】",
+     "t": "【あけおめ配信】平成 新・鬼ヶ島前編ってゲームをswitchでやるよ！【個人勢Vtuber】",
+     "c": "Moegi Yuin★萌葱ゆいん",
+     "u": "https://www.youtube.com/watch?v=UB8YtsUQthg"
+    },
+    {
+     "t": "【 あけおめ配信 】あけましておめでとう！！今年もよろしくね💖【女性VTuber / 瑠智るちる】",
+     "c": "瑠智るちる / RuchiRuchiru Ch.",
+     "u": "https://www.youtube.com/watch?v=Oy15j8ANTnw"
+    },
+    {
+     "t": "【あけおめ配信】新年のごあいさつ✨✨【白玉餅ましろ/個人勢Vtuber】",
+     "c": "白玉餅 ましろ / shiratamamochi mashiro",
+     "u": "https://www.youtube.com/watch?v=EW5tkpTKL-Y"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "2026年振り返り",
+   "channels": 5,
+   "n": 5,
+   "examples": [
+    {
+     "t": "【 2026年振り返り 】12/29㈫  みんなからもらった今年の見どころ一緒に観ていくよ！ #女性配信 #ゲーム実況  #個人vtuber",
+     "c": "花ノ葉  りぃꕤ L878",
+     "u": "https://www.youtube.com/watch?v=vCJkniWyQBI"
+    },
+    {
+     "t": "【2026年振り返り】今年一年、遊んだゲームとか流行ったものとか #雑談 #vtuber #初見歓迎",
+     "c": "わにわにねるこ🐊💤",
+     "u": "https://www.youtube.com/watch?v=mjNu88Hun3Y"
+    },
+    {
+     "t": "【 2026年振り返り 】今年もたのしかったけどなにがあった～？💓(記憶)【 堰代ミコ / ななしいんく 】",
+     "c": "堰代ミコ / Mico Channel【ななしいんく】",
+     "u": "https://www.youtube.com/watch?v=rd_kRWTD0uY"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "回避寿司",
+   "channels": 5,
+   "n": 5,
+   "examples": [
+    {
+     "t": "今SNSで話題の『寿司になって人間から逃げるホラーゲーム』がヤバすぎるｗｗｗ【回避寿司】",
+     "c": "ヒノ/hino",
+     "u": "https://www.youtube.com/watch?v=oCVcFnCX9Ck"
+    },
+    {
+     "t": "【恐怖】寿司になってお客さんから逃げるゲームがヤバすぎた...【回避寿司】",
+     "c": "YUMENO-CH",
+     "u": "https://www.youtube.com/watch?v=JaI46QCLsqg"
+    },
+    {
+     "t": "🔴【回避寿司】食べられないように逃げろ‼️『KAIHI ZUSHI』",
+     "c": "つばさチャンネル【雑談系ゲーム配信者】",
+     "u": "https://www.youtube.com/watch?v=52JapH-2990"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "転がりチーズ",
+   "channels": 4,
+   "n": 19,
+   "examples": [
+    {
+     "t": "🔴【転がりチーズ】チーズになって逃げろ‼️@10 #転がりチーズ",
+     "c": "つばさチャンネル【雑談系ゲーム配信者】",
+     "u": "https://www.youtube.com/watch?v=S-1va77xXHk"
+    },
+    {
+     "t": "🔴【転がりチーズ】チーズになって逃げろ‼️@10 #転がりチーズ",
+     "c": "つばさチャンネル【雑談系ゲーム配信者】",
+     "u": "https://www.youtube.com/watch?v=S-1va77xXHk"
+    },
+    {
+     "t": "めざせ3000m！【#転がりチーズ】【vtuber/りくけん】",
+     "c": "りくけん Rikuken ch.",
+     "u": "https://www.youtube.com/watch?v=G6zpVqxdiXA"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "魔界村",
+   "channels": 4,
+   "n": 7,
+   "examples": [
+    {
+     "t": "【魔界村】魔界村ってどんな村？｜完全初見で超高難易度レトロゲーに挑むナンヨウマンタ #新人vtuber",
+     "c": "南洋まとい / Nannyou Matoi",
+     "u": "https://www.youtube.com/watch?v=qKP8QVXlEUA"
+    },
+    {
+     "t": "【魔界村】やっと１面突破！？年内クリア耐久チャレンジ！｜完全初見で超高難易度レトロゲーに挑むナンヨウマンタ #新人vtuber",
+     "c": "南洋まとい / Nannyou Matoi",
+     "u": "https://www.youtube.com/watch?v=nyxBE42Uu04"
+    },
+    {
+     "t": "【 魔界村 / 完全初見 】🔰1時間でどこまで行くか？人生で初めての魔界村。伝説の激ムズゲームに完全初見で挑みます。【 花束ゆいは / レトロゲーム / 音量注意 】",
      "c": "花束 ゆいは / Hanataba Yuiha",
-     "u": "https://www.youtube.com/watch?v=K7EhqDm-pWw"
+     "u": "https://www.youtube.com/watch?v=Vp1Sw0zdyug"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "正月配信",
+   "channels": 4,
+   "n": 6,
+   "examples": [
+    {
+     "t": "【 正月配信 / 雑談 】謹賀新年🌅新しい年が来たッ新春一発目まったり元日雑談🎍🌟【緑青くれは / ななしいんく】",
+     "c": "緑青くれは / Kureha Channel【ななしいんく】",
+     "u": "https://www.youtube.com/watch?v=0QldFNWY1KU"
     },
     {
-     "t": "【アニメ】回転寿司の新幹線からネタが消えた…。ぐちおずしオープンです！【3年G組ぐち男くん】",
-     "c": "ぐっちの部屋(ミラクルぐっち)",
-     "u": "https://www.youtube.com/watch?v=FvgaFF5lX-Q"
+     "t": "【 #正月配信 】常識を捨てろ！具材フリーダムな「バカおせち」会議【 天峰トキ/個人勢Vtuber】#vtuber #初見歓迎",
+     "c": "天峰トキｰAmane Tokiｰ【ダジャレ系VTuber】",
+     "u": "https://www.youtube.com/watch?v=Rh-e3cfLUoI"
     },
     {
-     "t": "【能力が買える世界】100円の念力と1億円の念力、差がエグすぎるやろ！【アニメ】",
-     "c": "成阿ハルキ",
-     "u": "https://www.youtube.com/watch?v=PjlbW_nCsjQ"
+     "t": "【 #正月配信 】常識を捨てろ！具材フリーダムな「バカおせち」会議【 天峰トキ/個人勢Vtuber】#vtuber #初見歓迎",
+     "c": "天峰トキｰAmane Tokiｰ【ダジャレ系VTuber】",
+     "u": "https://www.youtube.com/watch?v=Rh-e3cfLUoI"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "新年会",
+   "channels": 4,
+   "n": 5,
+   "examples": [
+    {
+     "t": "【新年会】ゆるっとお話したい！ #蓬莱エマ生配信",
+     "c": "蓬莱エマ",
+     "u": "https://www.youtube.com/watch?v=ClIpDX-Vs4I"
+    },
+    {
+     "t": "【新年会】兄妹とモデ軍団でドカポン配信🐧",
+     "c": "Nosuke",
+     "u": "https://www.youtube.com/watch?v=YcDGS8m3YSE"
+    },
+    {
+     "t": "【#新年会】新年あけましておめでとうございます！一緒に晩酌しよ🍸【宵待ヒサメ/のなめぷろだくしょん】",
+     "c": "Hisame ch. 宵待ヒサメ",
+     "u": "https://www.youtube.com/watch?v=9g_5cSCvkAg"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "年越しライブ",
+   "channels": 4,
+   "n": 5,
+   "examples": [
+    {
+     "t": "【年越しライブ】Nowとアウランと感謝と年越し【2026→2027】【ドパガキ】",
+     "c": "怠惰な人",
+     "u": "https://www.youtube.com/watch?v=Ue497Zbgrr8"
+    },
+    {
+     "t": "【年越し】2026年ありがとぉ😿年越し耐久配信！#年越しライブ #2026 #2027 #年越し配信",
+     "c": "ミラー君@オスガキ活動者",
+     "u": "https://www.youtube.com/watch?v=BuvQF-_aOnw"
+    },
+    {
+     "t": "【 #年越しライブ  】風邪引いて熱あるけど年越ししようぜ！！！【 #女王クィオンダイヤモンド】",
+     "c": "クィオン・ダイヤモンド",
+     "u": "https://www.youtube.com/watch?v=5d7mNI35pu4"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "毎年恒例",
+   "channels": 4,
+   "n": 4,
+   "examples": [
+    {
+     "t": "【毎年恒例】視聴者の「グッズ部屋」見に行ってコメントする。2026年ver",
+     "c": "米将軍 / さんちゃんく!",
+     "u": "https://www.youtube.com/watch?v=RT6bbAY-IkY"
+    },
+    {
+     "t": "【毎年恒例】はりーシの『バイオハザード レジデント イービル』実況プレイ 【結婚】",
+     "c": "はりーシ結婚チャンネル",
+     "u": "https://www.youtube.com/watch?v=IaOpkQisufI"
+    },
+    {
+     "t": "【毎年恒例】フェイ的ゲームオブザイヤー2026＆今年の振り返り【2000本クリアしたおじさんが今年遊んだ140本から選ぶTOP10】",
+     "c": "フェイチャンネル【ゲーム実況】2000本クリアした男の軌跡",
+     "u": "https://www.youtube.com/watch?v=Ogut9k52afo"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "隠し神",
+   "channels": 4,
+   "n": 4,
+   "examples": [
+    {
+     "t": "ノスタルジックな田舎で15年前に消えた女の子を捜すホラーゲーム『隠し神』【ずんだもん】【春日部つむぎ】【冥鳴ひまり】",
+     "c": "ミイラねっこ",
+     "u": "https://www.youtube.com/watch?v=ty08rIYkPkA"
+    },
+    {
+     "t": "【神隠し】全エンド！15年前、かくれんぼで少女が消えた山あいの村に帰郷する『隠し神』【ホラー声優VTuber／初雪セツナ】",
+     "c": "初雪セツナ | ホラー声優Vtuber",
+     "u": "https://www.youtube.com/watch?v=mk_8LyGiwuU"
+    },
+    {
+     "t": "【ホラー】五時のチャイムが鳴ると子供が消えるという山あいの村で「十五年前に起きた事件」の真相を見つけ出すホラーゲーム『 隠し神 』【Vキャシー/Vtuber】実況｜全エンド6種",
+     "c": "キャシーさんはホラーゲームで遊びたい",
+     "u": "https://www.youtube.com/watch?v=ps4R__ogQZE"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "今年最後の配信",
+   "channels": 4,
+   "n": 4,
+   "examples": [
+    {
+     "t": "【今年最後の配信】２０２６ありがとう【 #杠葉凪  / yuzuriha nagi 】",
+     "c": "杠葉凪 / YuzurihaNagi",
+     "u": "https://www.youtube.com/watch?v=9Ks_7ws1gDU"
+    },
+    {
+     "t": "【今年最後の配信】2026年も残すところ後わずか！！最後に雑談でも",
+     "c": "知性派天使ちゃんねる【神眼みや / KamigaMiya】",
+     "u": "https://www.youtube.com/watch?v=hJWdS7XW6IM"
+    },
+    {
+     "t": "🍊【今年最後の配信！】2026年配信おさめ！！みんな今年も本当にありがとうーっ！！🥰💕来年も一緒に楽しもうね！！👑✨レバレス手元あり）🎮🍊👑💕",
+     "c": "一夢音みかん",
+     "u": "https://www.youtube.com/watch?v=mlap6-QcNeE"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "Study With Me",
+   "channels": 3,
+   "n": 13,
+   "examples": [
+    {
+     "t": "【Study With Me】あつまれ小学生！一緒に勉強しよう！12.27",
+     "c": "えすけいチャンネル",
+     "u": "https://www.youtube.com/watch?v=f3SG_9rgQgU"
+    },
+    {
+     "t": "【Study With Me】あつまれ小学生！一緒に勉強しよう！12.26",
+     "c": "えすけいチャンネル",
+     "u": "https://www.youtube.com/watch?v=RBlCwBMxal4"
+    },
+    {
+     "t": "【 Study with me 】冬休み特別版DAY1！６時間 ツキナと一緒に勉強＆作業しよ！【 #紗夜ツキナ / スイプロ 】#studywithme #物理 #物理基礎 #ツキナ報告書",
+     "c": "Tsukina Ch. 紗夜ツキナ",
+     "u": "https://www.youtube.com/watch?v=VbgkxwhfUCE"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "年末年始特別企画",
+   "channels": 3,
+   "n": 12,
+   "examples": [
+    {
+     "t": "【年末年始特別企画】#1日目  エストポリス伝記 実況総集編｜忘れられない冒険をもう一度！",
+     "c": "ICHIYOH-津軽弁ゲーム実況者-",
+     "u": "https://www.youtube.com/watch?v=IkbImOOiW-A"
+    },
+    {
+     "t": "【年末年始特別企画】#2日目  エストポリス伝記 実況総集編｜忘れられない冒険をもう一度！",
+     "c": "ICHIYOH-津軽弁ゲーム実況者-",
+     "u": "https://www.youtube.com/watch?v=aHJMhwMY4xU"
+    },
+    {
+     "t": "【年末年始特別企画】アイリス、遂にPG νガンダムを作る！！ガンプラ最高峰に挑戦！【手元配信】",
+     "c": "アイリスゲームセンター",
+     "u": "https://www.youtube.com/watch?v=b8iC-nWDgIA"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "#リングフィットアドベンチャー",
+   "channels": 3,
+   "n": 10,
+   "examples": [
+    {
+     "t": "#61【ステージ22】【#リングフィットアドベンチャー】昼リング【バ美肉Vtuber実況】",
+     "c": "ユエラ・パンドラ【Vtuber】",
+     "u": "https://www.youtube.com/watch?v=qWquAtmzhEU"
+    },
+    {
+     "t": "#61【ステージ22】【#リングフィットアドベンチャー】昼リング【バ美肉Vtuber実況】",
+     "c": "ユエラ・パンドラ【Vtuber】",
+     "u": "https://www.youtube.com/watch?v=qWquAtmzhEU"
+    },
+    {
+     "t": "【リングフィット アドベンチャー】久々の運動。敵が倒れるか、己が倒れるか…🔥【＃雪白キャル / #ミクスト】",
+     "c": "雪白キャル / Qalu Channel【ミクスト】",
+     "u": "https://www.youtube.com/watch?v=-LLyejCNR-U"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "MEWLIVE",
+   "channels": 3,
+   "n": 9,
+   "examples": [
+    {
+     "t": "【飯テロ】第３３回はらぺこ師匠🍜たくさんおいしいものに囲まれて【初見歓迎】【ユノ・ミハナダ / MEWLIVE】[JP/EN]",
+     "c": "ユノ・ミハナダ / Yuno Mihanada",
+     "u": "https://www.youtube.com/watch?v=TYFRI3QYHRs"
+    },
+    {
+     "t": "【広告なしASMR】今夜は寒いからぎゅっと近くで / Heartbeats【初見歓迎】【ユノ・ミハナダ / MEWLIVE】[JP/EN]",
+     "c": "ユノ・ミハナダ / Yuno Mihanada",
+     "u": "https://www.youtube.com/watch?v=IKzF-fZDkXM"
+    },
+    {
+     "t": "【 オフコラボ 】やみねこのゆで闇鍋！ w/ ユノ・ミハナダ、氷猫みう【#闇依ろいろ #MEWLIVE】",
+     "c": "闇依ろいろ / Roiro Yamiyori",
+     "u": "https://www.youtube.com/watch?v=DoKjsJ_9FzA"
+    }
+   ],
+   "kind": "wide",
+   "suggest": []
+  },
+  {
+   "word": "将棋ウォーズ",
+   "channels": 3,
+   "n": 9,
+   "examples": [
+    {
+     "t": "【初心者】朝勝居飛車【将棋ウォーズ】",
+     "c": "デカビちゃんねる",
+     "u": "https://www.youtube.com/watch?v=I46LXdDvlW8"
+    },
+    {
+     "t": "【将棋ウォーズ】16種類の手筋が追加されたので、自分のボイスを聞きに行くぞ！！part2",
+     "c": "たんぽぽちゃん / 将棋アイドル",
+     "u": "https://www.youtube.com/watch?v=ucgnv5jk9L0"
+    },
+    {
+     "t": "【将棋ウォーズ】16種類の手筋が追加されたので、自分のボイスを聞きに行くぞ！！part3",
+     "c": "たんぽぽちゃん / 将棋アイドル",
+     "u": "https://www.youtube.com/watch?v=Av1FMRQ_UI0"
     }
    ],
    "kind": "wide",
