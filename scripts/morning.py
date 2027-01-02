@@ -409,6 +409,27 @@ def section_tweet(out, data, leads, today):
 def section_column(out, leads, data, today):
     rc = leads.get("recent_columns") or []
     out.append("直近のコラム: " + "／".join(f"{c.get('date', '')[5:]} {c.get('game')}" for c in rc[:7]))
+    # ★コラムの候補（2027-01-02 たろちんさん「いま伸びてるゲームかいま盛り上がってる企画から選ぶ。
+    #   場合によってはツギクルゲームの候補のものをコラムにするのもあり」）
+    hot = data.get("hot2") or []
+    if hot:
+        out.append("いま伸びてるゲーム（コラムの候補。新作・じわじわを優先）: " + "／".join(
+            f"[{h.get('label')}] {h.get('game')}"
+            + (f" 新顔{h['jiwa']['fresh']}人" if h.get("jiwa") else f" ×{h.get('growth')}・{h.get('channels')}人")
+            for h in hot))
+    kk = data.get("kikaku") or []
+    if kk:
+        out.append("いま盛り上がってる企画（コラムの候補）: " + "／".join(
+            f"{k.get('name')}（{k.get('ch')}人・{k.get('v')}本" + (f"・{'／'.join(k.get('games') or [])}" if k.get("games") else "") + "）"
+            for k in kk))
+    try:
+        import next_picks
+        picked = {p.get("game") for p in next_picks.load()}
+        back = [h.get("game") for h in hot if h.get("game") in picked]
+        if back:
+            out.append("★ツギクルゲームで紹介したものが、いま伸びてるゲームに入っている（コラムの候補）: " + "／".join(back))
+    except Exception:
+        pass
     for h in leads.get("hot_facts") or []:
         out.append(f"- {h.get('game')}: {h.get('channels')}ch・{h.get('videos')}本・ふだんの{h.get('growth')}倍"
                    + (f"（{', '.join(h.get('genres') or [])} {h.get('year') or ''}）" if h.get('genres') or h.get('year') else ""))

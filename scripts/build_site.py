@@ -923,11 +923,15 @@ def ssr_pick(col):
     #   **読みやすさが要るのはサイトのページのほう**なので、そちらだけ割る。
     fr = column_frame(col)
     body = ['<div class="ptxt">',
-            f'<span class="badge{" oshi" if fr else ""}">{e(fr["badge"]) if fr else "PICK UP"}</span>',
+            # ★コラムの札（2027-01-02）: PICK UP のかわりに、いま伸びてるゲームと同じ札（新作・じわじわ・再び注目…）
+            (f'<span class="badge kb {e(col.get("kind"))}">{e(col.get("kind_label"))}</span>'
+             if col.get("kind_label") and not fr else
+             f'<span class="badge{" oshi" if fr else ""}">{e(fr["badge"]) if fr else "PICK UP"}</span>'),
             f'<div class="g">{e(col.get("game"))}</div>',
             f'<div class="hl">{POINT}{e(col.get("headline"))}</div>',
             *[f'<p>{e(x)}</p>'
-              for x in str(col.get("body") or "").split("\n") if x.strip()]]
+              for x in str(col.get("body") or "").split("\n") if x.strip()],
+            '<label for="colmore" class="more">続きを読む</label>']
     people = col.get("people") or []
     if people:
         body.append('<div class="who">'
@@ -978,6 +982,67 @@ def ssr_hot(rising, archive=False):
             f'<b>{day} {r["videos"]}件</b></span>'
             f'<span class="f"><span>{r["channels"]}チャンネルが配信</span>'
             f'<span>{man(r["views"])}回 視聴</span></span></span></span></article>')
+    return "".join(out)
+
+
+def ssr_hot2(hot):
+    """いま伸びてるゲーム（2027-01-02）。テンプレートの JS と同じ形で書き出す。"""
+    out = []
+    for i, r in enumerate(hot or []):
+        st = (r.get("streams") or [{}])[0]
+        th = st.get("th") or ""
+        j = r.get("jiwa")
+        g = math.floor((r.get("growth") or 1) * 10 + 0.5) / 10
+        if j:
+            big = f'<span class="v2m"><b>{j["fresh"]}</b><span>人が新しく遊んだ</span></span>'
+            small = f'この{j["days"]}日で ・ 毎日{j["daily"]}人前後が配信'
+        elif g >= 1.2:
+            big = f'<span class="v2m"><span>ふだんの</span><b>×{g:.1f}</b></span>'
+            small = f'{r["channels"]}人が配信 ・ {man(r["views"])}回 視聴'
+        else:
+            big = f'<span class="v2m"><b>{r["channels"]}</b><span>人が配信</span></span>'
+            small = f'{man(r["views"])}回 視聴'
+        img = (f'<img src="{e(th)}" alt="" loading="lazy">' if th else '<span class="ph"></span>')
+        out.append(
+            f'<article class="hotcard{" big" if i == 0 else ""}"><span class="hbtn"><span class="hth">'
+            f'{img}<span class="kb {e(r.get("kind"))}">{e(r.get("label"))}</span></span>'
+            f'<span class="hbody"><span class="n">{e(r["game"])}</span>{big}'
+            f'<span class="f"><span>{small}</span></span>'
+            + (f'<span class="v2t">{e(st.get("c"))}「{e(str(st.get("t") or "")[:46])}」</span>' if st.get("t") else "")
+            + '</span></span></article>')
+    return "".join(out)
+
+
+def ssr_kikaku(items):
+    """いま盛り上がってる企画（2027-01-02。scripts/kikaku.py）。"""
+    out = []
+    for k in items or []:
+        ev = k.get("kind") == "企画"
+        nums = (f'{k["v"]}本 ・ {man(k["views"])}回 視聴' if ev
+                else f'{k["ch"]}人が参加 ・ {man(k["views"])}回 視聴 ・ ふだんの×{k["growth"]:.1f}')
+        gs = "".join(f"<span>{e(g)}</span>" for g in k.get("games") or [])
+        out.append(
+            f'<article class="kk"><span class="kc">{"イベント" if ev else "タグ"}</span>'
+            f'<b>{e(k["name"])}</b><span class="kn">{nums}</span>'
+            + (f'<span class="kw">{e(k["what"])}</span>' if k.get("what") else "")
+            + (f'<span class="kg">{"走ったゲーム" if ev else "遊ばれたゲーム"}：{gs}</span>' if gs else "")
+            + "</article>")
+    return "".join(out)
+
+
+def ssr_rows_top(rows):
+    """トップの「みんなが遊んでるゲーム」（2027-01-02）。30位まで書き、11位からは押すと開く。"""
+    out = []
+    for i, r in enumerate(rows[:30]):
+        st = (r.get("streams") or [{}])[0]
+        th = st.get("th") or ""
+        out.append(
+            f'<div class="lrow{" more-row" if i >= 10 else ""}"><span class="rkw">'
+            f'<span class="rk2">{r["rank"]}</span>{ssr_mv(r)}</span>'
+            + (f'<img src="{e(th)}" alt="" loading="lazy">' if th else "")
+            + f'<span class="nm2"><b>{e(r["game"])}</b>'
+              f'<span>{r["videos"]}件 ・ {r["channels"]}ch ・ {man(r["views"])}回</span></span>'
+              "</div>")
     return "".join(out)
 
 
@@ -1313,10 +1378,18 @@ def page_meta(data):
     # トップは毎日中身が変わる「入口」なので、日付を入れない題にして、
     # 日付つきの題は /d/YYYY-MM-DD/ のほうに持たせる。
     if data.get("view") != "archive":
+        # ★看板を「いま伸びてるゲーム」にそろえる（2027-01-02 Muse の指摘「外から見える看板が旧来のまま」）
         lead = (f"注目は『{game}』── {head}" if game and head else "")
-        return (f"{SITE_T} ｜ VTuber・ゲーム実況者がいま配信しているゲーム ランキング",
+        hot3 = "・".join([r.get("game") for r in (data.get("hot2") or [])[:3] if r.get("game")])
+        try:
+            nch = f"{watched_channels():,}"
+        except Exception:
+            nch = ""
+        return (f"{SITE_T} ｜ VTuber・ゲーム実況者の配信で、いま伸びてるゲーム",
                 f"{SITE_T} ｜「次に流行るゲーム」がわかるサイト",
-                (f"YouTubeのゲーム配信を毎日数えています。{jp}は {tops} ほか。{lead}"
+                (f"YouTubeのゲーム配信{nch}チャンネルを毎日数えています。{jp}に伸びているのは {hot3} ほか。{lead}"
+                 if hot3 else
+                 f"YouTubeのゲーム配信を毎日数えています。{jp}は {tops} ほか。{lead}"
                  if tops else
                  "YouTubeのゲーム配信を毎日数えて、いま増えているゲームを出しています。")[:118])
 
@@ -1476,6 +1549,8 @@ def page_html(path, data, depth, site_url="", home=None):
         _nx = ""
     crumb = crumb_html(path, data, home)
     ld = jsonld_html(path, data, site_url)
+    if is_top:
+        tpl = tpl.replace("</head><body>", '</head><body class="is-top">', 1)
     return (tpl.replace("__DATA__", blob)
             .replace("__CRUMB__", crumb)
             .replace("__JSONLD__", ld)
@@ -1499,14 +1574,33 @@ def page_html(path, data, depth, site_url="", home=None):
                     .replace('class="pick" id="pick"',
                              'class="pick oshi" id="pick"' if column_frame(col_)
                              else 'class="pick" id="pick"')
-                    .replace("__SSR_HOT__", ssr_hot(data.get("rising"),
-                                                    data.get("view") == "archive"))
+                    .replace("__SSR_HOT__", ssr_hot2(data.get("hot2")) if (is_top and data.get("hot2"))
+                             else ssr_hot(data.get("rising"), data.get("view") == "archive"))
+                    .replace("__HOTCLS__", " v2grid" if (is_top and data.get("hot2")) else "")
+                    .replace("__HOTNOTE__",
+                             "きのうから跳ねたゲーム、発売したての新作、毎日ちがう人が遊んでじわじわ広がっているゲーム"
+                             if (is_top and data.get("hot2")) else
+                             "ふだんの何倍に増えたかで並べています。まだ知られていないゲームほど上に来ます")
+                    .replace("__HOTMORE__",
+                             f'<div class="v2more"><a href="{home}new/">新作ウォッチをすべて見る →</a></div>'
+                             if (is_top and data.get("hot2")) else "")
+                    .replace("__KIKDISP__", "" if (is_top and data.get("kikaku")) else "display:none")
+                    .replace("__SSR_KIK__", ssr_kikaku(data.get("kikaku")) if is_top else "")
+                    .replace("__RANKNOTE__",
+                             # ★人数だけの順ではない（2027-01-02 Muse の指摘）。順位は score＝本数3割・配信した人3.5割・再生数3.5割
+                             "この24時間の配信の本数・配信した人数・再生数を合わせた順。いつもの顔ぶれ"
+                             if (is_top and data.get("hot2")) else
+                             "カードや行を押すと、そのゲームの配信一覧が開きます")
+                    .replace("__RANKMORE__",
+                             '<button type="button" class="rkmore" onclick="document.getElementById(\'rank-sec\').classList.add(\'open\')">11〜30位を見る</button>'
+                             if (is_top and data.get("hot2")) else "")
                     .replace("__SSR_NOTES__", ssr_notes(col_))
                     # 記録のページは過去の話なので「今」と書かない。
                     # JSが動く前にも正しい見出しが出るように、ここで入れておく。
                     .replace("__HOTTITLE__",
                              "この日アツかったゲーム"
                              if data.get("view") == "archive"
+                             else "いま伸びてるゲーム" if (is_top and data.get("hot2"))
                              else "今このゲームがアツい！")
                     .replace("__SSR_ARCH__",
                              ssr_arch(data.get("archive"), home)
@@ -1523,8 +1617,8 @@ def page_html(path, data, depth, site_url="", home=None):
                              "" if data.get("mode") == "archive" else "display:none")
                     .replace("__PAGEDISP__",
                              "" if data.get("mode") == "page" else "display:none")
-                    .replace("__SSR_CARDS__", ssr_cards(rows_))
-                    .replace("__SSR_ROWS__", ssr_rows(rows_))
+                    .replace("__SSR_CARDS__", "" if (is_top and data.get("hot2")) else ssr_cards(rows_))
+                    .replace("__SSR_ROWS__", ssr_rows_top(rows_) if (is_top and data.get("hot2")) else ssr_rows(rows_))
                     .replace("__PAGEBODY__", data.get("page_body", ""))
                     .replace("__NAV__", nav_html(data, home))
                     .replace("__POINT__", POINT)
@@ -1532,8 +1626,9 @@ def page_html(path, data, depth, site_url="", home=None):
                     .replace("__MTDISP__", "" if mt else "display:none")
                     .replace("__SSR_MT__", ssr_matome(mt, home))
                     # ★トップだけに置くもの（2026-11-27）: まとめの全文（折りたたみ）・最近のコラム・ランキングの見方
-                    .replace("__MTFULLDISP__", "" if (is_top and mt) else "display:none")
-                    .replace("__SSR_MTFULL__", ssr_mtfull(mt, home) if is_top else "")
+                    # ★2027-01-02: トップの全文はやめた（まとめのページと同じ文が2つになる。AdSense の見直し）
+                    .replace("__MTFULLDISP__", "display:none")
+                    .replace("__SSR_MTFULL__", "")
                     .replace("__RECENTDISP__", "" if is_top else "display:none")
                     .replace("__SSR_RECENT__",
                              ssr_recent_cols(home, skip=str((col_ or {}).get("date") or "")) if is_top else "")
@@ -4290,10 +4385,44 @@ def main():
     specials = load_specials()
     matome = top_specials(specials)
 
+    # ★いま伸びてるゲーム・いま盛り上がってる企画（2027-01-02。scripts/hot2.py・kikaku.py）
+    #   今日の「ゲーム→配信したチャンネル」を data/game_ch/ に残し、14日の新顔（じわじわ）を数える
+    import hot2
+    import kikaku as KK
+    import new_watch as _nw_mod
+    _tal, _ = tally(today_videos, idx, per_channel(cfg))
+    hot2.save_game_ch(today(), _tal)
+    _gd_all0 = read_json(DATA / "game_days.json", {}) or {}
+    _first0 = {}
+    for _d0 in sorted(_gd_all0):
+        for _g0 in _gd_all0[_d0]:
+            _first0.setdefault(_g0, _d0)
+    _rel0 = _nw_mod.release_dates()
+    hot_list = hot2.pick(rows, rising, today(), _first0, _rel0) if momentum_ready else []
+    try:
+        _kd, _ki, _kn = KK.tally()
+        kikaku_list = KK.games_for_tags(_kd, _ki, KK.today_list(_kd, _ki, _kn))
+        for _k in kikaku_list:        # 表示名にそろえ、同じゲームの重なりを消す
+            _seen = []
+            for _g in _k.get("games") or []:
+                _g = disp.get(_g) or _g
+                if _g not in _seen:
+                    _seen.append(_g)
+            _k["games"] = _seen[:5]
+    except Exception as _ex:          # 企画の枠がこけても、サイトの更新は止めない
+        log(f"企画の集計に失敗: {_ex}")
+        kikaku_list = []
+    if column:
+        _cl = hot2.label_for(column.get("game"), hot_list, rows, today(), _first0, _rel0)
+        if _cl:
+            column["kind"], column["kind_label"] = _cl
+
     payload = {
         "mode": "day",
         "date": today(),
         "column": column,
+        "hot2": hot_list,
+        "kikaku": kikaku_list,
         "matome": matome,
         "generated": datetime.now(JST).strftime("%Y-%m-%d %H:%M"),
         "range": "直近24時間",
@@ -4455,7 +4584,6 @@ def main():
     # 入れたので、材料のほうを揃える。**判定は何も変わらない。**
     # tally をもう一度通しているのは、compute_rows の中の集計に
     # 手を入れずに済ませるため。今日のぶん（数千本）だけなので数秒で終わる。
-    _tal, _ = tally(today_videos, idx, per_channel(cfg))
     all_titles = {}
     for r in list(rows[:LEADS_TITLE_GAMES]) + list(rising or []):
         if r["game"] in all_titles:
